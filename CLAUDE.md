@@ -3,7 +3,7 @@
 Citește-l la începutul fiecărei sesiuni. Detaliile stau în fișierele trimise mai jos.
 
 ## Cine sunt
-Răzvan, creative strategist. Lucrez doar pe magazinele **Avenora** și **Izvorul Sănătății**. Nu mă ocup de landing page-uri și nici de creare video. Vorbim în română.
+Răzvan, creative strategist. Lucrez doar pe magazinele **Avenora** și **Izvorul Sănătății**. Nu mă ocup de landing page-uri și nici de creare video. Nu fac generare cu AI (imagini, video, voce) și nici editare: livrez strategie, scripturi, hook-uri, direcții și brief-uri pentru editori. Vorbim în română.
 
 ## Ce citești, după task
 | Task | Citești |
