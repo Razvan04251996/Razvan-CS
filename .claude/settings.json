@@ -1,0 +1,28 @@
+{
+  "skillOverrides": {
+    "ad-creative-machine-razvan-test:ad-creative-machine-razvan-test": "off",
+    "ad-creative-machine-razvan-test": "off",
+    "winner-mentality-razvan-test:winner-mentality-razvan-test": "off",
+    "winner-mentality-razvan-test": "off",
+    "drama-ads-razvan:drama-ads-razvan": "off",
+    "drama-ads-razvan": "off",
+    "produse-avenora-sanatateforte:produse-avenora-sanatateforte": "off",
+    "produse-avenora-sanatateforte": "off",
+    "produse-izvorul-sanatatii:produse-izvorul-sanatatii": "off",
+    "produse-izvorul-sanatatii": "off"
+  },
+  "permissions": {
+    "deny": [
+      "Skill(ad-creative-machine-razvan-test:ad-creative-machine-razvan-test)",
+      "Skill(ad-creative-machine-razvan-test)",
+      "Skill(winner-mentality-razvan-test:winner-mentality-razvan-test)",
+      "Skill(winner-mentality-razvan-test)",
+      "Skill(drama-ads-razvan:drama-ads-razvan)",
+      "Skill(drama-ads-razvan)",
+      "Skill(produse-avenora-sanatateforte:produse-avenora-sanatateforte)",
+      "Skill(produse-avenora-sanatateforte)",
+      "Skill(produse-izvorul-sanatatii:produse-izvorul-sanatatii)",
+      "Skill(produse-izvorul-sanatatii)"
+    ]
+  }
+}
