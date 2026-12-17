@@ -72,7 +72,7 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a95b38e
 - Pas 8. Totul într-un singur produs. Ce schimbăm: flaconul nostru, picăturile puse într-un pahar mic cu apă, eticheta noastră.
 - Pas 9. Transformarea: liniște seara. Ce schimbăm: femeile de 55-65 de ani; congelatorul cu înghețată și frigiderul noaptea rămân.
 - Pas 10. Stoc, garanție. Ce schimbăm: pagina noastră de produs; „Retur 30 de zile, banii înapoi”.
-- Pas 11. Dovadă și CTA. Ce schimbăm: fără poze înainte/după cu burta (doar femei liniștite la masă); finalul cu flaconul nostru, „3+1 GRATIS” doar dacă îl confirmi.
+- Pas 11. Dovadă și CTA. Ce schimbăm: fără poze înainte/după cu burta (doar femei liniștite la masă); finalul cu flaconul nostru și „REDUCERE” pe ecran (fără ofertă sau preț).
 
 ### e. Voce
 Prezentatoarea, femeie de 55-60 de ani, care vorbește ca o vecină pricepută care îți explică la o cafea ce a aflat: sigură pe ea, caldă, alertă, fără grabă de vânzător. Urcă tonul la întrebări și la „nu e vina ta”, face o pauză scurtă înainte de fiecare ingredient, apasă pe „capcana”, „nu e voință”, „patru lucruri”. La poveștile oamenilor vorbește mai încet și zâmbește. Accent neutru.
@@ -158,7 +158,7 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/56656e4
 | 5 | Medicamentele GLP-1 lucrează pe același semnal. | **Berberina** lucrează pe același semnal. | regulă de magazin (fără medicamente numite) ⚠ varianta sigură: „Berberina e una dintre cele mai căutate plante pentru poftele astea.” |
 | 6 | Ele sprijină drumul pe care corpul tău îl folosește deja ca să-ți spună că ți-a ajuns. | **Ea** sprijină drumul pe care corpul tău îl folosește deja ca să-ți spună că ți-a ajuns. | ⚠ claim nepus pe pagină; varianta sigură: „Iar cromul contribuie la menținerea nivelului normal al glicemiei.” |
 | 7 | NativeMed te pune în legătură online cu un medic autorizat din SUA, ca să scapi de zgomotul mâncării pentru totdeauna. | **Berberină 7 în 1 îți pune berberina, cromul și încă cinci ingrediente într-un singur flacon,** ca să scapi de zgomotul mâncării pentru totdeauna. | produs ⚠ „pentru totdeauna” e promisiune; varianta sigură: „ca să-ți fie mai ușor cu poftele” |
-| 8 | Pentru o perioadă limitată, primești a patra lună gratis la un plan de trei luni. | Pentru o perioadă limitată, **primești al patrulea flacon gratis când iei trei.** | ofertă (3+1 GRATIS de pe pagină) |
+| 8 | Pentru o perioadă limitată, primești a patra lună gratis la un plan de trei luni. | Pentru o perioadă limitată, **Berberină 7 în 1 e la reducere.** | ofertă: doar „reducere”, fără oferta sau prețul de pe site (regula din 17.12) |
 
 ### c. Hook-uri
 - H1: Ți se pare cunoscut? Ai mâncat deja, dar tot la mâncare te gândești.
@@ -171,10 +171,10 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/56656e4
 - Pas 3. Foame tot timpul. Ce schimbăm: aceeași femeie, îngropată în mâncăruri românești.
 - Pas 4. Ce lucrează pe același semnal. Ce schimbăm: în mână e flaconul nostru cu picurător, din plastilină, nu fiola cu „GLP-1”; între intestin și creier.
 - Pas 5. Produsul. Ce schimbăm: fără medicul pe laptop; ea ia picăturile într-un pahar mic cu apă, apoi zâmbește liniștită pe canapea.
-- Pas 6. Oferta. Ce schimbăm: „3+1 GRATIS” și flaconul nostru pe același fundal.
+- Pas 6. Oferta. Ce schimbăm: „REDUCERE” și flaconul nostru pe același fundal, fără ofertă sau preț.
 
 ### e. Voce
-Naratoare, femeie de 35-45 de ani, ca o prezentatoare de documentar pentru familie: calmă, caldă, clară, fără să vândă. Pauză scurtă după „Ți se pare cunoscut?”. Apasă pe „mult mai slab”, „mereu flămândă” și pe „gratis”. Accent neutru.
+Naratoare, femeie de 35-45 de ani, ca o prezentatoare de documentar pentru familie: calmă, caldă, clară, fără să vândă. Pauză scurtă după „Ți se pare cunoscut?”. Apasă pe „mult mai slab”, „mereu flămândă” și pe „reducere”. Accent neutru.
 
 ### f. Muzică
 Jucăușă și caldă la început, devine puțin tristă la „mereu flămândă”, apoi luminoasă de la produs până la ofertă. Sub voce.
