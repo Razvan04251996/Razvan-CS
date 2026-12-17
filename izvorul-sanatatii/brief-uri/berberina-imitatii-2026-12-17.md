@@ -13,7 +13,9 @@ Explicația cadrelor (pentru editori, pe fiecare card): Cadrele sunt atașate pe
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a95b38ed-4b85-4d59-a4ef-af6ba7284264.mp4
 
 ### a. Direcții generale
-Femeile din imagini au 55-65 de ani, gospodine din România, în bucătării și sufragerii obișnuite. Prezentatoarea are 55-60 de ani, rămâne în halat turcoaz, decupată jos în cadru, peste imagini care se schimbă la 1-2 secunde; poate avea un nume, dar nu spune nicăieri că e medic. Subtitrarea cuvânt cu cuvânt, albă, pe mijloc. Texte mari pe ecran: titlul în două rânduri, „CAPCANA ZAHĂRULUI DE SEARĂ” și dedesubt „de ce nu te poți opri din mâncat seara”; „VOINȚĂ” și „DISCIPLINĂ” tăiate pe tablă; la final „REDUCERE”. Fără text generat pe imagini; textul pe ecran doar în română.
+**Prezentatoarea:** femeie de 55-60 de ani, slabă, cu păr grizonat, creț, până la umeri, lăsat liber; machiaj discret. Poartă bluză medicală turcoaz cu mânecă scurtă și decolteu în V (uniformă de spital, ca în referință) și un ceas negru sport; fără tatuaje vizibile. E decupată de la talie în sus, jos în cadru, peste imagini care se schimbă la 1-2 secunde. Poate avea un nume, dar nu spune nicăieri că e medic.
+**Femeile din imagini:** 55-65 de ani, gospodine din România, în haine de casă: pulover sau bluză tricotată în culori calde (bej, maro, vișiniu), pantaloni de trening sau colanți, părul prins în coc sau scurt. Stau în bucătării și sufragerii obișnuite, nu de catalog.
+Subtitrarea cuvânt cu cuvânt, albă, pe mijloc. Texte mari pe ecran: titlul în două rânduri, „CAPCANA ZAHĂRULUI DE SEARĂ” și dedesubt „de ce nu te poți opri din mâncat seara”; „VOINȚĂ” și „DISCIPLINĂ” tăiate pe tablă; la final „REDUCERE”. Fără text generat pe imagini; textul pe ecran doar în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
@@ -87,7 +89,8 @@ Whoosh scurt la fiecare schimbare de imagine mare (titlu, grafic, 3D); un „cli
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a8f24054-8ff9-4762-a1d6-e5fdbe746bfa.mp4
 
 ### a. Direcții generale
-O singură femeie de 55-65 de ani, acasă, într-o sufragerie luminoasă cu plante, cu produsul în mână tot timpul, ton de prietenă, nu de reclamă. Totul pare filmat cu telefonul, nu în studio. Subtitrarea cu un cuvânt pe ecran, cu majuscule, pe mijloc. Texte pe ecran, pe rând, în B-roll: BERBERINĂ, SCORȚIȘOARĂ, CROM, GINSENG, ZMEURĂ, FĂRĂ ZAHĂR. Fără text generat pe imagini; textul pe ecran doar în română.
+**Femeia:** 55-65 de ani, constituție normală, păr scurt tuns băiețește, blond-platinat sau grizonat; față luminoasă, zâmbitoare, machiaj ușor. Poartă un tricou negru simplu cu decolteu în V, un lănțișor subțire de aur, câteva brățări și un inel. E încadrată de la piept în sus, cu un perete închis la culoare și plante agățate în spate. Ține produsul în mână tot timpul, ton de prietenă, nu de reclamă.
+Totul pare filmat cu telefonul, nu în studio. Subtitrarea cu un cuvânt pe ecran, cu majuscule, pe mijloc. Texte pe ecran, pe rând, în B-roll: BERBERINĂ, SCORȚIȘOARĂ, CROM, GINSENG, ZMEURĂ, FĂRĂ ZAHĂR. Fără text generat pe imagini; textul pe ecran doar în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
@@ -130,7 +133,9 @@ Doar sunetul real: apa turnată în pahar și lingurița pe sticlă, pe b-roll.
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/56656e4d-12b8-4f27-8ae8-f737c6996e94.mp4
 
 ### a. Direcții generale
-Totul în plastilină, același stil și aceleași culori ca în referință. Femeia are 55-65 de ani, păr cărunt. Fără medic, fără halat, fără fiole sau seringi. Text pe ecran la final, pe același fundal cu flaconul: „REDUCERE”. Fără text generat pe imagini; subtitrarea și textul pe ecran doar în română.
+Totul în plastilină, același stil și aceleași culori ca în referință.
+**Femeia din plastilină:** 55-65 de ani, puțin plinuță, cu obraji rotunzi, păr cărunt, creț și bogat, până la umeri. Poartă un pulover gros bej cu model tricotat în romburi roșii și albastre (ca în referință) și pantaloni albaștri. Stă în fotoliu, în sufragerie, cu biblioteca în spate.
+Fără medic, fără halat, fără fiole sau seringi. Text pe ecran la final, pe același fundal cu flaconul: „REDUCERE”. Fără text generat pe imagini; subtitrarea și textul pe ecran doar în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
