@@ -11,7 +11,7 @@ Magazin nou (septembrie 2026), suplimente alimentare plus două produse cosmetic
 
 **Face:** îți dă avatarul, durerea, limbajul exact al clientului, mecanismul de comunicat, obiecțiile, conceptele validate și, cel mai important, **limitele de compliance**. E sursa de adevăr despre CE spunem.
 
-**Nu face:** nu scrie singur scripturile și nu înlocuiește skill-urile de format (`ad-creative-machine-razvan-test-repo`, `imitatie-referinta-1la1-repo`, `drama-ads-razvan-repo`). Alea rămân pentru CUM scriem. Acest skill se citește **înainte**, la research, nu la build.
+**Nu face:** nu scrie singur scripturile și nu înlocuiește skill-urile de format (`ad-creative-machine-repo`, `imitatie-referinta-1la1-repo`, `drama-ads-razvan-repo`). Alea rămân pentru CUM scriem. Acest skill se citește **înainte**, la research, nu la build.
 
 ## Cele 4 reguli de start
 

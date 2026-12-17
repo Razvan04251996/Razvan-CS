@@ -15,7 +15,6 @@ Răzvan, creative strategist. Lucrez doar pe magazinele **Avenora** și **Izvoru
 | Scripturi, direcții pentru editor | `reguli/scripturi.md` |
 
 ## Skill-uri (doar cele din `.claude/skills/`)
-- `ad-creative-machine-razvan-test-repo`: direcție pentru editor, script din referință, script adaptat cu 3 hook-uri.
 - `winner-mentality-razvan-test-repo`: top winnere (ale noastre și ale concurenței), cu hook și unghi.
 - `drama-ads-razvan-repo`: adaptarea unei reclame de referință pe produsul nostru, cadru cu cadru.
 - `produse-avenora-sanatateforte-repo`, `produse-izvorul-sanatatii-repo`: bazele de produs.

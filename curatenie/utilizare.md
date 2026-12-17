@@ -11,7 +11,6 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 ## Skill-uri
 | Skill | Ultima folosire |
 |---|---|
-| ad-creative-machine-razvan-test-repo | adus în repo 2026-12-17, nefolosit încă |
 | winner-mentality-razvan-test-repo | adus în repo 2026-12-17, nefolosit încă |
 | drama-ads-razvan-repo | adus în repo 2026-12-17, nefolosit încă |
 | produse-avenora-sanatateforte-repo | adus în repo 2026-12-17, nefolosit încă |
