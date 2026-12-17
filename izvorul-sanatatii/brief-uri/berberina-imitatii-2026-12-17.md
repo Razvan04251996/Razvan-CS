@@ -13,9 +13,15 @@ Explicația cadrelor (pentru editori, pe fiecare card): Cadrele sunt atașate pe
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a95b38ed-4b85-4d59-a4ef-af6ba7284264.mp4
 
 ### a. Direcții generale
-**Prezentatoarea:** femeie de 55-60 de ani, slabă, cu păr grizonat, creț, până la umeri, lăsat liber; machiaj discret. Poartă bluză medicală turcoaz cu mânecă scurtă și decolteu în V (uniformă de spital, ca în referință), un ceas simplu cu curea de piele și verigheta; fără tatuaje vizibile și fără bijuterii la vedere. E decupată de la talie în sus, jos în cadru, peste imagini care se schimbă la 1-2 secunde. Poate avea un nume, dar nu spune nicăieri că e medic.
-**Femeile din imagini:** 58-68 de ani, pensionare de la sat sau din oraș mic (Moldova, Muntenia, Oltenia), ca publicul produsului. Poartă halat de casă înflorat sau bluză cu vestă tricotată peste, unele cu batic legat la ceafă; părul scurt, vopsit castaniu sau grizonat; verighetă, cercei mici de aur, ochelari de citit. Stau în bucătării de casă cu mușama pe masă și bufet cu borcane, nu în bucătării de catalog.
-Subtitrarea cuvânt cu cuvânt, albă, pe mijloc. Texte mari pe ecran: titlul în două rânduri, „CAPCANA ZAHĂRULUI DE SEARĂ” și dedesubt „de ce nu te poți opri din mâncat seara”; „VOINȚĂ” și „DISCIPLINĂ” tăiate pe tablă; la final „REDUCERE”. Fără text generat pe imagini; textul pe ecran doar în română.
+- Prezentatoarea: 55-60 de ani, slabă, păr grizonat, creț, până la umeri.
+- Haine: bluză medicală turcoaz (ca în referință), ceas cu curea de piele, verighetă; fără tatuaje.
+- Încadrare: de la talie în sus, jos în cadru, peste imagini schimbate la 1-2 secunde.
+- Poate avea nume, dar nu spune că e medic.
+- Femeile din imagini: 58-68 de ani, de la sat sau oraș mic; halat de casă sau vestă tricotată, unele cu batic.
+- Decor: bucătării cu mușama pe masă și bufet cu borcane.
+- Subtitrare: cuvânt cu cuvânt, albă, pe mijloc.
+- Text pe ecran: „CAPCANA ZAHĂRULUI DE SEARĂ” + „de ce nu te poți opri din mâncat seara”; „VOINȚĂ”, „DISCIPLINĂ” tăiate; la final „REDUCERE”.
+- Fără text generat pe imagini; totul în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
@@ -89,8 +95,14 @@ Whoosh scurt la fiecare schimbare de imagine mare (titlu, grafic, 3D); un „cli
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a8f24054-8ff9-4762-a1d6-e5fdbe746bfa.mp4
 
 ### a. Direcții generale
-**Femeia:** 58-68 de ani, pensionară dintr-un oraș mic sau de la sat, constituție normală, păr scurt, vopsit castaniu sau grizonat, coafat simplu; față luminoasă, zâmbitoare, fără machiaj sau foarte puțin. Poartă o bluză simplă închisă la culoare și o vestă tricotată peste, un lănțișor subțire de aur cu cruciuliță, verigheta și cercei mici de aur. E încadrată de la piept în sus, la ea în sufragerie, cu mobila de lemn și plante în ghivece în spate. Ține produsul în mână tot timpul, ton de prietenă, nu de reclamă.
-Totul pare filmat cu telefonul, nu în studio. Subtitrarea cu un cuvânt pe ecran, cu majuscule, pe mijloc. Texte pe ecran, pe rând, în B-roll: BERBERINĂ, SCORȚIȘOARĂ, CROM, GINSENG, ZMEURĂ, FĂRĂ ZAHĂR. Fără text generat pe imagini; textul pe ecran doar în română.
+- Femeia: 58-68 de ani, pensionară de la sat sau oraș mic, păr scurt castaniu sau grizonat.
+- Haine: bluză închisă la culoare, vestă tricotată, lănțișor cu cruciuliță, verighetă, cercei mici.
+- Încadrare: de la piept în sus, în sufragerie, cu mobilă de lemn și plante în spate.
+- Ține produsul în mână tot timpul; ton de prietenă.
+- Filmat cu telefonul, nu în studio.
+- Subtitrare: un cuvânt pe ecran, cu majuscule, pe mijloc.
+- Text pe ecran: BERBERINĂ, SCORȚIȘOARĂ, CROM, GINSENG, ZMEURĂ, FĂRĂ ZAHĂR.
+- Fără text generat pe imagini; totul în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
@@ -133,9 +145,13 @@ Doar sunetul real: apa turnată în pahar și lingurița pe sticlă, pe b-roll.
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/56656e4d-12b8-4f27-8ae8-f737c6996e94.mp4
 
 ### a. Direcții generale
-Totul în plastilină, același stil și aceleași culori ca în referință.
-**Femeia din plastilină:** 58-68 de ani, puțin plinuță, cu obraji rotunzi, păr cărunt, creț și bogat, până la umeri. Poartă un pulover gros bej cu model tricotat în romburi roșii și albastre (ca în referință) și pantaloni albaștri. Stă în fotoliu, în sufragerie, cu biblioteca în spate.
-Fără medic, fără halat, fără fiole sau seringi. Text pe ecran la final, pe același fundal cu flaconul: „REDUCERE”. Fără text generat pe imagini; subtitrarea și textul pe ecran doar în română.
+- Totul în plastilină, cu stilul și culorile din referință.
+- Femeia: 58-68 de ani, plinuță, păr cărunt, creț, până la umeri.
+- Haine: pulover bej cu romburi roșii și albastre, pantaloni albaștri.
+- Decor: fotoliu în sufragerie, bibliotecă în spate.
+- Fără medic, halat, fiole sau seringi.
+- Text pe ecran: „REDUCERE” la final, lângă flacon.
+- Fără text generat pe imagini; totul în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
@@ -180,7 +196,11 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/648f3b0
 Decizie Răzvan (17.12.2026): parazitul devine un personaj, „monstrul poftei de dulce”, fără să spunem că e ceva real în corp.
 
 ### a. Direcții generale
-Rămân scheletul de sticlă și stilul 3D întunecat, apoi bucătăria luminoasă. Monstrul e clar un personaj de poveste (din bomboane și caramel), nu un organism real. Texte pe ecran: „Ziua 3”, „Ziua 7”, „Ziua 10”, „Ziua 12”, „Ziua 14” la începutul fiecărui pas; la final panoul „4,8 STELE, peste 890 de recenzii, RETUR 30 DE ZILE”. Fără text generat pe imagini; subtitrarea și textul pe ecran doar în română.
+- Scheletul de sticlă și stilul 3D întunecat, apoi bucătăria luminoasă.
+- Monstrul: personaj de poveste din bomboane și caramel, nu un organism real.
+- Text pe ecran: „Ziua 3”, „Ziua 7”, „Ziua 10”, „Ziua 12”, „Ziua 14”, la începutul fiecărui pas.
+- Final: panoul „4,8 STELE, peste 890 de recenzii, RETUR 30 DE ZILE”.
+- Fără text generat pe imagini; totul în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
