@@ -55,7 +55,6 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a95b38e
 | 31 | Dar sunt sigură că o să meargă, pentru că am văzut sute de pacienți trecând de la chinul de fiecare seară la liniște și la o viață normală lângă mâncare. | Dar sunt sigură că o să meargă, pentru că am văzut sute de pacienți trecând de la chinul de fiecare seară la liniște și la o viață normală lângă mâncare. | ⚠ „pacienți” ca la 10 |
 | 32 | Nu ești stricată. Nu ai nevoie de mai multă disciplină. Trebuie doar să rezolvi vârful de cortizol. | Nu ești stricată. Nu ai nevoie de mai multă disciplină. Trebuie doar să rezolvi **capcana zahărului de seară.** | produs |
 | 33 | Apasă pe linkul de mai jos. Ia-l pe al tău azi. | Apasă pe linkul de mai jos. Ia-l pe al tău azi. | — |
-| 34 | (nu există) | **Supliment alimentar. Dacă iei tratament, întreabă-ți medicul.** (+ textul lung pe ecran) | regulă de magazin: disclaimer obligatoriu |
 
 ### c. Hook-uri
 - H1: Dacă nu te poți opri din mâncat seara, oricât de cuminte ai fi peste zi, ai căzut în capcana zahărului de seară și îți arăt cum s-o rezolvi.
@@ -73,7 +72,7 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a95b38e
 - Pas 8. Totul într-un singur produs. Ce schimbăm: flaconul nostru, picăturile puse într-un pahar mic cu apă, eticheta noastră.
 - Pas 9. Transformarea: liniște seara. Ce schimbăm: femeile de 55-65 de ani; congelatorul cu înghețată și frigiderul noaptea rămân.
 - Pas 10. Stoc, garanție. Ce schimbăm: pagina noastră de produs; „Retur 30 de zile, banii înapoi”.
-- Pas 11. Dovadă și CTA. Ce schimbăm: fără poze înainte/după cu burta (doar femei liniștite la masă); finalul cu flaconul nostru, „3+1 GRATIS” doar dacă îl confirmi; disclaimerul pe ecran.
+- Pas 11. Dovadă și CTA. Ce schimbăm: fără poze înainte/după cu burta (doar femei liniștite la masă); finalul cu flaconul nostru, „3+1 GRATIS” doar dacă îl confirmi.
 
 ### e. Voce
 Prezentatoarea, femeie de 55-60 de ani, care vorbește ca o vecină pricepută care îți explică la o cafea ce a aflat: sigură pe ea, caldă, alertă, fără grabă de vânzător. Urcă tonul la întrebări și la „nu e vina ta”, face o pauză scurtă înainte de fiecare ingredient, apasă pe „capcana”, „nu e voință”, „patru lucruri”. La poveștile oamenilor vorbește mai încet și zâmbește. Accent neutru.
@@ -85,7 +84,7 @@ Misterioasă, cu tensiune ușoară la problemă și la cauză; de la ingrediente
 Whoosh scurt la fiecare schimbare de imagine mare (titlu, grafic, 3D); un „clic” la X-ul roșu de pe tablă.
 
 ### h. Direcții generale
-Femeile din imagini au 55-65 de ani, gospodine din România, în bucătării și sufragerii obișnuite. Prezentatoarea rămâne în halat, dar nu spune nicăieri că e medic și nu are nume sau titlu pe ecran. Fără text generat pe imagini; subtitrarea cuvânt cu cuvânt, doar în română. Fără foi de analize cu cifre. Disclaimerul pe ecran minim 3 secunde la final.
+Femeile din imagini au 55-65 de ani, gospodine din România, în bucătării și sufragerii obișnuite. Prezentatoarea rămâne în halat și poate avea un nume, dar nu spune nicăieri că e medic. Fără text generat pe imagini; subtitrarea cuvânt cu cuvânt, doar în română.
 
 ---
 
@@ -111,7 +110,6 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a8f2405
 | 6 | Îmi fac o cană după cină și îmi place mult să am ceva cald de sorbit, în loc să mă duc imediat să caut ceva dulce. | **Iau 30 de picături înainte de masă, într-un pahar mic cu apă,** și îmi place mult să am ceva de sorbit, în loc să mă duc imediat să caut ceva dulce. | administrare (pe pagină) |
 | 7 | Și chiar are gust foarte bun, ceea ce, evident, contează. | Și chiar are gust foarte bun, **de zmeură,** ceea ce, evident, contează. | produs |
 | 8 | Dacă tot îl beau în fiecare zi, măcar să-mi placă. | Dacă tot **le iau** în fiecare zi, măcar să-mi placă. | produs |
-| 9 | (nu există) | **Supliment alimentar. Dacă iei tratament, întreabă-ți medicul.** (+ textul lung pe ecran) | regulă de magazin: disclaimer obligatoriu |
 
 ### c. Hook-uri
 - H1: De ce oare pot să mănânc de seară și, după o oră, brusc am nevoie de ceva dulce?
@@ -135,7 +133,7 @@ Fericită și liniștită, un pat discret de chitară sau pian, fără schimbare
 Doar sunetul real: apa turnată în pahar și lingurița pe sticlă, pe b-roll.
 
 ### h. Direcții generale
-O singură femeie de 55-65 de ani, acasă, într-o sufragerie luminoasă cu plante. Totul pare filmat cu telefonul, nu în studio. Fără text generat pe imagini; subtitrarea cu un cuvânt pe ecran, doar în română. Disclaimerul pe ecran minim 3 secunde la final.
+O singură femeie de 55-65 de ani, acasă, într-o sufragerie luminoasă cu plante. Totul pare filmat cu telefonul, nu în studio. Fără text generat pe imagini; subtitrarea cu un cuvânt pe ecran, doar în română.
 
 ---
 
@@ -161,7 +159,6 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/56656e4
 | 6 | Ele sprijină drumul pe care corpul tău îl folosește deja ca să-ți spună că ți-a ajuns. | **Ea** sprijină drumul pe care corpul tău îl folosește deja ca să-ți spună că ți-a ajuns. | ⚠ claim nepus pe pagină; varianta sigură: „Iar cromul contribuie la menținerea nivelului normal al glicemiei.” |
 | 7 | NativeMed te pune în legătură online cu un medic autorizat din SUA, ca să scapi de zgomotul mâncării pentru totdeauna. | **Berberină 7 în 1 îți pune berberina, cromul și încă cinci ingrediente într-un singur flacon,** ca să scapi de zgomotul mâncării pentru totdeauna. | produs ⚠ „pentru totdeauna” e promisiune; varianta sigură: „ca să-ți fie mai ușor cu poftele” |
 | 8 | Pentru o perioadă limitată, primești a patra lună gratis la un plan de trei luni. | Pentru o perioadă limitată, **primești al patrulea flacon gratis când iei trei.** | ofertă (3+1 GRATIS de pe pagină) |
-| 9 | (nu există) | **Supliment alimentar. Dacă iei tratament, întreabă-ți medicul.** (+ textul lung pe ecran) | regulă de magazin: disclaimer obligatoriu |
 
 ### c. Hook-uri
 - H1: Ți se pare cunoscut? Ai mâncat deja, dar tot la mâncare te gândești.
@@ -174,7 +171,7 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/56656e4
 - Pas 3. Foame tot timpul. Ce schimbăm: aceeași femeie, îngropată în mâncăruri românești.
 - Pas 4. Ce lucrează pe același semnal. Ce schimbăm: în mână e flaconul nostru cu picurător, din plastilină, nu fiola cu „GLP-1”; între intestin și creier.
 - Pas 5. Produsul. Ce schimbăm: fără medicul pe laptop; ea ia picăturile într-un pahar mic cu apă, apoi zâmbește liniștită pe canapea.
-- Pas 6. Oferta. Ce schimbăm: „3+1 GRATIS” și flaconul nostru pe același fundal; disclaimerul pe ecran.
+- Pas 6. Oferta. Ce schimbăm: „3+1 GRATIS” și flaconul nostru pe același fundal.
 
 ### e. Voce
 Naratoare, femeie de 35-45 de ani, ca o prezentatoare de documentar pentru familie: calmă, caldă, clară, fără să vândă. Pauză scurtă după „Ți se pare cunoscut?”. Apasă pe „mult mai slab”, „mereu flămândă” și pe „gratis”. Accent neutru.
@@ -186,7 +183,7 @@ Jucăușă și caldă la început, devine puțin tristă la „mereu flămândă
 „Pop” moale când apar mâncărurile; whoosh la rotirea săgeților; o ploaie de mâncare care cade când e îngropată.
 
 ### h. Direcții generale
-Totul în plastilină, același stil și aceleași culori ca în referință. Femeia are 55-65 de ani. Fără medic, fără halat, fără fiole sau seringi. Fără text generat pe imagini; subtitrarea doar în română. Disclaimerul pe ecran minim 3 secunde la final.
+Totul în plastilină, același stil și aceleași culori ca în referință. Femeia are 55-65 de ani. Fără medic, fără halat, fără fiole sau seringi. Fără text generat pe imagini; subtitrarea doar în română.
 
 ---
 
@@ -232,7 +229,6 @@ Decizie Răzvan (17.12.2026): parazitul devine un personaj, „monstrul poftei d
 | 25 | Suplimentele dulci îl hrănesc pe hoț. Formula noastră fără zahăr îl distruge. | Suplimentele dulci îl hrănesc pe hoț. Formula noastră fără zahăr îl distruge. | „fără zahăr” e adevărat (eritritol și stevia) ⚠ „îl distruge” |
 | 26 | Cu nota 4,7, peste 1.600 de recenzii și garanție de 60 de zile cu banii înapoi, e timpul să-ți iei burta înapoi. | Cu nota **4,8**, peste **890** de recenzii și **retur de 30 de zile** cu banii înapoi, e timpul să-ți iei burta înapoi. | cifrele noastre ⚠ research-ul spune că recenziile de pe pagină nu sunt credibile; confirmi dacă le folosim |
 | 27 | Apasă pe linkul de mai jos ca să încerci Digestion Plus fără risc, azi, înainte să se termine reducerea fulger. | Apasă pe linkul de mai jos ca să încerci **Berberină 7 în 1** fără risc, azi, înainte să se termine reducerea. | produs |
-| 28 | (nu există) | **Supliment alimentar. Dacă iei tratament, întreabă-ți medicul.** (+ textul lung pe ecran) | regulă de magazin: disclaimer obligatoriu |
 
 ### c. Hook-uri
 - H1: Poftele alea puternice de dulce cărora nu le poți rezista? Nu e lipsă de voință. E monstrul poftei de dulce din burta ta, care îi trimite semnale creierului ca să-l hrănești.
@@ -249,7 +245,7 @@ Decizie Răzvan (17.12.2026): parazitul devine un personaj, „monstrul poftei d
 - Pas 7. Ziua 12 și ziua 14. Ce schimbăm: textul „Ziua 12”, „Ziua 14”; culoarul cu dulciuri românești (napolitane, ciocolată, jeleuri).
 - Pas 8. Toate aveau o singură cauză. Ce schimbăm: nimic.
 - Pas 9. Produsul și gustul. Ce schimbăm: flaconul nostru cu picurător, paharul cu puțină apă și zmeură pe masă, în locul borcanului verde și al limonadei.
-- Pas 10. Dovadă, garanție, CTA. Ce schimbăm: panoul „4,8 STELE, peste 890 de recenzii, RETUR 30 DE ZILE”, în română; disclaimerul pe ecran la final.
+- Pas 10. Dovadă, garanție, CTA. Ce schimbăm: panoul „4,8 STELE, peste 890 de recenzii, RETUR 30 DE ZILE”, în română.
 
 ### e. Voce
 Narator bărbat, 45-55 de ani, voce joasă și gravă, ca un povestitor de documentar care îți dezvăluie un secret: rar, sigur pe el, cu pauze după „Nu sunt.” și după fiecare „Ziua X”. La început e misterios și apăsat pe „monstrul”, „hrănești”; de la ziua 3 devine tot mai luminos și mai cald, iar la final e liniștit și convingător. Accent neutru.
@@ -261,4 +257,4 @@ Misterioasă și întunecată, cu tensiune, până la „o singură cauză”; d
 Bâzâit electric la fulgerele roz spre creier; mârâit scurt al monstrului; spargere de sticlă la scutul spart; whoosh la fiecare „Ziua X”; picătură în pahar la produs.
 
 ### h. Direcții generale
-Rămân scheletul de sticlă și stilul 3D întunecat, apoi bucătăria luminoasă. Monstrul e clar un personaj de poveste (din bomboane și caramel), nu un organism real. Fără text generat pe imagini; „Ziua X” și subtitrarea doar în română. Fără foi de analize cu cifre. Disclaimerul pe ecran minim 3 secunde la final.
+Rămân scheletul de sticlă și stilul 3D întunecat, apoi bucătăria luminoasă. Monstrul e clar un personaj de poveste (din bomboane și caramel), nu un organism real. Fără text generat pe imagini; „Ziua X” și subtitrarea doar în română.
