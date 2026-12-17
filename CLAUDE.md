@@ -22,7 +22,7 @@ Răzvan, creative strategist. Lucrez doar pe magazinele **Avenora** și **Izvoru
 - `imitatie-referinta-1la1-repo`: imitație 90-100% după o reclamă de referință.
 - `ad-creative-machine-repo`: sistemul de bază pentru scripturi, hook-uri, copy și strategie creativă.
 - `winner-mentality-repo`: varianta originală a colegilor pentru winnere (implicit folosim `winner-mentality-razvan-test-repo`).
-- `ugc-ad-script-generator-repo`: script UGC și profilul clientului ideal pornind de la produs.
+- `hook-andromeda-repo`: hook-uri noi pe modelele After Andromeda, cu cuvinte-cheie de problemă și inspirație din SUA.
 - `ugc-oameni-reali-repo`: scripturi UGC pentru oamenii reali care filmează pentru noi.
 
 ## Unde se pun lucrurile

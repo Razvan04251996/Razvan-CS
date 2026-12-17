@@ -19,7 +19,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | imitatie-referinta-1la1-repo | adus în repo 2026-12-17, nefolosit încă |
 | ad-creative-machine-repo | adus în repo 2026-12-17, nefolosit încă |
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
-| ugc-ad-script-generator-repo | adus în repo 2026-12-17, nefolosit încă |
+| hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
 | ugc-oameni-reali-repo | adus în repo 2026-12-17, nefolosit încă |
 
 ## Fișiere de reguli

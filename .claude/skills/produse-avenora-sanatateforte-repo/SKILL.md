@@ -74,8 +74,6 @@ skill-produse/
     MAG/ POST/ LIMF/ TENS/ MAN/ COL/ VEN/
       knowledge.md             (descriere fizica, componente reale, claims, greseli de evitat, texte)
       poze/README.md           (doar inventarul pozelor; pozele se iau de pe landing page)
-  CHECKLIST-poze.md            (ce poze exista / lipsesc, per produs)
-  GHID-FOTO-depozit.md         (cum se fac pozele in depozit, per produs)
 ```
 
 ## Flux de folosire (la FIECARE script, hook, directie sau brief)

@@ -17,8 +17,6 @@ Nu se folosește pentru reclame făcute integral cu AI.
 
 ## Pasul 0: Jurnalul
 
-Dacă există link de card Trello, încarcă întâi `log-credite`, o singură dată pe conversație.
-
 ## Pasul 1: Ședința de filmare
 
 Din cerere afli: **cine filmează** și **ce produse, câte scripturi pe fiecare**. De regulă, pe o ședință: **Manu 6 scripturi, ceilalți 4**. Ea îți spune exact împărțirea pe produse; dacă nu o spune, întreabă doar asta.
@@ -107,15 +105,15 @@ La fiecare script al lui Manu, la **De verificat** pui ce ar putea fi respins de
 
 Pe lângă research-ul de unghiuri, pentru fiecare script:
 1. **TrendTrack SUA:** `search_ads` cu `ad_countries` US, limbă en, sortat după reach și după zile active, căutări de 1-2 cuvinte pe problemă, `max_ads_per_brand` 1. Caută mai ales UGC cu același tip de om (seniora care povestește, specialistul care explică, bărbatul care povestește). Notează hook, unghi, cât a rulat, cu link TrendTrack.
-2. Urmează pașii de research din `hook-andromeda` (banca de cuvinte-cheie, adaptarea la România, nivel de preluare 1:1 sau doar structura).
+2. Urmează pașii de research din `hook-andromeda-repo` (banca de cuvinte-cheie, adaptarea la România, nivel de preluare 1:1 sau doar structura).
 3. Notează ce sursă nu a putut fi citită. Nu inventa surse, cifre, studii sau testimoniale. Citatele rămân sub 15 cuvinte, restul reformulat.
 
 ## Pasul 7: Scrierea
 
-Încarcă și folosește cele trei skill-uri, fiecare pentru partea lui (fără onboarding-ul, prezentarea sau fișierele lor):
+Încarcă și folosește cele două skill-uri, fiecare pentru partea lui, plus ritmul de mai jos (fără onboarding-ul, prezentarea sau fișierele lor):
 - **`ad-creative-machine-repo`:** framework-ul de script (structura emoțională, Romanian language layer, quality gate).
-- **`hook-andromeda`:** hook-urile: cuvânt-cheie de problemă în prima propoziție, ton mediu și dur, inspirație din SUA. Pe UGC: 3 hook-uri pe script, în chat, nu în Word.
-- **`ugc-ad-script-generator-repo`:** profilul clientului ideal dedus din produs și ritmul pe bătăi: problemă → ce a încercat și n-a mers → soluția → o dovadă concretă și credibilă → CTA ca recomandare de prieten. Regula „citește-l cu voce tare; dacă sună scris, rescrie-l”. Avatarul de acolo se înlocuiește cu persoana reală; promptul Higgsfield nu se face.
+- **`hook-andromeda-repo`:** hook-urile: cuvânt-cheie de problemă în prima propoziție, ton mediu și dur, inspirație din SUA. Pe UGC: 3 hook-uri pe script, în chat, nu în Word.
+- **Ritmul pe bătăi** (preluat din fostul `ugc-ad-script-generator`): profilul clientului ideal dedus din produs și ritmul pe bătăi: problemă → ce a încercat și n-a mers → soluția → o dovadă concretă și credibilă → CTA ca recomandare de prieten. Regula „citește-l cu voce tare; dacă sună scris, rescrie-l”. Avatarul de acolo se înlocuiește cu persoana reală; promptul Higgsfield nu se face.
 
 ### Croit pe persoană
 

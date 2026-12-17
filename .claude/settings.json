@@ -19,7 +19,9 @@
     "ugc-ad-script-generator:ugc-ad-script-generator": "off",
     "ugc-ad-script-generator": "off",
     "ugc-oameni-reali:ugc-oameni-reali": "off",
-    "ugc-oameni-reali": "off"
+    "ugc-oameni-reali": "off",
+    "hook-andromeda:hook-andromeda": "off",
+    "hook-andromeda": "off"
   },
   "permissions": {
     "deny": [
@@ -42,7 +44,9 @@
       "Skill(ugc-ad-script-generator:ugc-ad-script-generator)",
       "Skill(ugc-ad-script-generator)",
       "Skill(ugc-oameni-reali:ugc-oameni-reali)",
-      "Skill(ugc-oameni-reali)"
+      "Skill(ugc-oameni-reali)",
+      "Skill(hook-andromeda:hook-andromeda)",
+      "Skill(hook-andromeda)"
     ]
   }
 }
