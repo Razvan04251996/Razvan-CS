@@ -1,4 +1,4 @@
-# Berberină 7 în 1: reclame de referință din SUA (17.12.2026)
+# Berberină 7 în 1: 30 de reclame de referință din SUA (17.12.2026)
 
 Sursă: Meta Ad Library (SUA), prin Firecrawl / Adyntel. TrendTrack nu a putut fi folosit (cota de membru consumată până pe 30.12.2026).
 Unghiurile vin din fișa de research `berberina-7in1-research-2026-11-10.pdf` (incompletă) plus o căutare scurtă pe piața din SUA.
@@ -44,8 +44,27 @@ Durata = câte zile a rulat reclama (până azi sau până la oprire). Link: `ht
 19. **SugarMD Super Berberine**, nou (0 zile), ID 1862993694894964. Berberină plus scorțișoară Ceylon, „makes everyday metabolic support simple and convenient”: aproape aceleași ingrediente ca la noi.
 20. **SugarMD Advanced Glucose Support**, 2 zile, ID 1786919992377933. Ofertă „60% OFF + BOGO”: model pentru comunicarea 3+1.
 
+## g. Mai multe ingrediente într-o singură capsulă (structura „7 în 1”)
+
+21. **Dr. Berg**, 15 zile, ID 1165724636419289. „Seven nutrients in one capsule.” Exact structura noastră: numărul de ingrediente, apoi de ce stau împreună.
+22. **Dr. Berg**, 15 zile, ID 3334999733556608. „Simple gut math: … = one capsule a day. No complicated stack.” Aritmetica simplității.
+23. **BIOptimizers**, 29 zile, ID 1162138463064724. „Most magnesium gives you one form. Magnesium Breakthrough gives you 7, working together.” Alt produs, dar același argument: 7 împreună față de unul singur.
+24. **BIOptimizers**, 10 zile, video, ID 1116823231391943. „Tried magnesium before and didn't feel anything? You're not alone.” Pentru cei „arși” de berberina în capsule.
+25. **Physician's Choice**, 30 zile, ID 2636473883483531. „Bloated after meals…? … fixes both in two daily steps.” Disconfortul de după masă și o rutină simplă.
+
+## h. Pofta, semnele și creatorul care recomandă
+
+26. **Dr. Berg**, 22 zile, ID 2425521728203924. „That afternoon crash. The 3am wake ups. … The sugar cravings you cannot shut off.” Listă de semne pe care omul le recunoaște, apoi cauza ascunsă.
+27. **BIOptimizers**, 5 zile, video, ID 793558836769743. Creatoare care face micul dejun și zice „comentează și îți trimit linkul la berberina pe care o iau”. Berberină prin UGC de bucătărie.
+28. **Physician's Choice**, 8 zile, video, ID 1191031976763636. „Snack smarter, feel fuller.” Pofta dintre mese, cu un format „stick” ușor de luat.
+
+## i. Gust bun, fără zahăr, totul într-o rutină
+
+29. **Goli**, 239 zile, video, ID 1508430923910327. „All in one delicious daily routine.” Rutină simplă și gustoasă, cea mai longevivă din runda a doua.
+30. **Goli**, 101 zile, video, ID 1257291716470517. „Zero Sugar. Can you believe it?!” Surpriza că un supliment bun la gust nu are zahăr (la noi: eritritol și stevia).
+
 ## Ce lipsește
 
-- Încă 10 referințe până la 30. Fără TrendTrack, fiecare brand verificat în Meta Ad Library costă 5 credite Firecrawl.
+- Referințele 23-25 și 29-30 sunt pe alte produse (magneziu, digestie, gumițe), dar folosesc aceeași soluție: mai multe ingrediente într-un singur produs simplu și gustos.
 - Nu am găsit reclame cu picături de berberină pe Meta în SUA (Clean Nutra vinde pe TikTok Shop).
 - Nu am văzut videoclipurile, doar textul și metadatele. Formatul vizual se verifică la deschiderea linkului.
