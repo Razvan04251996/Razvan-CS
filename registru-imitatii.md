@@ -7,6 +7,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | ID Facebook Ad Library | ID TrendTrack | Hash MP4 | Brand | Produsul nostru | Link card | Data |
 |---|---|---|---|---|---|---|
 | negasit (cota TrendTrack epuizata) | negasit (cota TrendTrack epuizata) | 98e1f955932bd9fb12d7a299bb0daebd834ff881f0f0014d51723693aa9ee3b9 | SkinCu „povestea Elaine” (ulei de corp) | Crema Venin Albine | https://trello.com/c/uEJrxT2B | 15.12.2026 |
+| negăsit | negăsit | ca315106c42be8eff8400ee61ea6f77e198d900a9133a69079823e9e5bbc2cff (MP4 a95b38ed-4b85-4d59-a4ef-af6ba7284264) | Nectar Calm (prezentatoare în halat, cortizol de seară) | Berberină 7 în 1 | https://trello.com/c/Zb4HX5TD | 17.12.2026 |
+| 1242635515117374 | facebook_1242635515117374 | 3aad031369792376341cf0f4474e47094592a23c371112d6f964c2f90543adb8 (MP4 a8f24054-8ff9-4762-a1d6-e5fdbe746bfa) | Herbaly Glucose Tea (UGC, dulce după masă) | Berberină 7 în 1 | https://trello.com/c/v8GSnS45 | 17.12.2026 |
+| 1655383342300713 (probabil) | facebook_1655383342300713 (probabil) | 1fbbbefb764cc99d7955fec36dace2074fc8f52890377dafa10863acc67860bc (MP4 56656e4d-12b8-4f27-8ae8-f737c6996e94) | NativeMed (plastilină, semnalul de sațietate) | Berberină 7 în 1 | https://trello.com/c/TAeYolez | 17.12.2026 |
+| negăsit | negăsit | fc530073a2d8aee4616ec1426e713aa842d168fdea4217c1e943265d59deb6c1 (MP4 648f3b03-5fb3-47f4-8856-bf9562796c3d) | Digestion Plus (schelet de sticlă 3D, parazit → monstrul poftei de dulce) | Berberină 7 în 1 | https://trello.com/c/a6rSgD97 | 17.12.2026 |
 | negasit | negasit | 1acaa980f37d2de5f91e1e9addc2fc94d1e33bba313b910ece34d6d7c5aefccc | SkinCu „dermis collapse”, femeia din plafar (ulei de corp) | Crema Venin Albine | https://trello.com/c/ETPVts2v | 15.12.2026 |
 | negasit | negasit | ed57919b2ba2553fc6eedc01100dc0f2dffe5b51122d7346da04ae605d213d71 | Zyren „last day” (crema gat) | Crema Venin Albine | https://trello.com/c/OXSE0y9e | 15.12.2026 |
 | 3114671525410284 | facebook_3114671525410284 | f36a57d76b6edca886b407c9c3e70c60138ef77bb1282269d4a8bf3773aee525 | Hey Bud neck serum „8 weeks ago” | Crema Venin Albine | https://trello.com/c/DrQwaMur | 15.12.2026 |

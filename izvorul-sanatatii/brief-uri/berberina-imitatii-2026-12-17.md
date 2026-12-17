@@ -106,7 +106,7 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a8f2405
 | 2 | Încerc de ceva vreme să fiu mai atentă la ce fac după cină și asta e ceva ce am adăugat. | Încerc de ceva vreme să fiu mai atentă la ce fac **înainte de masă** și asta e ceva ce am adăugat. | administrare (pe pagină: înainte de masă) |
 | 3 | E ceaiul Herbaly Glucose. | **Sunt picăturile Berberină 7 în 1.** | produs |
 | 4 | Are o grămadă de ingrediente faine: schinduf, scorțișoară, ghimbir, ginseng, organic, fără zahăr, | Are o grămadă de ingrediente faine: **berberină, scorțișoară Ceylon, crom, ginseng, aromă naturală de zmeură,** fără zahăr, | ingrediente (de pe pagină) |
-| 5 | iar plicurile-piramidă chiar se pot composta. | **iar sunt picături, fără capsule de înghițit.** | produs (pagina: „fără capsule de înghițit”) |
+| 5 | iar plicurile-piramidă chiar se pot composta. | **și sunt picături, fără capsule de înghițit.** | produs (pagina: „fără capsule de înghițit”) |
 | 6 | Îmi fac o cană după cină și îmi place mult să am ceva cald de sorbit, în loc să mă duc imediat să caut ceva dulce. | **Iau 30 de picături înainte de masă, într-un pahar mic cu apă,** și îmi place mult să am ceva de sorbit, în loc să mă duc imediat să caut ceva dulce. | administrare (pe pagină) |
 | 7 | Și chiar are gust foarte bun, ceea ce, evident, contează. | Și chiar are gust foarte bun, **de zmeură,** ceea ce, evident, contează. | produs |
 | 8 | Dacă tot îl beau în fiecare zi, măcar să-mi placă. | Dacă tot **le iau** în fiecare zi, măcar să-mi placă. | produs |
