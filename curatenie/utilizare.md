@@ -26,6 +26,6 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 |---|---|
 | reguli/general.md | 2026-12-17 |
 | reguli/avenora.md | creat 2026-12-17 |
-| reguli/izvorul-sanatatii.md | creat 2026-12-17 |
+| reguli/izvorul-sanatatii.md | 2026-12-17 |
 | reguli/hook-uri.md | creat 2026-12-17 |
 | reguli/scripturi.md | creat 2026-12-17 |
