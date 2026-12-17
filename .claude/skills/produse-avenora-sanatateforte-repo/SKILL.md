@@ -535,9 +535,9 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 - C3 Mostenire apicola (advertorial 49-65): "Bunicile stiau. Noi am uitat." Fara origine inventata.
 - C4 Maini: "Fata poti sa o machiezi. Mainile, nu."
 - C5 Saptamana 3 (onestitate, scade retururile): "Saptamana 3 e cand majoritatea renunta. Si e exact cand incepe sa se vada."
-- C6 1+1 GRATIS 99 lei (recomandare, nu oferta existenta): "Al doilea borcan e pentru cine vrei tu."
+- C6 Reducere (recomandare): in reclama spunem doar ca e la reducere, fara 1+1 si fara pret (regula din 17.12.2026).
 - De testat: vanatai pe piele subtire (zero risc, zero competitie); piele uscata iarna; "ia-i mamei tale".
-- Hook-uri verbatim: "Anul trecut era unul. Acum sunt sapte." / "280 de lei consultatia. Inainte sa te atinga cineva." / "Furnicatura din primele minute? Aia e semnul ca lucreaza." / "Stiu. Ai mai auzit asta. De cinci ori." / "Nu platesti nimic pana nu tii borcanul in mana." / "Crema e galbena. De aia." / "60 de grame. Doua luni. 60 de lei." / "Mi-am dat seama ca imi tin mainile sub masa" / "M-am uitat la pozele de Craciun si nu eram in niciuna" / "Nu tu ai gresit. Cremele obisnuite doar hidrateaza suprafata"
+- Hook-uri verbatim: "Anul trecut era unul. Acum sunt sapte." / "280 de lei consultatia. Inainte sa te atinga cineva." / "Furnicatura din primele minute? Aia e semnul ca lucreaza." / "Stiu. Ai mai auzit asta. De cinci ori." / "Nu platesti nimic pana nu tii borcanul in mana." / "Crema e galbena. De aia." / "60 de grame. Doua luni." / "Mi-am dat seama ca imi tin mainile sub masa" / "M-am uitat la pozele de Craciun si nu eram in niciuna" / "Nu tu ai gresit. Cremele obisnuite doar hidrateaza suprafata"
 - Executie: incepi cu pielea/mecanismul, niciodata cu borcanul; UGC feminin "Am descoperit" sau faceless cu text mare; 15-25s; real, serios; dovezi: crema galbena macro, borcan langa moneda, maini reale cu vene, sigiliu, curier + cash. Vina mutata de pe ea pe exterior. Furnicatura pre-incadrata: usoara, trece.
 
 #### Ce putem si ce NU putem afirma (compliance)
@@ -548,7 +548,7 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 - Formulari sigure: "inainte sa ajungi la clinica, incearca asta"; "nu mai lasa lucrurile asa cum sunt"; "cand ai observat ultima data ca s-a facut mai mare?"; "Inmoaie si exfoliaza pielea intarita".
 - Negi: cel mult in hook, verbe cosmetice dupa, reducere progresiva.
 - Avertismente: test patch 24h; evita conturul ochilor; SPF; "Daca o pata isi schimba forma, culoarea sau sangereaza, mergi la medic."
-- Pretul din reclama = pretul incasat de curier.
+- Fara pret si fara oferta (1+1, -50%) in reclame; spunem doar ca e la reducere / e oferta (17.12.2026). Liniile cu oferta de la produse raman doar ca informatie despre site.
 
 #### Lacune / de verificat
 - Procentul de venin; testimonialul "Dr. Elena Vasilescu" si "87%".

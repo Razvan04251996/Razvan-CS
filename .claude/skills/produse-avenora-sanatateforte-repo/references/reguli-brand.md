@@ -27,7 +27,7 @@ Reperele de brand (logo, culori, fonturi, badge-uri), ca directiile pentru edito
 > Logo-urile in PNG transparent inca lipsesc fizic in `assets/logos/` — culorile sunt extrase vizual din logo-urile trimise (eyeballed).
 
 ## Badge-uri reutilizabile (`assets/badge-uri/`)
-- "1+1 GRATIS"
+- "1+1 GRATIS" (nu se mai foloseste in reclame, regula din 17.12.2026: doar "REDUCERE")
 - "REDUCERE X%"
 - "STOC LIMITAT"
 - "LIVRARE GRATUITA" (daca e cazul)

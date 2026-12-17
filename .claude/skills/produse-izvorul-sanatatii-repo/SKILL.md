@@ -332,7 +332,7 @@ Aceleași 7 arhetipuri se repetă pe toate produsele. Fiecare fișă spune care 
 7. **Medici cu nume pe pagini.** „Dr. Ramona Popescu” (FicatProtect), „Dr. Mihai Georgescu” (ProstatoForte), „Dr. Cristina Dobre” (RenalProtect), „Rodica Ionescu” (HemoroCalmin), „Ionel Sava” (Parfum de gură), plus cel de pe MagneZen: fără date verificabile, exact tiparul rețelei cu medici falși destructurate de DIICOT în 2026. Niciunul nu apare în reclame fără acord scris.
 8. **Știri TV și emisiuni fictive.** Formatul e folosit masiv de fraude (canale clonate, deepfake-uri cu prezentatori cunoscuți). Pe toate produsele: canal vizibil inventat, fără logo sau sigle care seamănă cu unele reale, fără prezentatori sau medici care seamănă cu persoane reale.
 9. **Meta, atribute personale:** regula „fără «Ai X?» la persoana a II-a” se aplică și pe primary text, nu doar pe hook („Unul din trei români... Ai putea fi unul dintre ei” e la fel de interzis). Doar persoana I, a III-a sau prevalență generală.
-10. **Prețul în reclame.** Research-ul recomandă fără preț în lei în CTA-ul video (oferta „1+1” da, suma nu); prețul tăiat (180 / 179,98 lei) se folosește doar dacă a fost prețul real în ultimele 30 de zile.
+10. **Prețul și oferta în reclame (17.12.2026, decizia lui Răzvan):** fără preț și fără oferta de pe site (1+1, 3+1, -50%) în scripturi, hook-uri și brief-uri. Spunem doar „e la reducere” / „e ofertă”. Liniile „Ofertă:” de la produse rămân doar ca informație despre site.
 
 ## Ce lipsește și trebuie cerut
 
