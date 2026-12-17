@@ -14,7 +14,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | winner-mentality-razvan-test-repo | adus în repo 2026-12-17, nefolosit încă |
 | drama-ads-razvan-repo | adus în repo 2026-12-17, nefolosit încă |
 | produse-avenora-sanatateforte-repo | adus în repo 2026-12-17, nefolosit încă |
-| produse-izvorul-sanatatii-repo | adus în repo 2026-12-17, nefolosit încă |
+| produse-izvorul-sanatatii-repo | 2026-12-17 |
 | imitatie-referinta-1la1-repo | adus în repo 2026-12-17, nefolosit încă |
 | ad-creative-machine-repo | adus în repo 2026-12-17, nefolosit încă |
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
