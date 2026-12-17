@@ -187,3 +187,78 @@ Jucăușă și caldă la început, devine puțin tristă la „mereu flămândă
 
 ### h. Direcții generale
 Totul în plastilină, același stil și aceleași culori ca în referință. Femeia are 55-65 de ani. Fără medic, fără halat, fără fiole sau seringi. Fără text generat pe imagini; subtitrarea doar în română. Disclaimerul pe ecran minim 3 secunde la final.
+
+---
+
+## 4. Digestion Plus: scheletul de sticlă, zilele 3-14 (3D) — parazitul înlocuit cu „monstrul poftei de dulce”
+
+Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/648f3b03-5fb3-47f4-8856-bf9562796c3d.mp4
+Decizie Răzvan (17.12.2026): parazitul devine un personaj, „monstrul poftei de dulce”, fără să spunem că e ceva real în corp.
+
+### a. Ce păstrăm obligatoriu
+1. Scheletul de sticlă cu burta luminată și monstrul care stă înăuntru și trimite fulgere roz spre creier.
+2. Lista celor cinci necazuri spuse pe rând, apoi „nu sunt probleme separate, au o singură cauză”.
+3. Cronologia pe zile, cu „Ziua X” spusă la început de fiecare pas, și scheletul care se înveselește de la o zi la alta.
+4. Culoarul cu dulciuri la final, unde scheletul trece pe lângă punga de jeleuri fără să-i pese.
+5. Recapitularea finală a celor cinci necazuri, apoi produsul în bucătăria luminoasă și panoul cu stele.
+
+### b. Script
+| # | Original (tradus fidel) | Scriptul nostru | Motiv |
+|---|---|---|---|
+| 1 | Poftele alea puternice de dulce cărora nu le poți rezista? Nu e lipsă de voință. | Poftele alea puternice de dulce cărora nu le poți rezista? Nu e lipsă de voință. | — |
+| 2 | E un parazit din intestinul tău care îi trimite semnale creierului ca să-l hrănești. | E **monstrul poftei de dulce** din **burta** ta, care îi trimite semnale creierului ca să-l hrănești. | personaj nou (decizia ta) |
+| 3 | De fiecare dată când cedezi, hrănești monstrul. | De fiecare dată când cedezi, hrănești monstrul. | — |
+| 4 | Dacă te simți în ultima vreme balonată, obosită și cu mintea încețoșată, trebuie să te uiți la asta. | Dacă te simți în ultima vreme balonată, obosită și cu mintea încețoșată, trebuie să te uiți la asta. | ⚠ simptome care nu sunt pe pagină; varianta sigură: „Dacă te simți în ultima vreme obosită după masă și tot cu gândul la dulce...” |
+| 5 | Pentru că ce îți arăt e motivul adevărat, și n-are nicio legătură cu dieta sau cu vârsta ta. | Pentru că ce îți arăt e motivul adevărat, și n-are nicio legătură cu dieta sau cu vârsta ta. | — |
+| 6 | Balonarea, oboseala, ceața de pe creier, poftele de dulce, somnul prost: credeai că sunt probleme separate? Nu sunt. Au toate o singură cauză. | Balonarea, oboseala, ceața de pe creier, poftele de dulce, somnul prost: credeai că sunt probleme separate? Nu sunt. Au toate o singură cauză. | ⚠ ca la 4 |
+| 7 | Chiar acum, în intestinul tău, e un parazit care îți fură nutrienții, | Chiar acum, în **burta** ta, e **monstrul poftei de dulce**, care îți fură nutrienții, | personaj nou ⚠ „fură nutrienții” |
+| 8 | eliberează toxine în sânge și îi trimite semnale creierului ca să-ți tot vină poftă de zahăr. | eliberează toxine în sânge și îi trimite semnale creierului ca să-ți tot vină poftă de zahăr. | ⚠ „toxine în sânge”; varianta sigură: scoatem „eliberează toxine în sânge” |
+| 9 | Se ascunde după un scut lipicios de biofilm, care îl face invizibil pentru curele obișnuite. | Se ascunde după un scut lipicios **de zahăr**, care îl face invizibil pentru **ceaiurile obișnuite**. | personaj nou; produs (pe pagină: ceaiurile și leacurile din bătrâni) ⚠ |
+| 10 | Ziua 3. Iei zilnic o măsură de Digestion Plus. | Ziua 3. Iei zilnic **30 de picături de Berberină 7 în 1, de două ori, înainte de masă.** | produs, administrare ⚠ termen; varianta sigură: „Primele zile.” |
+| 11 | Enzimele din plante și fibrele organice sparg scutul de biofilm și scot parazitul la vedere. | **Berberina și scorțișoara Ceylon** sparg scutul **de zahăr** și scot **monstrul** la vedere. | ingrediente ⚠ |
+| 12 | Burta ta arată deja și se simte mai puțin umflată. | Burta ta arată deja și se simte mai puțin umflată. | ⚠ beneficiu nepus pe pagină; varianta sigură: scoatem rândul |
+| 13 | Ziua 7. Probioticele țintite dau afară bacteriile rele și scot din corp parazitul și ani întregi de resturi nedigerate. | Ziua 7. **Cromul și castravetele amar** dau afară **monstrul** și ani întregi de resturi nedigerate. | ingrediente ⚠; varianta sigură: „Cromul contribuie la menținerea nivelului normal al glicemiei.” |
+| 14 | Balonarea se dezumflă. Te uiți în oglindă și burta umflată a dispărut. Îți închei blugii ușor. | Balonarea se dezumflă. Te uiți în oglindă și burta umflată a dispărut. Îți închei blugii ușor. | ⚠ beneficii nepuse pe pagină |
+| 15 | Ziua 10. Nămolul toxic a dispărut din sânge. Ceața de pe creier se ridică. | Ziua 10. Nămolul toxic a dispărut din sânge. Ceața de pe creier se ridică. | ⚠ ca mai sus; varianta sigură: „Ziua 10. Ai terminat primul flacon.” (pe pagină) |
+| 16 | Dormi liniștită toată noaptea, prima dată după luni de zile, și te trezești cu mintea limpede și cu energie naturală. | Dormi liniștită toată noaptea, prima dată după luni de zile, și te trezești cu mintea limpede și cu energie naturală. | ⚠ |
+| 17 | Ziua 12. Cu hoțul plecat, corpul tău absoarbe iar nutrienții. | Ziua 12. Cu hoțul plecat, corpul tău absoarbe iar nutrienții. | ⚠ |
+| 18 | Celulele tale primesc proteinele, fierul și B12 de care erau înfometate. Mușchii se simt mai puternici. Pielea arată plină de viață. | Celulele tale primesc proteinele, fierul și B12 de care erau înfometate. Mușchii se simt mai puternici. Pielea arată plină de viață. | ⚠ varianta sigură: scoatem rândul |
+| 19 | Ziua 14. Flora intestinală e complet refăcută. Balonarea de zi cu zi a dispărut de tot. | Ziua 14. Flora intestinală e complet refăcută. Balonarea de zi cu zi a dispărut de tot. | ⚠ varianta sigură: „Ziua 40. Ai făcut cura completă.” (pe pagină) |
+| 20 | Treci cu încredere pe culoarul cu dulciuri din supermarket și nici nu-ți pasă de zahăr. | Treci cu încredere pe culoarul cu dulciuri din supermarket și nici nu-ți pasă de zahăr. | — |
+| 21 | Corpul tău se simte iar al tău. Epuizarea, balonarea, ceața de pe creier, poftele de dulce, somnul prost. | Corpul tău se simte iar al tău. Epuizarea, balonarea, ceața de pe creier, poftele de dulce, somnul prost. | ⚠ ca la 4 |
+| 22 | N-au fost niciodată probleme separate. Erau toate legate de o singură cauză, iar acum a dispărut, în sfârșit. | N-au fost niciodată probleme separate. Erau toate legate de o singură cauză, iar acum a dispărut, în sfârșit. | — |
+| 23 | Digestion Plus e o pudră de limonadă gustoasă și răcoritoare, care se dizolvă imediat în apă. | **Berberină 7 în 1 sunt niște picături gustoase, cu aromă de zmeură, pe care le iei simple sau în puțină apă.** | produs |
+| 24 | Spre deosebire de curele obișnuite, n-are nevoie să aibă un gust îngrozitor ca să meargă. | Spre deosebire de **ceaiurile amare din bătrâni**, n-are nevoie să aibă un gust îngrozitor ca să meargă. | produs (pagina) |
+| 25 | Suplimentele dulci îl hrănesc pe hoț. Formula noastră fără zahăr îl distruge. | Suplimentele dulci îl hrănesc pe hoț. Formula noastră fără zahăr îl distruge. | „fără zahăr” e adevărat (eritritol și stevia) ⚠ „îl distruge” |
+| 26 | Cu nota 4,7, peste 1.600 de recenzii și garanție de 60 de zile cu banii înapoi, e timpul să-ți iei burta înapoi. | Cu nota **4,8**, peste **890** de recenzii și **retur de 30 de zile** cu banii înapoi, e timpul să-ți iei burta înapoi. | cifrele noastre ⚠ research-ul spune că recenziile de pe pagină nu sunt credibile; confirmi dacă le folosim |
+| 27 | Apasă pe linkul de mai jos ca să încerci Digestion Plus fără risc, azi, înainte să se termine reducerea fulger. | Apasă pe linkul de mai jos ca să încerci **Berberină 7 în 1** fără risc, azi, înainte să se termine reducerea. | produs |
+| 28 | (nu există) | **Supliment alimentar. Dacă iei tratament, întreabă-ți medicul.** (+ textul lung pe ecran) | regulă de magazin: disclaimer obligatoriu |
+
+### c. Hook-uri
+- H1: Poftele alea puternice de dulce cărora nu le poți rezista? Nu e lipsă de voință. E monstrul poftei de dulce din burta ta, care îi trimite semnale creierului ca să-l hrănești.
+- H2: Nu te poți abține de la dulce oricât ai încerca? Nu e vina voinței tale. E monstrul poftei de dulce din burta ta, care îi cere creierului să-l hrănești.
+- H3: Pofta de dulce care te biruie de fiecare dată nu ține de voință. E monstrul poftei de dulce din burta ta, care îi trimite semnale creierului să-i dai de mâncare.
+
+### d. Customer journey
+- Pas 1. Hook: poftele de dulce de nerezistat (clip de mișcare). Ce schimbăm: în burta scheletului e monstrul poftei de dulce, un personaj din bomboane și zahăr topit, nu un parazit cu tentacule; frigiderul are cozonac și prăjituri.
+- Pas 2. Semnele: balonare, oboseală, ceață. Ce schimbăm: nimic.
+- Pas 3. Nu sunt probleme separate. Ce schimbăm: nimic.
+- Pas 4. Monstrul: ce face și unde se ascunde (clip de mișcare). Ce schimbăm: monstrul poftei de dulce, iar scutul e o bulă lipicioasă de caramel, nu biofilm verde; în loc de pastilele albe care ricoșează, căni de ceai.
+- Pas 5. Ziua 3: soluția intră în joc (clip de mișcare). Ce schimbăm: scheletul pune picăturile din flaconul nostru într-un pahar mic cu apă (fără limonadă cu lingura); pe ecran „Ziua 3”; lumina verde care sparge scutul rămâne.
+- Pas 6. Ziua 7 și ziua 10. Ce schimbăm: textul „Ziua 7”, „Ziua 10”.
+- Pas 7. Ziua 12 și ziua 14. Ce schimbăm: textul „Ziua 12”, „Ziua 14”; culoarul cu dulciuri românești (napolitane, ciocolată, jeleuri).
+- Pas 8. Toate aveau o singură cauză. Ce schimbăm: nimic.
+- Pas 9. Produsul și gustul. Ce schimbăm: flaconul nostru cu picurător, paharul cu puțină apă și zmeură pe masă, în locul borcanului verde și al limonadei.
+- Pas 10. Dovadă, garanție, CTA. Ce schimbăm: panoul „4,8 STELE, peste 890 de recenzii, RETUR 30 DE ZILE”, în română; disclaimerul pe ecran la final.
+
+### e. Voce
+Narator bărbat, 45-55 de ani, voce joasă și gravă, ca un povestitor de documentar care îți dezvăluie un secret: rar, sigur pe el, cu pauze după „Nu sunt.” și după fiecare „Ziua X”. La început e misterios și apăsat pe „monstrul”, „hrănești”; de la ziua 3 devine tot mai luminos și mai cald, iar la final e liniștit și convingător. Accent neutru.
+
+### f. Muzică
+Misterioasă și întunecată, cu tensiune, până la „o singură cauză”; de la ziua 3 trece în motivațională și luminoasă și crește spre culoarul cu dulciuri; la produs devine veselă și relaxată. Mereu sub voce.
+
+### g. SFX
+Bâzâit electric la fulgerele roz spre creier; mârâit scurt al monstrului; spargere de sticlă la scutul spart; whoosh la fiecare „Ziua X”; picătură în pahar la produs.
+
+### h. Direcții generale
+Rămân scheletul de sticlă și stilul 3D întunecat, apoi bucătăria luminoasă. Monstrul e clar un personaj de poveste (din bomboane și caramel), nu un organism real. Fără text generat pe imagini; „Ziua X” și subtitrarea doar în română. Fără foi de analize cu cifre. Disclaimerul pe ecran minim 3 secunde la final.
