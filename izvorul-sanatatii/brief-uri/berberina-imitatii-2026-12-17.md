@@ -13,8 +13,8 @@ Explicația cadrelor (pentru editori, pe fiecare card): Cadrele sunt atașate pe
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a95b38ed-4b85-4d59-a4ef-af6ba7284264.mp4
 
 ### a. Direcții generale
-**Prezentatoarea:** femeie de 55-60 de ani, slabă, cu păr grizonat, creț, până la umeri, lăsat liber; machiaj discret. Poartă bluză medicală turcoaz cu mânecă scurtă și decolteu în V (uniformă de spital, ca în referință) și un ceas negru sport; fără tatuaje vizibile. E decupată de la talie în sus, jos în cadru, peste imagini care se schimbă la 1-2 secunde. Poate avea un nume, dar nu spune nicăieri că e medic.
-**Femeile din imagini:** 55-65 de ani, gospodine din România, în haine de casă: pulover sau bluză tricotată în culori calde (bej, maro, vișiniu), pantaloni de trening sau colanți, părul prins în coc sau scurt. Stau în bucătării și sufragerii obișnuite, nu de catalog.
+**Prezentatoarea:** femeie de 55-60 de ani, slabă, cu păr grizonat, creț, până la umeri, lăsat liber; machiaj discret. Poartă bluză medicală turcoaz cu mânecă scurtă și decolteu în V (uniformă de spital, ca în referință), un ceas simplu cu curea de piele și verigheta; fără tatuaje vizibile și fără bijuterii la vedere. E decupată de la talie în sus, jos în cadru, peste imagini care se schimbă la 1-2 secunde. Poate avea un nume, dar nu spune nicăieri că e medic.
+**Femeile din imagini:** 58-68 de ani, pensionare de la sat sau din oraș mic (Moldova, Muntenia, Oltenia), ca publicul produsului. Poartă halat de casă înflorat sau bluză cu vestă tricotată peste, unele cu batic legat la ceafă; părul scurt, vopsit castaniu sau grizonat; verighetă, cercei mici de aur, ochelari de citit. Stau în bucătării de casă cu mușama pe masă și bufet cu borcane, nu în bucătării de catalog.
 Subtitrarea cuvânt cu cuvânt, albă, pe mijloc. Texte mari pe ecran: titlul în două rânduri, „CAPCANA ZAHĂRULUI DE SEARĂ” și dedesubt „de ce nu te poți opri din mâncat seara”; „VOINȚĂ” și „DISCIPLINĂ” tăiate pe tablă; la final „REDUCERE”. Fără text generat pe imagini; textul pe ecran doar în română.
 
 ### b. Script
@@ -60,15 +60,15 @@ Subtitrarea cuvânt cu cuvânt, albă, pe mijloc. Texte mari pe ecran: titlul î
 - H3: Oricât de atentă ai fi la mâncare peste zi, seara tot ajungi la frigider și nu te mai poți opri? E capcana zahărului de seară și îți arăt cum o rezolvi.
 
 ### d. Customer journey
-- Pas 1. Hook: nu te poți opri seara. Ce schimbăm: femeia de la masă și cea din bucătărie au 55-65 de ani; titlul „CAPCANA ZAHĂRULUI DE SEARĂ”, cu rândul mic dedesubt „de ce nu te poți opri din mâncat seara”.
-- Pas 2. Ce se întâmplă de fapt, nu e vina ta. Ce schimbăm: graficul arată zahărul din sânge după masă (urcă, apoi cade), nu cortizolul pe zi; femeile stresate de 55-65 de ani, cu nepoții în loc de copii mici.
+- Pas 1. Hook: nu te poți opri seara. Ce schimbăm: femeia de la masă și cea din bucătărie au 58-68 de ani; titlul „CAPCANA ZAHĂRULUI DE SEARĂ”, cu rândul mic dedesubt „de ce nu te poți opri din mâncat seara”.
+- Pas 2. Ce se întâmplă de fapt, nu e vina ta. Ce schimbăm: graficul arată zahărul din sânge după masă (urcă, apoi cade), nu cortizolul pe zi; femeile stresate de 58-68 de ani, cu nepoții în loc de copii mici.
 - Pas 3. Corpul crede că moare de foame (clip de mișcare). Ce schimbăm: graficul care sare devine o curbă care urcă și cade brusc; gustările românești (covrigei, cozonac, pâine, brânză).
-- Pas 4. Capcana: nu e lipsă de voință. Ce schimbăm: textul de pe tablă în română („VOINȚĂ”, „DISCIPLINĂ” tăiate); femeia cu prăjiturile de 55-65 de ani.
-- Pas 5. Soluția: patru lucruri anume. Ce schimbăm: eticheta noastră de ingrediente; femeile de 55-65 de ani.
+- Pas 4. Capcana: nu e lipsă de voință. Ce schimbăm: textul de pe tablă în română („VOINȚĂ”, „DISCIPLINĂ” tăiate); femeia cu prăjiturile de 58-68 de ani.
+- Pas 5. Soluția: patru lucruri anume. Ce schimbăm: eticheta noastră de ingrediente; femeile de 58-68 de ani.
 - Pas 6. Ingredientele, unul câte unul. Ce schimbăm: berberină (scoarță de drăcilă), scorțișoară Ceylon, crom, castravete amar, în locul celor 4 din referință; X-ul roșu peste „ceaiuri fără doză pe etichetă”; fără studii cu text englezesc.
 - Pas 7. Separat te costă mult. Ce schimbăm: borcanele desenate rămân, fără sumă în dolari (scris „mulți bani” sau cifra pe care o confirmi).
 - Pas 8. Totul într-un singur produs. Ce schimbăm: flaconul nostru, picăturile puse într-un pahar mic cu apă, eticheta noastră.
-- Pas 9. Transformarea: liniște seara. Ce schimbăm: femeile de 55-65 de ani; congelatorul cu înghețată și frigiderul noaptea rămân.
+- Pas 9. Transformarea: liniște seara. Ce schimbăm: femeile de 58-68 de ani; congelatorul cu înghețată și frigiderul noaptea rămân.
 - Pas 10. Stoc, garanție. Ce schimbăm: pagina noastră de produs; „Retur 30 de zile, banii înapoi”.
 - Pas 11. Dovadă și CTA. Ce schimbăm: fără poze înainte/după cu burta (doar femei liniștite la masă); finalul cu flaconul nostru și „REDUCERE” pe ecran (fără ofertă sau preț).
 
@@ -89,7 +89,7 @@ Whoosh scurt la fiecare schimbare de imagine mare (titlu, grafic, 3D); un „cli
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a8f24054-8ff9-4762-a1d6-e5fdbe746bfa.mp4
 
 ### a. Direcții generale
-**Femeia:** 55-65 de ani, constituție normală, păr scurt tuns băiețește, blond-platinat sau grizonat; față luminoasă, zâmbitoare, machiaj ușor. Poartă un tricou negru simplu cu decolteu în V, un lănțișor subțire de aur, câteva brățări și un inel. E încadrată de la piept în sus, cu un perete închis la culoare și plante agățate în spate. Ține produsul în mână tot timpul, ton de prietenă, nu de reclamă.
+**Femeia:** 58-68 de ani, pensionară dintr-un oraș mic sau de la sat, constituție normală, păr scurt, vopsit castaniu sau grizonat, coafat simplu; față luminoasă, zâmbitoare, fără machiaj sau foarte puțin. Poartă o bluză simplă închisă la culoare și o vestă tricotată peste, un lănțișor subțire de aur cu cruciuliță, verigheta și cercei mici de aur. E încadrată de la piept în sus, la ea în sufragerie, cu mobila de lemn și plante în ghivece în spate. Ține produsul în mână tot timpul, ton de prietenă, nu de reclamă.
 Totul pare filmat cu telefonul, nu în studio. Subtitrarea cu un cuvânt pe ecran, cu majuscule, pe mijloc. Texte pe ecran, pe rând, în B-roll: BERBERINĂ, SCORȚIȘOARĂ, CROM, GINSENG, ZMEURĂ, FĂRĂ ZAHĂR. Fără text generat pe imagini; textul pe ecran doar în română.
 
 ### b. Script
@@ -110,14 +110,14 @@ Totul pare filmat cu telefonul, nu în studio. Subtitrarea cu un cuvânt pe ecra
 - H3: De ce oare, la o oră după ce am mâncat bine, tot la ceva dulce mi-e gândul?
 
 ### d. Customer journey
-- Pas 1. Hook: după masă, poftă de dulce. Ce schimbăm: femeia are 55-65 de ani, ține flaconul nostru în mână; aceeași încadrare, același fundal de acasă.
+- Pas 1. Hook: după masă, poftă de dulce. Ce schimbăm: femeia are 58-68 de ani, ține flaconul nostru în mână; aceeași încadrare, același fundal de acasă.
 - Pas 2. Rutina nouă, produsul. Ce schimbăm: flaconul nostru, ținut cu eticheta spre cameră.
 - Pas 3. Ingredientele (clip de mișcare). Ce schimbăm: flaconul nostru culcat pe masă lângă un pahar mic de sticlă; pe ecran apar BERBERINĂ, SCORȚIȘOARĂ, CROM, GINSENG, ZMEURĂ, FĂRĂ ZAHĂR.
 - Pas 4. Cum îl iau. Ce schimbăm: în loc de plicul de ceai, picurătorul care lasă picăturile în paharul cu puțină apă; lingurița care amestecă rămâne.
 - Pas 5. Gustul bun, în fiecare zi. Ce schimbăm: ea sorbește din pahar, apoi la final aceeași încadrare ca la început, cu flaconul.
 
 ### e. Voce
-Femeia din cadru, 55-65 de ani, vorbește ca o prietenă care îți arată ce a descoperit: relaxată, zâmbitoare, puțin amuzată de ea însăși la întrebarea de început. Ritm de conversație, fără grabă. Apasă pe „brusc”, pe „ceva dulce” și pe „gust bun”. Accent neutru.
+Femeia din cadru, 58-68 de ani, vorbește ca o prietenă care îți arată ce a descoperit: relaxată, zâmbitoare, puțin amuzată de ea însăși la întrebarea de început. Ritm de conversație, fără grabă. Apasă pe „brusc”, pe „ceva dulce” și pe „gust bun”. Accent neutru.
 
 ### f. Muzică
 Fericită și liniștită, un pat discret de chitară sau pian, fără schimbare. Foarte încet sub voce.
@@ -134,7 +134,7 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/56656e4
 
 ### a. Direcții generale
 Totul în plastilină, același stil și aceleași culori ca în referință.
-**Femeia din plastilină:** 55-65 de ani, puțin plinuță, cu obraji rotunzi, păr cărunt, creț și bogat, până la umeri. Poartă un pulover gros bej cu model tricotat în romburi roșii și albastre (ca în referință) și pantaloni albaștri. Stă în fotoliu, în sufragerie, cu biblioteca în spate.
+**Femeia din plastilină:** 58-68 de ani, puțin plinuță, cu obraji rotunzi, păr cărunt, creț și bogat, până la umeri. Poartă un pulover gros bej cu model tricotat în romburi roșii și albastre (ca în referință) și pantaloni albaștri. Stă în fotoliu, în sufragerie, cu biblioteca în spate.
 Fără medic, fără halat, fără fiole sau seringi. Text pe ecran la final, pe același fundal cu flaconul: „REDUCERE”. Fără text generat pe imagini; subtitrarea și textul pe ecran doar în română.
 
 ### b. Script
@@ -155,7 +155,7 @@ Fără medic, fără halat, fără fiole sau seringi. Text pe ecran la final, pe
 - H3: Ți se pare cunoscut? Farfuria e goală, dar mintea tot la mâncare îți fuge.
 
 ### d. Customer journey
-- Pas 1. Hook: ai mâncat, dar te gândești la mâncare (clip de mișcare). Ce schimbăm: femeia din plastilină are 55-65 de ani, păr cărunt; mâncărurile românești (sarmale, cozonac, covrigi, prăjitură).
+- Pas 1. Hook: ai mâncat, dar te gândești la mâncare (clip de mișcare). Ce schimbăm: femeia din plastilină are 58-68 de ani, păr cărunt; mâncărurile românești (sarmale, cozonac, covrigi, prăjitură).
 - Pas 2. Semnalul intestin–creier (clip de mișcare). Ce schimbăm: nimic.
 - Pas 3. Foame tot timpul. Ce schimbăm: aceeași femeie, îngropată în mâncăruri românești.
 - Pas 4. Ce lucrează pe același semnal. Ce schimbăm: în mână e flaconul nostru cu picurător, din plastilină, nu fiola cu „GLP-1”; între intestin și creier.
