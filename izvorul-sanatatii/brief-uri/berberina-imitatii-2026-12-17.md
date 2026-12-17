@@ -12,12 +12,8 @@ Explicația cadrelor (pentru editori, pe fiecare card): Cadrele sunt atașate pe
 
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a95b38ed-4b85-4d59-a4ef-af6ba7284264.mp4
 
-### a. Ce păstrăm obligatoriu
-1. Prezentatoarea de 55-60 de ani, în halat turcoaz, decupată jos în cadru, peste imagini care se schimbă la 1-2 secunde.
-2. Ordinea: problema de seară, „nu e vina ta”, cauza ascunsă cu grafic și 3D, „nu e voință”, cele 4 ingrediente pe rând, „separat te costă”, totul într-un singur produs, poveștile oamenilor, stoc și garanție, CTA.
-3. Numele problemei scris mare pe ecran, în două rânduri: „CAPCANA ZAHĂRULUI DE SEARĂ” și dedesubt „de ce nu te poți opri din mâncat seara”.
-4. Subtitrarea cuvânt cu cuvânt, albă, pe mijloc.
-5. Cifrele de pe tablă albă (X roșu peste formele ieftine, borcanele desenate cu suma).
+### a. Direcții generale
+Femeile din imagini au 55-65 de ani, gospodine din România, în bucătării și sufragerii obișnuite. Prezentatoarea are 55-60 de ani, rămâne în halat turcoaz, decupată jos în cadru, peste imagini care se schimbă la 1-2 secunde; poate avea un nume, dar nu spune nicăieri că e medic. Subtitrarea cuvânt cu cuvânt, albă, pe mijloc. Texte mari pe ecran: titlul în două rânduri, „CAPCANA ZAHĂRULUI DE SEARĂ” și dedesubt „de ce nu te poți opri din mâncat seara”; „VOINȚĂ” și „DISCIPLINĂ” tăiate pe tablă; la final „REDUCERE”. Fără text generat pe imagini; textul pe ecran doar în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
@@ -83,8 +79,6 @@ Misterioasă, cu tensiune ușoară la problemă și la cauză; de la ingrediente
 ### g. SFX
 Whoosh scurt la fiecare schimbare de imagine mare (titlu, grafic, 3D); un „clic” la X-ul roșu de pe tablă.
 
-### h. Direcții generale
-Femeile din imagini au 55-65 de ani, gospodine din România, în bucătării și sufragerii obișnuite. Prezentatoarea rămâne în halat și poate avea un nume, dar nu spune nicăieri că e medic. Fără text generat pe imagini; subtitrarea cuvânt cu cuvânt, doar în română.
 
 ---
 
@@ -92,12 +86,8 @@ Femeile din imagini au 55-65 de ani, gospodine din România, în bucătării și
 
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a8f24054-8ff9-4762-a1d6-e5fdbe746bfa.mp4
 
-### a. Ce păstrăm obligatoriu
-1. O singură femeie, acasă, la cameră, cu produsul în mână tot timpul, ton de prietenă, nu de reclamă.
-2. Întrebarea de început, la persoana întâi („De ce oare eu...”).
-3. B-roll-ul de aproape pe masă: produsul lângă un pahar de sticlă, ingredientele scrise pe ecran pe rând, apa turnată.
-4. Finalul pe gust („dacă tot îl iau zilnic, măcar să-mi placă”), fără CTA strigat.
-5. Subtitrarea cu un cuvânt pe ecran, cu majuscule, pe mijloc.
+### a. Direcții generale
+O singură femeie de 55-65 de ani, acasă, într-o sufragerie luminoasă cu plante, cu produsul în mână tot timpul, ton de prietenă, nu de reclamă. Totul pare filmat cu telefonul, nu în studio. Subtitrarea cu un cuvânt pe ecran, cu majuscule, pe mijloc. Texte pe ecran, pe rând, în B-roll: BERBERINĂ, SCORȚIȘOARĂ, CROM, GINSENG, ZMEURĂ, FĂRĂ ZAHĂR. Fără text generat pe imagini; textul pe ecran doar în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
@@ -132,8 +122,6 @@ Fericită și liniștită, un pat discret de chitară sau pian, fără schimbare
 ### g. SFX
 Doar sunetul real: apa turnată în pahar și lingurița pe sticlă, pe b-roll.
 
-### h. Direcții generale
-O singură femeie de 55-65 de ani, acasă, într-o sufragerie luminoasă cu plante. Totul pare filmat cu telefonul, nu în studio. Fără text generat pe imagini; subtitrarea cu un cuvânt pe ecran, doar în română.
 
 ---
 
@@ -141,12 +129,8 @@ O singură femeie de 55-65 de ani, acasă, într-o sufragerie luminoasă cu plan
 
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/56656e4d-12b8-4f27-8ae8-f737c6996e94.mp4
 
-### a. Ce păstrăm obligatoriu
-1. Animația din plastilină, cu femeia cu păr creț, mâncărurile care plutesc în jurul capului ei.
-2. Explicația semnalului intestin–creier cu săgețile care se rotesc și se întorc.
-3. Momentul „îngropată în mâncare”, când semnalul e prea slab.
-4. Mâna care ține produsul mic între intestin și creier.
-5. Oferta pe ecran, la final, pe același fundal.
+### a. Direcții generale
+Totul în plastilină, același stil și aceleași culori ca în referință. Femeia are 55-65 de ani, păr cărunt. Fără medic, fără halat, fără fiole sau seringi. Text pe ecran la final, pe același fundal cu flaconul: „REDUCERE”. Fără text generat pe imagini; subtitrarea și textul pe ecran doar în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
@@ -182,8 +166,6 @@ Jucăușă și caldă la început, devine puțin tristă la „mereu flămândă
 ### g. SFX
 „Pop” moale când apar mâncărurile; whoosh la rotirea săgeților; o ploaie de mâncare care cade când e îngropată.
 
-### h. Direcții generale
-Totul în plastilină, același stil și aceleași culori ca în referință. Femeia are 55-65 de ani. Fără medic, fără halat, fără fiole sau seringi. Fără text generat pe imagini; subtitrarea doar în română.
 
 ---
 
@@ -192,12 +174,8 @@ Totul în plastilină, același stil și aceleași culori ca în referință. Fe
 Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/648f3b03-5fb3-47f4-8856-bf9562796c3d.mp4
 Decizie Răzvan (17.12.2026): parazitul devine un personaj, „monstrul poftei de dulce”, fără să spunem că e ceva real în corp.
 
-### a. Ce păstrăm obligatoriu
-1. Scheletul de sticlă cu burta luminată și monstrul care stă înăuntru și trimite fulgere roz spre creier.
-2. Lista celor cinci necazuri spuse pe rând, apoi „nu sunt probleme separate, au o singură cauză”.
-3. Cronologia pe zile, cu „Ziua X” spusă la început de fiecare pas, și scheletul care se înveselește de la o zi la alta.
-4. Culoarul cu dulciuri la final, unde scheletul trece pe lângă punga de jeleuri fără să-i pese.
-5. Recapitularea finală a celor cinci necazuri, apoi produsul în bucătăria luminoasă și panoul cu stele.
+### a. Direcții generale
+Rămân scheletul de sticlă și stilul 3D întunecat, apoi bucătăria luminoasă. Monstrul e clar un personaj de poveste (din bomboane și caramel), nu un organism real. Texte pe ecran: „Ziua 3”, „Ziua 7”, „Ziua 10”, „Ziua 12”, „Ziua 14” la începutul fiecărui pas; la final panoul „4,8 STELE, peste 890 de recenzii, RETUR 30 DE ZILE”. Fără text generat pe imagini; subtitrarea și textul pe ecran doar în română.
 
 ### b. Script
 | # | Original (tradus fidel) | Scriptul nostru | Motiv |
@@ -256,5 +234,3 @@ Misterioasă și întunecată, cu tensiune, până la „o singură cauză”; d
 ### g. SFX
 Bâzâit electric la fulgerele roz spre creier; mârâit scurt al monstrului; spargere de sticlă la scutul spart; whoosh la fiecare „Ziua X”; picătură în pahar la produs.
 
-### h. Direcții generale
-Rămân scheletul de sticlă și stilul 3D întunecat, apoi bucătăria luminoasă. Monstrul e clar un personaj de poveste (din bomboane și caramel), nu un organism real. Fără text generat pe imagini; „Ziua X” și subtitrarea doar în română.
