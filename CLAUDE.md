@@ -19,6 +19,11 @@ Răzvan, creative strategist. Lucrez doar pe magazinele **Avenora** și **Izvoru
 - `winner-mentality-razvan-test-repo`: top winnere (ale noastre și ale concurenței), cu hook și unghi.
 - `drama-ads-razvan-repo`: adaptarea unei reclame de referință pe produsul nostru, cadru cu cadru.
 - `produse-avenora-sanatateforte-repo`, `produse-izvorul-sanatatii-repo`: bazele de produs.
+- `imitatie-referinta-1la1-repo`: imitație 90-100% după o reclamă de referință.
+- `ad-creative-machine-repo`: sistemul de bază pentru scripturi, hook-uri, copy și strategie creativă.
+- `winner-mentality-repo`: varianta originală a colegilor pentru winnere (implicit folosim `winner-mentality-razvan-test-repo`).
+- `ugc-ad-script-generator-repo`: script UGC și profilul clientului ideal pornind de la produs.
+- `ugc-oameni-reali-repo`: scripturi UGC pentru oamenii reali care filmează pentru noi.
 
 ## Unde se pun lucrurile
 - `avenora/` și `izvorul-sanatatii/`: `produse/`, `scripturi/`, `brief-uri/`, `research/`.

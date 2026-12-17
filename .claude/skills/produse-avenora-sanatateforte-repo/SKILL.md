@@ -13,7 +13,7 @@ Acest skill **NU genereaza singur** reclame. El este **sursa de adevar** despre 
 
 - **static-ad-iterator** - recreeaza template-uri winner si genereaza reclame **statice** in Higgsfield.
 - **magnific-skill** - produce reclame **video** (3 hooks + body, UGC/testimonial/authority).
-- **native-ads-ro, ugc-ad-script-generator, workflow-trello-magnific** etc. - scripturi, hook-uri, copy.
+- **native-ads-ro, ugc-ad-script-generator-repo, workflow-trello-magnific** etc. - scripturi, hook-uri, copy.
 - **Higgsfield MCP direct** - `images_generate`, `video_generate`, `media_upload_widget`, `show_marketing_studio` etc.
 
 > **Regula de aur (vizual):** inainte de ORICE generare (statica sau video), deschide `produse/<COD>/knowledge.md`, citeste descrierea fizica + componentele reale + sectiunea **Greseli de evitat**, si incarca pozele reale din `produse/<COD>/poze/` ca reference images. Daca lipseste o poza pe o componenta - **nu inventa**, ceri poza sau folosesti doar ce e documentat.

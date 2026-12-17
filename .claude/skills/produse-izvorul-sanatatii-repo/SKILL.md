@@ -11,7 +11,7 @@ Magazin nou (septembrie 2026), suplimente alimentare plus două produse cosmetic
 
 **Face:** îți dă avatarul, durerea, limbajul exact al clientului, mecanismul de comunicat, obiecțiile, conceptele validate și, cel mai important, **limitele de compliance**. E sursa de adevăr despre CE spunem.
 
-**Nu face:** nu înlocuiește `workflow-trello-magnific` (fluxul card, script, Space, voce, HeyGen) și nici `ad-creative-machine` sau `magnific-skill`. Alea rămân pentru CUM producem. Acest skill se citește **înainte**, la research, nu la build.
+**Nu face:** nu înlocuiește `workflow-trello-magnific` (fluxul card, script, Space, voce, HeyGen) și nici `ad-creative-machine-repo` sau `magnific-skill`. Alea rămân pentru CUM producem. Acest skill se citește **înainte**, la research, nu la build.
 
 ## Cele 4 reguli de start
 

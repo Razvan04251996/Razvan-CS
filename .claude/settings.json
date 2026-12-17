@@ -9,7 +9,17 @@
     "produse-avenora-sanatateforte:produse-avenora-sanatateforte": "off",
     "produse-avenora-sanatateforte": "off",
     "produse-izvorul-sanatatii:produse-izvorul-sanatatii": "off",
-    "produse-izvorul-sanatatii": "off"
+    "produse-izvorul-sanatatii": "off",
+    "imitatie-referinta-1la1:imitatie-referinta-1la1": "off",
+    "imitatie-referinta-1la1": "off",
+    "ad-creative-machine:ad-creative-machine": "off",
+    "ad-creative-machine": "off",
+    "winner-mentality:winner-mentality": "off",
+    "winner-mentality": "off",
+    "ugc-ad-script-generator:ugc-ad-script-generator": "off",
+    "ugc-ad-script-generator": "off",
+    "ugc-oameni-reali:ugc-oameni-reali": "off",
+    "ugc-oameni-reali": "off"
   },
   "permissions": {
     "deny": [
@@ -22,7 +32,17 @@
       "Skill(produse-avenora-sanatateforte:produse-avenora-sanatateforte)",
       "Skill(produse-avenora-sanatateforte)",
       "Skill(produse-izvorul-sanatatii:produse-izvorul-sanatatii)",
-      "Skill(produse-izvorul-sanatatii)"
+      "Skill(produse-izvorul-sanatatii)",
+      "Skill(imitatie-referinta-1la1:imitatie-referinta-1la1)",
+      "Skill(imitatie-referinta-1la1)",
+      "Skill(ad-creative-machine:ad-creative-machine)",
+      "Skill(ad-creative-machine)",
+      "Skill(winner-mentality:winner-mentality)",
+      "Skill(winner-mentality)",
+      "Skill(ugc-ad-script-generator:ugc-ad-script-generator)",
+      "Skill(ugc-ad-script-generator)",
+      "Skill(ugc-oameni-reali:ugc-oameni-reali)",
+      "Skill(ugc-oameni-reali)"
     ]
   }
 }

@@ -5,4 +5,4 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
 
 ## Reguli
 
-(niciuna încă)
+- 2026-12-17: Pozele de produs nu se țin în repo. Când e nevoie de ele, se iau de pe landing page.
