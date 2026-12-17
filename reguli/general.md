@@ -12,3 +12,4 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
 - 2026-12-17: Reclamele de referință găsite (TrendTrack, Ad Library) nu se salvează în fișier. Mi le dai direct în chat, ca linkuri.
 - 2026-12-17: La reclamele de referință îmi dai direct linkul către fișierul video MP4, nu linkul din Ads Library (dacă nu există MP4, îmi spui).
 - 2026-12-17: Reclamele de referință pe care le caut sunt doar video, nu statice (imagine, carusel de imagini).
+- 2026-12-17: Research de reclame de referință pe un produs: întâi îți dau lista problemelor clientului (din baza de produs și research), tu alegi problemele și cum vrei research-ul (câte reclame, ce stiluri), abia apoi caut. Sursa principală e Upspring (Firecrawl, căutare `upspring` `ads/search`), câte o căutare pe fiecare problemă aleasă.
