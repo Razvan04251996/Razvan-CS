@@ -15,7 +15,7 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a95b38e
 ### a. Ce păstrăm obligatoriu
 1. Prezentatoarea de 55-60 de ani, în halat turcoaz, decupată jos în cadru, peste imagini care se schimbă la 1-2 secunde.
 2. Ordinea: problema de seară, „nu e vina ta”, cauza ascunsă cu grafic și 3D, „nu e voință”, cele 4 ingrediente pe rând, „separat te costă”, totul într-un singur produs, poveștile oamenilor, stoc și garanție, CTA.
-3. Numele dat problemei („capcana ... de seară”), scris mare pe ecran.
+3. Numele problemei scris mare pe ecran, în două rânduri: „CAPCANA ZAHĂRULUI DE SEARĂ” și dedesubt „de ce nu te poți opri din mâncat seara”.
 4. Subtitrarea cuvânt cu cuvânt, albă, pe mijloc.
 5. Cifrele de pe tablă albă (X roșu peste formele ieftine, borcanele desenate cu suma).
 
@@ -62,7 +62,7 @@ Referință: https://storage.googleapis.com/the-core-assets/the-core/tmp/a95b38e
 - H3: Oricât de atentă ai fi la mâncare peste zi, seara tot ajungi la frigider și nu te mai poți opri? E capcana zahărului de seară și îți arăt cum o rezolvi.
 
 ### d. Customer journey
-- Pas 1. Hook: nu te poți opri seara. Ce schimbăm: femeia de la masă și cea din bucătărie au 55-65 de ani; titlul „CAPCANA ZAHĂRULUI DE SEARĂ”.
+- Pas 1. Hook: nu te poți opri seara. Ce schimbăm: femeia de la masă și cea din bucătărie au 55-65 de ani; titlul „CAPCANA ZAHĂRULUI DE SEARĂ”, cu rândul mic dedesubt „de ce nu te poți opri din mâncat seara”.
 - Pas 2. Ce se întâmplă de fapt, nu e vina ta. Ce schimbăm: graficul arată zahărul din sânge după masă (urcă, apoi cade), nu cortizolul pe zi; femeile stresate de 55-65 de ani, cu nepoții în loc de copii mici.
 - Pas 3. Corpul crede că moare de foame (clip de mișcare). Ce schimbăm: graficul care sare devine o curbă care urcă și cade brusc; gustările românești (covrigei, cozonac, pâine, brânză).
 - Pas 4. Capcana: nu e lipsă de voință. Ce schimbăm: textul de pe tablă în română („VOINȚĂ”, „DISCIPLINĂ” tăiate); femeia cu prăjiturile de 55-65 de ani.

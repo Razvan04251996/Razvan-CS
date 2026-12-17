@@ -8,3 +8,5 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
 - 2026-12-17: În brief nu se menționează cu ce tool se face vocea (ex. ElevenLabs). Sunt suficiente indicațiile de voce: gen, vârstă, ton, ritm.
 - 2026-12-17: La frazele riscante (⚠) din scripturi nu trec direct varianta sigură în script. În script rămâne fraza fidelă referinței, iar varianta sigură stă în a treia coloană, ca recomandare. Decid eu.
 - 2026-12-17: Când înlocuim un nume din referință (al personajului sau al unui om din poveste) cu unul românesc, punem mereu un nume diferit (nu același de la o reclamă la alta), dar foarte comun printre români.
+- 2026-12-17: Pe carduri și în brief-uri, dacă reclama de referință nu are link (Ad Library / TrendTrack), nu pun deloc rândul „Referință (Ad Library)”. Rămâne doar linkul MP4.
+- 2026-12-17: Textele de pe ecran nu sunt niciodată vagi (ex. „capcana ... de seară”). Spun mereu concret despre ce e vorba (problema, momentul, ce face omul), ca privitorul să se recunoască din prima. Dacă înlocuim un termen din referință (ex. cortizolul), noul text tot trebuie să numească clar problema.
