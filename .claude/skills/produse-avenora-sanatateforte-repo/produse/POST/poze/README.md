@@ -1,6 +1,6 @@
 # Poze POST
 
-Poze reale ale produsului, gata de incarcat in Higgsfield (`media_upload_widget`) ca reference images.
+Inventarul pozelor reale ale produsului. Pozele nu se tin in repo; cand e nevoie, se iau de pe landing page.
 Numele sunt standardizate: `NN-descriere`. Pentru dispozitive, pozele pe **componente/detalii** sunt cele mai importante pentru fidelitate 1:1.
 
 ## Poze existente (in ordine)

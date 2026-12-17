@@ -13,7 +13,7 @@ Scrie scripturile pentru o ședință de filmare reală (nu AI) cu oamenii care 
 - Carduri din Production Studio Workflow, lista Script / Brief, cu label de persoană (ex. Ani)
 - Orice script pentru o filmare reală cu un om din lista de mai jos sau cu un om nou
 
-Nu se folosește pentru reclame făcute integral cu AI (acolo rămân workflow-trello-magnific și skill-urile de Magnific).
+Nu se folosește pentru reclame făcute integral cu AI.
 
 ## Pasul 0: Jurnalul
 
@@ -115,7 +115,7 @@ Pe lângă research-ul de unghiuri, pentru fiecare script:
 Încarcă și folosește cele trei skill-uri, fiecare pentru partea lui (fără onboarding-ul, prezentarea sau fișierele lor):
 - **`ad-creative-machine-repo`:** framework-ul de script (structura emoțională, Romanian language layer, quality gate).
 - **`hook-andromeda`:** hook-urile: cuvânt-cheie de problemă în prima propoziție, ton mediu și dur, inspirație din SUA. Pe UGC: 3 hook-uri pe script, în chat, nu în Word.
-- **`ugc-ad-script-generator-repo`:** profilul clientului ideal dedus din produs și ritmul pe bătăi: problemă → ce a încercat și n-a mers → soluția → o dovadă concretă și credibilă → CTA ca recomandare de prieten. Regula „citește-l cu voce tare; dacă sună scris, rescrie-l”. Avatarul de acolo se înlocuiește cu persoana reală; promptul Higgsfield nu se face decât dacă se cere.
+- **`ugc-ad-script-generator-repo`:** profilul clientului ideal dedus din produs și ritmul pe bătăi: problemă → ce a încercat și n-a mers → soluția → o dovadă concretă și credibilă → CTA ca recomandare de prieten. Regula „citește-l cu voce tare; dacă sună scris, rescrie-l”. Avatarul de acolo se înlocuiește cu persoana reală; promptul Higgsfield nu se face.
 
 ### Croit pe persoană
 

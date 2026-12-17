@@ -105,11 +105,11 @@ Soc si frica (caderea) -> miza emotionala (familia) -> amenintare concreta + rez
 
 ## Pasul 5. Audio
 
+Aici scrii doar directia de audio pentru editor. Nu generezi voce sau muzica.
+
 Vocea:
 - Pornesti de la vocea din referinta: acelasi gen, aproximativ aceeasi varsta, acelasi ton si acelasi ritm. Daca personajul nostru e altul (ex. barbat in loc de femeie), vocea se potriveste personajului.
 - Pe formatul educativ ca pentru un copil de 5 ani: voce calda si calma, de povestitor, nu grabita, dar fara pauze lungi.
-- Vocea se face in ElevenLabs, modelul eleven_v4. La test propui si voci noi, nu mereu aceleasi.
-- Fisierele de voce se livreaza separat: H1, H2, H3 si MB+CTA.
 - Numele de produs si prescurtarile se pronunta pe romaneste; verifici diacriticele si punctuatia, ca vocea sa respire unde trebuie.
 
 Melodia:

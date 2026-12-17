@@ -1,6 +1,6 @@
 # Reguli de brand (asset-uri comune)
 
-Asset-uri folosite la generare pentru un look consecvent. Cand sunt disponibile, incarca-le in Higgsfield (`media_upload_widget`) si referentiaza-le in prompt.
+Reperele de brand (logo, culori, fonturi, badge-uri), ca directiile pentru editor sa pastreze un look consecvent.
 
 ## Sanatate Forte (MAG, POST, LIMF, TENS, MAN)
 - **Logo:** cruce medicala + flacara/frunza in degrade teal, wordmark "SANATATE FORTE". `assets/logos/sanatate-forte.png` — DE ADAUGAT (PNG transparent).
@@ -24,7 +24,7 @@ Asset-uri folosite la generare pentru un look consecvent. Cand sunt disponibile,
   - **COL (Colagen Forte):** violet **#4E2A84** (degrade pana la #6E3CB0) + verde-lime galon **#C9E04A** + alb text.
 - **Fonturi:** wordmark = serif/elegant cu A custom; titlu produs = sans-serif bold. _Confirma fontul exact de pe site._
 
-> Logo-urile in PNG transparent inca lipsesc fizic in `assets/logos/` — culorile sunt extrase vizual din logo-urile trimise (eyeballed). Cand pui PNG-urile, skill-ul le poate incarca in Higgsfield ca referinta directa.
+> Logo-urile in PNG transparent inca lipsesc fizic in `assets/logos/` — culorile sunt extrase vizual din logo-urile trimise (eyeballed).
 
 ## Badge-uri reutilizabile (`assets/badge-uri/`)
 - "1+1 GRATIS"

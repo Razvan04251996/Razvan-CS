@@ -151,7 +151,6 @@ Dacă produsul tău are garanție, o pune. Dacă nu, reframează altfel (social 
 
 Poți adăuga la orice cerere:
 - `+profund` — mai mult volum și cercetare mai profundă
-- `+AI producție` — prompturi complete pt generare video/vizual AI
 - `+mecanism` — focus pe scripturi care explică mecanismul
 - `+focus [angle]` — concentrează-te pe un singur angle
 - `+riscant` — variații mai curajoase/contrariene

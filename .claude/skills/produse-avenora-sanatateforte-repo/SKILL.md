@@ -6,17 +6,12 @@ description: "Baza de produs 1:1 si research de piata + Target Avatar pentru Ave
 # Produse Avenora & Sanatate Forte - Knowledge 1:1 + Research de piata (statice + video + copy)
 
 Scop dublu:
-1. **Produsul 1:1** - fiecare produs e descris si ilustrat **exact**, ca orice creative generat (imagine sau video) sa fie **1:1 cu produsul real** - fara componente inventate (greseala clasica: o singura tija la centura in loc de 3, magneti pe exterior, manseta gresita, culoare gresita).
+1. **Produsul 1:1** - fiecare produs e descris **exact**, ca scripturile, directiile si brief-urile pentru editori sa arate **produsul real** - fara componente inventate (greseala clasica: o singura tija la centura in loc de 3, magneti pe exterior, manseta gresita, culoare gresita).
 2. **Mesajul pe avatar** - pentru CARD, COL, VEN si TAUR exista research de piata + Target Avatar (aug 2026), sintetizat mai jos in sectiunea **Research de piata si Target Avatar**: cine cumpara, ce simte, ce a incercat, ce obiectii are, cum vorbeste, ce unghiuri merg si ce NU avem voie sa afirmam.
 
-Acest skill **NU genereaza singur** reclame. El este **sursa de adevar** despre produse si despre clientul lor. Se foloseste ca strat de knowledge sub orice tool de generare:
+Acest skill este **sursa de adevar** despre produse si despre clientul lor. Se citeste inainte de orice script, hook, directie sau brief. Razvan nu face generare cu AI si nici editare. Pozele de produs nu se tin aici: cand e nevoie, se iau de pe landing page.
 
-- **static-ad-iterator** - recreeaza template-uri winner si genereaza reclame **statice** in Higgsfield.
-- **magnific-skill** - produce reclame **video** (3 hooks + body, UGC/testimonial/authority).
-- **native-ads-ro, ugc-ad-script-generator-repo, workflow-trello-magnific** etc. - scripturi, hook-uri, copy.
-- **Higgsfield MCP direct** - `images_generate`, `video_generate`, `media_upload_widget`, `show_marketing_studio` etc.
-
-> **Regula de aur (vizual):** inainte de ORICE generare (statica sau video), deschide `produse/<COD>/knowledge.md`, citeste descrierea fizica + componentele reale + sectiunea **Greseli de evitat**, si incarca pozele reale din `produse/<COD>/poze/` ca reference images. Daca lipseste o poza pe o componenta - **nu inventa**, ceri poza sau folosesti doar ce e documentat.
+> **Regula de aur (vizual):** inainte de orice indicatie vizuala pentru editor, deschide `produse/<COD>/knowledge.md` si citeste descrierea fizica, componentele reale si sectiunea **Greseli de evitat**. Daca nu stii cum arata o componenta - **nu inventa**: te uiti pe landing page sau scrii doar ce e documentat.
 >
 > **Regula de aur (mesaj):** inainte de ORICE script, hook sau text pe CARD / COL / VEN / TAUR, citeste sectiunea produsului din **Research de piata si Target Avatar** - mai ales **Limbajul clientului** si **Ce putem si ce NU putem afirma**.
 
@@ -60,7 +55,7 @@ Surse: avenora.ro/products/colagenforte-1-plus-1-gratis (articulatii) si avenora
 - -43% / +39%.
 - La iteratiile pe reclame vechi (winnere care pomenesc tamaia sau boswellia) se rescrie partea de ingrediente pe formula noua. Daca scriptul vine scris fix in cardul Trello si contine formula veche, nu-l modifici, dar semnalezi intr-un rand sub script ca formula s-a schimbat.
 
-**Vizual:** pozele de pe pagina (si cele din `produse/COL/poze/`) sunt din iulie 2026, cu eticheta de dinainte de schimbare (pe ea putea scrie "Arbore-de-tamaie"). Flaconul ramane cel descris (plastic alb, capac alb flip, eticheta mov + galon verde-lime cu "COLAGEN FORTE", silueta alergator). In prompturi nu ceri si nu evidentiezi scris cu tamaie pe eticheta. Langa produs, ca ingrediente, arati doar colagen (pudra / fibre) si radacina uscata de gheara-diavolului, fara rasina de tamaie. Poza de produs se ia mereu de pe site; cand apar poze noi cu eticheta noua, se folosesc alea.
+**Vizual:** pozele de pe pagina sunt din iulie 2026, cu eticheta de dinainte de schimbare (pe ea putea scrie "Arbore-de-tamaie"). Flaconul ramane cel descris (plastic alb, capac alb flip, eticheta mov + galon verde-lime cu "COLAGEN FORTE", silueta alergator). In indicatiile vizuale nu ceri si nu evidentiezi scris cu tamaie pe eticheta. Langa produs, ca ingrediente, arati doar colagen (pudra / fibre) si radacina uscata de gheara-diavolului, fara rasina de tamaie. Poza de produs se ia mereu de pe site; cand apar poze noi cu eticheta noua, se folosesc alea.
 
 ## Structura skill-ului
 
@@ -78,37 +73,28 @@ skill-produse/
   produse/
     MAG/ POST/ LIMF/ TENS/ MAN/ COL/ VEN/
       knowledge.md             (descriere fizica, componente reale, claims, greseli de evitat, texte)
-      poze/                    (poze reale, denumite NN-descriere; README = inventar + ce lipseste)
+      poze/README.md           (doar inventarul pozelor; pozele se iau de pe landing page)
   CHECKLIST-poze.md            (ce poze exista / lipsesc, per produs)
   GHID-FOTO-depozit.md         (cum se fac pozele in depozit, per produs)
 ```
 
-## Flux de folosire (la FIECARE generare, statica, video sau copy)
+## Flux de folosire (la FIECARE script, hook, directie sau brief)
 
 1. **Identifica produsul** si deschide `produse/<COD>/knowledge.md` (daca exista). Citeste descrierea fizica, componentele reale si **Greseli de evitat**. La **COL** citeste intai sectiunea **"COL - ACTUALIZARE 19.10.2026"** (formula noua, bate `knowledge.md`).
 2. **Daca scrii script / hook / text pe imagine** (CARD, COL, VEN, TAUR): citeste sectiunea produsului din **Research de piata si Target Avatar**. La COL alege unghiul potrivit: ARTICULATII sau RIDURI. Foloseste limbajul clientului si unghiurile de acolo; verifica fiecare afirmatie fata de **Ce putem si ce NU putem afirma**.
-3. **Incarca pozele reale** din `produse/<COD>/poze/` in Higgsfield (`media_upload_widget`) / Magnific si foloseste-le ca reference images. La dispozitive, pozele pe **componente** sunt cele mai importante.
-4. **Aplica regulile** din `references/reguli-creative.md` (formate, text fara diacritice, fara brand concurent) + `references/reguli-brand.md` (logo, culori, badge-uri).
-5. **Genereaza cu tool-ul potrivit**, trecand produsul real ca referinta:
-   - **Statice** -> `static-ad-iterator`: medias `[template_layout, produs_real, (optional) componenta_reala]`, model `nano_banana_pro`, 4:5.
-   - **Video** -> `magnific-skill`: construieste keyframe-urile din pozele reale ale produsului; produsul apare identic in fiecare cadru (vezi sectiunea Video mai jos).
-   - **Direct** -> Higgsfield `images_generate` / `video_generate` cu aceleasi poze ca referinta.
-6. **Verifica fidelitatea** fata de "Greseli de evitat" si fata de compliance inainte de livrare. Daca o componenta apare gresit intr-un cadru (imagine sau frame video), re-genereaza cu poza pe componenta in plus.
+3. **Aplica regulile** din `references/reguli-creative.md` (formate, text fara diacritice, fara brand concurent) + `references/reguli-brand.md` (logo, culori, badge-uri).
+4. **Verifica inainte de livrare:** in directii si brief-uri produsul apare cu componentele reale (fara nimic din "Greseli de evitat"), iar afirmatiile respecta compliance-ul.
 
-## Video (magnific-skill / Higgsfield video) - cum ramane produsul 1:1
+## Video - ce scrii in brief ca produsul sa ramana 1:1
 
-Knowledge-ul si pozele reale sunt sursa de adevar si pentru video, nu doar pentru statice.
-
-- **Keyframe din poza reala:** cadrul de start (si cadrele in care produsul e in prim-plan) se construiesc pornind de la pozele reale din `poze/` - nu dintr-un produs "imaginat" de model. Asa produsul intra corect in clip.
-- **Fidelitate pe tot clipul:** "Greseli de evitat" se aplica **fiecarui cadru**. Produsul **nu se transforma / nu se deformeaza** intre cadre (aceleasi componente, aceeasi culoare, acelasi numar de tije/magneti/butoane).
-- **Prim-planuri de produs / componente:** cand clipul arata detaliul (magnetii, degetele taiate, ecranul tensiometrului, textura cremei), foloseste **poza pe componenta** ca referinta, exact ca la statice.
+- **Fidelitate pe tot clipul:** "Greseli de evitat" se aplica **fiecarui cadru**. Produsul **nu se transforma / nu se deformeaza** intre cadre (aceleasi componente, aceeasi culoare, acelasi numar de tije/magneti/butoane). Spui asta editorului unde e riscul.
+- **Prim-planuri de produs / componente:** cand clipul arata detaliul (magnetii, degetele taiate, ecranul tensiometrului, textura cremei), ii spui editorului ce trebuie sa se vada exact.
 - **Formate video:** 9:16 (Reels / TikTok / Stories) principal; 4:5 sau 1:1 pentru feed daca e cazul.
-- **Restul (script, hooks, voce, montaj):** raman treaba `magnific-skill`. Acest skill garanteaza ca **produsul aratat e cel real** si ca **mesajul respecta avatarul si compliance-ul**.
 
 ## Reguli rapide (valabile mereu - vezi reguli-creative.md pentru detalii)
 
 - **Intotdeauna:** componente/ingrediente reale din knowledge; text in romana **fara diacritice**, mare, lizibil (public varstnic, COD); itereaza template-uri winner la statice.
-- **Niciodata:** fara nume de **concurent** (compari cu "obisnuit" / "fabricat in China"); nu copia produsul/textul reclamei de referinta; nu livra text stricat de AI - re-genereaza.
+- **Niciodata:** fara nume de **concurent** (compari cu "obisnuit" / "fabricat in China"); nu copia produsul/textul reclamei de referinta; nu livra text stricat.
 
 ## Research de piata si Target Avatar (aug 2026) - cum se foloseste
 
@@ -686,9 +672,8 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 
 ## Note pentru cine instaleaza / actualizeaza
 
-- `media_id`-urile din Higgsfield sunt specifice unui **cont** - nu se salveaza aici. La prima rulare pe cont nou, re-incarca pozele (`media_upload_widget`) si, daca e nevoie, re-scrape produsele (`show_marketing_studio fetch`).
 - Skill-urile stau **local**, pe fiecare calculator - nu se sincronizeaza automat intre colegi. La fiecare versiune noua, fisierul `.skill` se retrimite si se reinstaleaza ("update and replace").
-- Tine `knowledge.md`-urile scurte si exacte. Cand adaugi un produs nou: cod, descriere fizica, componente/ingrediente cu numere, claim-uri, target, greseli de evitat, texte aprobate, si pune pozele in `produse/<COD>/poze/`.
-- De facut: `produse/CARD/` si `produse/TAUR/` (knowledge.md + poze reale). Cand se rezolva un conflict din lista de mai sus, actualizeaza si `knowledge.md`-ul produsului.
-- De facut (19.10.2026): `produse/COL/knowledge.md` are inca formula veche (colagen marin tip I 400 mg, gheara-diavolului 200 mg, Boswellia 50 mg, 24 g, -43% / +39%). Pana se rescrie, sectiunea "COL - ACTUALIZARE 19.10.2026" din acest fisier o bate. Cand vin poze noi cu eticheta noua, se pun in `produse/COL/poze/`.
+- Tine `knowledge.md`-urile scurte si exacte. Cand adaugi un produs nou: cod, descriere fizica, componente/ingrediente cu numere, claim-uri, target, greseli de evitat, texte aprobate. Pozele nu se pun aici; se iau de pe landing page.
+- De facut: `produse/CARD/` si `produse/TAUR/` (knowledge.md). Cand se rezolva un conflict din lista de mai sus, actualizeaza si `knowledge.md`-ul produsului.
+- De facut (19.10.2026): `produse/COL/knowledge.md` are inca formula veche (colagen marin tip I 400 mg, gheara-diavolului 200 mg, Boswellia 50 mg, 24 g, -43% / +39%). Pana se rescrie, sectiunea "COL - ACTUALIZARE 19.10.2026" din acest fisier o bate.
 - Research-ul (aug 2026) se actualizeaza cand vin documente noi de Market Research / Target Avatar: se pastreaza aceeasi structura pe produs.

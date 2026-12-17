@@ -41,7 +41,7 @@ Dureri de sold, sciatica, hernie de disc, durere cronica de spate, spasme muscul
 ## Target
 Adulti 45+, predominant COD/ramburs, oameni cu dureri cronice de spate.
 
-## ❌ Greseli de evitat la generare (CRITIC)
+## ❌ Greseli de evitat in cadru (CRITIC)
 - NU pune **o singura tija** — sunt mai multe, drepte, pe spate.
 - NU pune magneti **pe exterior** — magnetii sunt pe **interior** (spre corp).
 - NU schimba culoarea — e **negru cu albastru**, nu rosu/gri/auriu.

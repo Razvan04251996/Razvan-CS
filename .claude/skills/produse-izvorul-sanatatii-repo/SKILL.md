@@ -11,7 +11,7 @@ Magazin nou (septembrie 2026), suplimente alimentare plus două produse cosmetic
 
 **Face:** îți dă avatarul, durerea, limbajul exact al clientului, mecanismul de comunicat, obiecțiile, conceptele validate și, cel mai important, **limitele de compliance**. E sursa de adevăr despre CE spunem.
 
-**Nu face:** nu înlocuiește `workflow-trello-magnific` (fluxul card, script, Space, voce, HeyGen) și nici `ad-creative-machine-repo` sau `magnific-skill`. Alea rămân pentru CUM producem. Acest skill se citește **înainte**, la research, nu la build.
+**Nu face:** nu scrie singur scripturile și nu înlocuiește skill-urile de format (`ad-creative-machine-razvan-test-repo`, `imitatie-referinta-1la1-repo`, `drama-ads-razvan-repo`). Alea rămân pentru CUM scriem. Acest skill se citește **înainte**, la research, nu la build.
 
 ## Cele 4 reguli de start
 
@@ -45,7 +45,7 @@ Pe fiecare produs există o completare specifică (vezi fișele).
 3. Alegi avatarul (A, B sau cumpărătorul secundar) și alegi conceptul din biblioteca de mai jos. Casting-ul pe gen e obligatoriu: bărbații nu se identifică cu prezentatoare femei în reclame de sănătate, și invers.
 4. Scrii hook-urile **în limbajul lor**, din lista de expresii verbatim a produsului. Nu în limbaj de prospect.
 5. Treci scriptul prin filtrul de compliance: tai fiecare verb interzis, verifici că disclaimerul e în ultimele 10 secunde.
-6. Abia apoi deschizi `workflow-trello-magnific` și skill-urile de format.
+6. Abia apoi deschizi skill-ul de format potrivit.
 
 ## Biblioteca de concepte, arhetipurile C1 - C7
 

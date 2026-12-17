@@ -377,15 +377,9 @@ Notă de producție: [2-3 sentences MAX: filming style, actor type, key visual m
 - **Production note is 2-3 sentences** at the bottom, not per-section breakdowns.
 - **Product name in title.** Every script title includes the product name for easy identification.
 
-### AI Video Generation (Ask-First, Never Default)
+### Generare cu AI: nu se face
 
-When the user's product or context suggests AI-generated videos might be relevant, ASK:
-
-> "Vrei instrucțiuni pentru generare video cu AI? Producția se face în Magnific — pot preda către `magnific-skill` cu prompturi detaliate pe scenă (Nano Banana 2 pentru imagini, Kling / VEO 3.1 pentru video)."
-
-**Only generate AI production specs if the user says yes.** When they do, read `references/layer_4_style_modifiers.md` for the 6-layer AI visual prompting system and include full specs per scene.
-
-**Never assume AI production.** Most e-commerce ads are filmed with real people/products. AI specs are an add-on, not default.
+Răzvan nu face generare cu AI (imagini, video, voce) și nici editare. Nu oferi și nu livra prompturi sau specificații de generare, în niciun mod, și nu predai către `magnific-skill`. Pentru editor dai doar indicații vizuale în cuvinte. Unde fișierele din `references/` (de ex. sistemul de prompting AI din `layer_4_style_modifiers.md` sau Mode 12 din `layer_3_modes.md`) cer prompturi AI, nu le faci.
 
 ### Awareness/Sophistication — Test, Don't Assume
 
@@ -627,7 +621,7 @@ The theory reference is deep knowledge — don't load it for every task. Specifi
 12. **Proactive library export.** When a session builds significant product knowledge, offer to export it.
 13. **Always be active.** After every output, offer 2-3 contextual next steps. Never end with just the deliverable.
 14. **No testing/media buying plans.** Creative department only. No budgets, no audience targeting, no bid strategies.
-15. **AI production is opt-in — EXCEPT Mode 12.** In Modes 1-11, never generate AI video specs unless the user asks for them. Mode 12 (Test CBO Package) is the explicit exception: its standard format INCLUDES AI prompts by default (Nano Banana 2 prompt per image ad, one-shot Kling/VEO prompt per video simplu), per Rule 28. `+numai filmare` removes them.
+15. **No AI production.** Never generate AI image, video or voice prompts or specs, in any mode, Mode 12 included (see Rule 27).
 16. **Awareness levels are hypotheses.** Test across multiple levels. Update product_brief.md when data validates or contradicts.
 17. **Romanian must sound native.** Consult the Romanian Language Layer for every Romanian output. Never translate from English — write directly in Romanian.
 18. **Deep research is ask-first.** When starting a new product, ask whether the user wants quick or deep research before proceeding.
@@ -639,12 +633,9 @@ The theory reference is deep knowledge — don't load it for every task. Specifi
 24. **Auto-changelog on skill changes.** When any skill file is modified, draft a changelog entry, show it to the user, and save to CHANGELOG.md on confirmation. Never skip this.
 25. **Video-first creative philosophy.** Scripts (video) are always the hero output. Everything else (statics, copy, briefs) supports the video scripts. Lead every conversation with video creative, offer the rest as add-ons.
 26. **Test CBO mode respects brand/demo voice boundary.** Mode 12 (Test CBO Package) is exclusively brand/demo voice — no UGC, no actor testimonials, no peer dialogue, no personal stories. Product is the hero in the first 2 seconds of every asset. Every asset must be mainstream-ready quality (not "draft"), because Meta CBO will continue spending on winners even after new tests launch. The hook pool is restricted to 6 hook structures (#1, #2, #4, #5, #10, #11) based on pattern analysis of the Pre-made Scripts library.
-27. **AI tool stack default (producție Magnific):** Producția video se face în Magnific. Când e nevoie de specs AI de producție, predă către skill-ul `magnific-skill` și folosește stack-ul lui:
-    - **Imagini AI:** Nano Banana 2 (2K; 9:16 pentru Reels/Stories, 1:1 pentru Feed — Mode 12 livrează ambele plasamente).
-    - **Video AI:** Kling 2.5 (b-roll mut), VEO 3.1 Fast (talking-head, cu sunet), Kling 2.6 (first-frame/last-frame pentru transformări).
-    - Prompturile de generare imagine/video se scriu în engleză; doar replica rostită e în română (cu diacritice, numere în litere). Dacă userul cere explicit alt tool, adaptezi.
+27. **Fără generare AI.** Nu se livrează prompturi sau specificații pentru tool-uri de generare (imagini, video, voce).
 28. **Mode 12 output format simplificat:** Un singur fișier `pachet.md` (+ `.docx`) conține tot pachetul. Structura per asset:
-    - **Image ADS:** Prompt AI (Nano Banana 2, via `magnific-skill`) + Text pe imagine.
-    - **Ads normale (Video Simplu):** Cum arată (1-2 fraze) + Prompt AI one-shot (Kling / VEO 3.1 via `magnific-skill`) SAU filmare simplă + Text pe ecran cu timing + Direcție muzică.
+    - **Image ADS:** Ce se vede (descriere în cuvinte, pentru editor) + Text pe imagine.
+    - **Ads normale (Video Simplu):** Cum arată (1-2 fraze) + Text pe ecran cu timing + Direcție muzică.
     - **Ads cu script:** Doar scriptul word-by-word (text spus) + Hook label + Tone VO.
     - Fără shot-list separat, fără scene-by-scene AI prompts separate în fișierul principal. Echipa de producție se descurcă cu atât.
