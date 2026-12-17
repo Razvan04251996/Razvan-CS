@@ -216,7 +216,7 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 - INTERZIS: "fermentarea creste absorbtia"; mesaje construite pe vasc (EMA: "nu exista dovezi de eficacitate clinica"); procente inventate; "nu se gaseste in farmacii"; cronometru, contor de comenzi.
 - PERMIS: sustine, ajuta, contribuie la, sprijina functionarea normala, mentine; "pe langa tratament", cu sfatul de a vorbi cu medicul; promisiune masurata.
 - Paducel (EMA): "palpitatii, senzatie de batai suplimentare din cauza anxietatii usoare" si "stres mental usor ... pentru a ajuta somnul" - teritoriul cel mai sigur.
-- Disclaimer: "Acesta este un supliment alimentar. Nu inlocuieste un tratament medical. Cititi cu atentie informatiile de pe ambalaj."
+- Disclaimer: "Acesta este un supliment alimentar. Nu inlocuieste un tratament medical. Cititi cu atentie informatiile de pe ambalaj." Doar ca text la final, jos pe ecran, fara voce (17.12.2026). CardioForte e singurul produs Avenora cu disclaimer.
 - Avertismente: usturoi + anticoagulante; oprire cu 7 zile inainte de operatie; paducel - medic imediat la edem al gleznelor, durere toracica, greutate la respirat.
 - Tensiune intre documente: unghiurile din avatar (carnetel 13 cu 8, doza nemarita, "mai putine salturi in 3-4 saptamani") cad sub interdictiile din research. Folosite doar ca stare/jurnal, fara cifre si fara promisiune.
 
@@ -323,7 +323,7 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 - Aprobate: doar ce e pe pagina (19.10.2026): "90% dintre clientii Avenora ar recomanda Colagen Forte unui prieten", "87% simt articulatii mai suple dupa primele saptamani", "sustine articulatiile, mobilitatea si confortul". -43% / +39% nu se mai folosesc.
 - Sigure: declaratii compozitionale (colagen bovin hidrolizat tip I si II 300 mg, gheara-diavolului 75 mg per capsula); gheara-diavolului "folosita traditional pentru confort articular" / "contribuie la mentinerea sanatatii articulatiilor" (atenuat); "Se comanda direct de la producator - fara adaos de farmacie." Nimic despre Boswellia / tamaie: nu mai e in produs.
 - Interzise: trateaza/vindeca artroza, artrita, sciatica; regenereaza/reface cartilajul; reduce inflamatia; "alternativa naturala la antiinflamatoare"; fara efecte secundare / natural deci sigur; garantat; minune; 100%; inlocuieste medicamentele; previne artroza; evitarea operatiei (doar "pana la operatie"); "studiat clinic"; "rezultate in 5-7 zile" fara AKBA; piele ca promisiune de brand (doar observatie personala); "nu se gaseste in farmacii"; "tratament complet 2 luni".
-- Personaje in halat / cu look de medic sau asistenta sunt permise (15.12.2026), dar nu spun ca sunt doctori/medici/asistente. Fara celebritati; fara "sanatatea se deterioreaza fara supliment". Disclaimer obligatoriu: "Acesta este un supliment alimentar. Cititi cu atentie prospectul/informatiile de pe ambalaj."
+- Personaje in halat / cu look de medic sau asistenta sunt permise (15.12.2026), dar nu spun ca sunt doctori/medici/asistente. Fara celebritati; fara "sanatatea se deterioreaza fara supliment".
 - EFSA: niciun claim autorizat pentru colagen (articulatii, piele, par, unghii).
 - Avertismente: ulcer gastric/duodenal activ, anticoagulante sau alte medicamente, sarcina/alaptare, sub 18 ani, calculi biliari; efecte GI. Colagenul e bovin (nu marin).
 
