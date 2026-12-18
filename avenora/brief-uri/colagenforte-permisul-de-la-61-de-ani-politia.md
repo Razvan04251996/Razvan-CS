@@ -1,5 +1,7 @@
 # ColagenForte - Drama „Permisul de la 61 de ani” (varianta 1: poliția) - 18.12.2026
 
+**AD-ul iterat**: Crema venin albine AD465
+
 **Referință:**
 - Reclama noastră care a mers (crema cu venin de albine): https://www.facebook.com/61550065621750/posts/122384414324002187/
 - Referința originală (SUA): https://x.com/0xROAS/status/2126006645910122544
@@ -7,8 +9,6 @@
 **Card Trello:** https://trello.com/c/eHfpUSzO
 
 **Produs:** ColagenForte, https://avenora.ro/products/colagenforte-ridurile-dispar-pielea-e-intinerita
-
-**Unghi:** Permisul de la 61 de ani. Poliția nu o crede că are 61 de ani și o arestează pentru că arată prea tânără.
 
 **Ipoteza:** Povestea a vândut pe crema cu venin de albine. Testăm dacă vinde și pe ColagenForte, cu același schelet și același script. Schimbăm produsul și toate personajele, ca reclama să nu arate la fel.
 
@@ -33,63 +33,63 @@
 ## Hooks
 | Hook | Text | Ce schimbăm |
 |---|---|---|
-| H1 | (polițistul la geamul mașinii) „Doamnă, cu permisul cui conduceți?” | Personajele noi. Textul e cel din reclama cu crema cu venin de albine. |
-| H2 | (polițistul se uită lung la permis, apoi la ea) „Pe permisul ăsta scrie 61 de ani. Doamnă, cu permisul cui conduceți?” | Hook nou. Personajele noi. |
-| H3 | (polițistul ține permisul lângă geam) „Doamnă, permisul ăsta e al unei femei de 61 de ani. Cu al cui conduceți?” | Hook nou. Personajele noi. |
+| H1 | Polițistul: (la geamul mașinii) „Doamnă, cu permisul cui conduceți?” | Personajele noi. Textul e cel din reclama cu crema cu venin de albine. |
+| H2 | Polițistul: (se uită lung la permis, apoi la ea) „Pe permisul ăsta scrie 61 de ani. Doamnă, cu permisul cui conduceți?” | Hook nou. Personajele noi. |
+| H3 | Polițistul: (ține permisul lângă geam) „Doamnă, permisul ăsta e al unei femei de 61 de ani. Cu al cui conduceți?” | Hook nou. Personajele noi. |
 
 ## Main body
-| # | Replica | Ce schimbăm |
-|---|---|---|
-| 1 | Ea: Cu al meu. | Femeia nouă. |
-| 2 | Polițistul: Asta e permisul unei femei de 61 de ani. | Polițistul nou. |
-| 3 | Ea: Am 61 de ani. | Replică nouă (din referința originală). |
-| 4 | Polițistul: Nu, nu aveți. | Replică nouă (din referința originală). |
-| 5 | Uitați-vă la gura din poză. | Poza de pe permis cu femeia nouă, la 61 de ani. |
-| 6 | Ridurile astea nu sunt pe fața dumneavoastră. | — |
-| 7 | Ea: Pentru că am scăpat de ele. | — |
-| 8 | Polițistul: De așa ceva nu scapi. Coborâți din mașină. | Mașina și drumul noi. |
-| 9 | Ea: Pentru un stop ars? | — |
-| 10 | Polițistul: Permisul nu e al dumneavoastră. | — |
-| 11 | Ea: Numele meu e pe talon. | — |
-| 12 | Adresa mea e pe buletin. | — |
-| 13 | Ați văzut o față tânără și ați hotărât că permisul e furat? | Replică nouă (indignarea din referința originală, mutată pe vârstă). |
-| 14 | Polițistul: Nu faceți din asta o problemă de vârstă. | Replică nouă. |
-| 15 | Ea: Dumneavoastră ați făcut-o deja. Chemați-vă șeful. | Replică schimbată (în reclama cu crema: „Chemați-vă șeful, dacă nu mă credeți”). |
-| 16 | Polițistul: Îl vedeți la secție. Desfaceți centura. Încet. | — |
-| 17 | Ea: Mâinile mele sunt aici. | — |
-| 18 | Polițistul: Întoarceți-vă. Mâinile la spate. | — |
-| 19 | Ea: Nu mă opun. | Omul care filmează e altul (femeia de 40-45 de ani). |
-| 20 | (la secție) Șeful: Șoferița nu semăna cu poza din permis. | Șeful nou. |
-| 21 | Așa că i-am zis s-o aducă. | — |
-| 22 | Ea: Adică nu se potrivea fața? | Replică nouă. |
-| 23 | Șeful: Nu faceți asta. | Replică nouă. |
-| 24 | Funcționara: Amprentele se potrivesc. | Funcționara nouă. |
-| 25 | Gabriela Munteanu. | Nume nou (în reclama cu crema: Mariana Dobre). |
-| 26 | Șeful: Atunci e ea. | — |
-| 27 | Polițistul: Nu se poate. | — |
-| 28 | Funcționara: Aceiași ochi. Aceeași cicatrice pe bărbie. | — |
-| 29 | Șeful: Scoateți-i cătușele. | — |
-| 30 | Doamna Munteanu, ce ați făcut? | Nume nou. |
-| 31 | Ea: Întâi permisul. | — |
-| 32 | Șeful: Nu. Întâi fața. | — |
-| 33 | Operație? | — |
-| 34 | Ea: Nu. | — |
-| 35 | Șeful: Botox? Știu cum arată botoxul. | „Operație” nu se mai repetă. |
-| 36 | Ea: Atunci știți că n-am botox. | — |
-| 37 | Șeful: Fire? Laser? | — |
-| 38 | Ea: Nu. Nu. | — |
+| Replica | Ce schimbăm |
+|---|---|
+| Gabriela: Cu al meu. | Femeia nouă. |
+| Polițistul: Asta e permisul unei femei de 61 de ani. | Polițistul nou. |
+| Gabriela: Am 61 de ani. | Replică nouă (din referința originală). |
+| Polițistul: Nu, nu aveți. | Replică nouă (din referința originală). |
+| Polițistul: Uitați-vă la gura din poză. | Poza de pe permis cu femeia nouă, la 61 de ani. |
+| Polițistul: Ridurile astea nu sunt pe fața dumneavoastră. | — |
+| Gabriela: Pentru că am scăpat de ele. | — |
+| Polițistul: De așa ceva nu scapi. Coborâți din mașină. | Mașina și drumul noi. |
+| Gabriela: Pentru un stop ars? | — |
+| Polițistul: Permisul nu e al dumneavoastră. | — |
+| Gabriela: Numele meu e pe talon. | — |
+| Gabriela: Adresa mea e pe buletin. | — |
+| Gabriela: Ați văzut o față tânără și ați hotărât că permisul e furat? | Replică nouă (indignarea din referința originală, mutată pe vârstă). |
+| Polițistul: Nu faceți din asta o problemă de vârstă. | Replică nouă. |
+| Gabriela: Dumneavoastră ați făcut-o deja. Chemați-vă șeful. | Replică schimbată (în reclama cu crema: „Chemați-vă șeful, dacă nu mă credeți”). |
+| Polițistul: Îl vedeți la secție. Desfaceți centura. Încet. | — |
+| Gabriela: Mâinile mele sunt aici. | — |
+| Polițistul: Întoarceți-vă. Mâinile la spate. | — |
+| Gabriela: Nu mă opun. | Omul care filmează e altul (femeia de 40-45 de ani). |
+| Șeful: (la secție) Șoferița nu semăna cu poza din permis. | Șeful nou. |
+| Șeful: Așa că i-am zis s-o aducă. | — |
+| Gabriela: Adică nu se potrivea fața? | Replică nouă. |
+| Șeful: Nu faceți asta. | Replică nouă. |
+| Funcționara: Amprentele se potrivesc. | Funcționara nouă. |
+| Funcționara: Gabriela Munteanu. | Nume nou (în reclama cu crema: Mariana Dobre). |
+| Șeful: Atunci e ea. | — |
+| Polițistul: Nu se poate. | — |
+| Funcționara: Aceiași ochi. Aceeași cicatrice pe bărbie. | — |
+| Șeful: Scoateți-i cătușele. | — |
+| Șeful: Doamna Munteanu, ce ați făcut? | Nume nou. |
+| Gabriela: Întâi permisul. | — |
+| Șeful: Nu. Întâi fața. | — |
+| Șeful: Operație? | — |
+| Gabriela: Nu. | — |
+| Șeful: Botox? Știu cum arată botoxul. | „Operație” nu se mai repetă. |
+| Gabriela: Atunci știți că n-am botox. | — |
+| Șeful: Fire? Laser? | — |
+| Gabriela: Nu. Nu. | — |
 
 ## CTA
-| # | Replica | Ce schimbăm |
-|---|---|---|
-| 1 | Șeful: Atunci ce? | — |
-| 2 | (ea scoate flaconul din geantă și îl pune pe birou) Ea: Asta. | Flaconul ColagenForte în loc de borcanul de cremă. |
-| 3 | (șeful ia flaconul, se uită la el, apoi la poza de pe permis; funcționara se apleacă să vadă) | — |
-| 4 | Funcționara: Și cu ăsta ați scăpat de ridurile de la gură? | Replică nouă. |
-| 5 | Ea: Uitați-vă la poza din permis. Și uitați-vă la mine. | Replică nouă (în reclama cu crema: „Asta am folosit, ca să arăt din nou ca la 20 de ani”). |
-| 6 | Vă las flaconul. Mi-am luat mai multe, că era la reducere. | „Flaconul” în loc de „borcănelul”. |
-| 7 | Șeful îi întinde permisul: Permisul dumneavoastră, doamna Munteanu. | Replică nouă. |
-| 8 | (ea iese; packshot cu ColagenForte) Text: „Pentru femeile care vor să arate cu 10 ani mai tinere” + „APASĂ MAI JOS!” | Text schimbat (în reclama cu crema: „din nou ca la 20 de ani”). |
+| Replica | Ce schimbăm |
+|---|---|
+| Șeful: Atunci ce? | — |
+| Gabriela: (scoate flaconul din geantă și îl pune pe birou) Asta. | Flaconul ColagenForte în loc de borcanul de cremă. |
+| (șeful ia flaconul, se uită la el, apoi la poza de pe permis; funcționara se apleacă să vadă) | — |
+| Funcționara: Și cu ăsta ați scăpat de ridurile de la gură? | Replică nouă. |
+| Gabriela: Uitați-vă la poza din permis. Și uitați-vă la mine. | Replică nouă (în reclama cu crema: „Asta am folosit, ca să arăt din nou ca la 20 de ani”). |
+| Gabriela: Vă las flaconul. Mi-am luat mai multe, că era la reducere. | „Flaconul” în loc de „borcănelul”. |
+| Șeful: (îi întinde permisul) Permisul dumneavoastră, doamna Munteanu. | Replică nouă. |
+| Text pe ecran (ea iese; packshot cu ColagenForte): „Pentru femeile care vor să arate cu 10 ani mai tinere” + „APASĂ MAI JOS!” | Text schimbat (în reclama cu crema: „din nou ca la 20 de ani”). |
 
 ## Customer journey
 Cadrele sunt atașate pe card (Pas 01 - Pas 17, plus 2 clipuri de mișcare). Pe fiecare cadru vei avea scris „se respectă” și „orientativ”, mai jos ai ce înseamnă fiecare: SE RESPECTĂ (verde) = refaci același unghi de cameră, aceeași încadrare, același decor și aceeași poziție a personajului; schimbi doar ce scrie la „Ce schimbăm”. ORIENTATIV (portocaliu) = iei doar ideea, alegi tu cum prezinți vizualul.
