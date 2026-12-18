@@ -342,3 +342,9 @@ Fără muzică sau un fond foarte discret, ca la un clip filmat acasă (referin�
 
 ### SFX
 Fără.
+
+## Carduri Trello (18.12.2026)
+1. Fostul soț: https://trello.com/c/N6bXU1mE
+2. Lămâia: https://trello.com/c/3iY5NlbR
+3. Albina-mascotă: https://trello.com/c/QZrBfvvu
+4. Înșelătoria cu copiile: https://trello.com/c/pqNgzuAW
