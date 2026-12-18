@@ -325,6 +325,8 @@ Aceleași 7 arhetipuri se repetă pe toate produsele. Fiecare fișă spune care 
 **Avatarul complet și research-ul:** `izvorul-sanatatii/research/vermiprotect-avatar.md` (citește-l integral, mai ales secțiunea „Capcane și compliance”).
 **Pe scurt:** supliment cu 9 plante (nucă-neagră, vidanga, pelin-negru, neem, moringa, Operculina, Triphala, dafin, ghimbir), 1-2 capsule pe zi, 30 de capsule. Avatar principal: Mariana, 58 de ani, casă cu curte, grădină și animale; secundar: Ion, 55-68, om cu animale.
 **Compliance pe scurt:** paraziții doar cu formularea de pe pagină („ajută la menținerea tractului digestiv liber de paraziți”); niciodată „omoară / elimină / scoate paraziții”; fără „ai paraziți?” la persoana a II-a; fără viermi arătați, fără toaletă, fără termene.
+**Market research complet (concurență, reclame TrendTrack, compliance, siguranța ingredientelor, 6 concepte):** `izvorul-sanatatii/research/vermiprotect.md`.
+**De decis de Răzvan:** market research-ul recomandă să NU punem în reclame claim-ul cu Terminalia „liber de paraziți” (claim de boală, doză mică de Triphala, risc Meta și ANPC; vezi secțiunile g și i din research). Până decide, rămâne regula de mai sus. **Siguranță:** nu pentru copii, gravide, alăptare sau cei care încearcă să conceapă; Operculina e purgativ. **Capcană:** canibalizare cu FicatProtect (aceeași burtă după masă).
 
 ---
 
