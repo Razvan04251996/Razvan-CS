@@ -6,6 +6,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 
 | ID Facebook Ad Library | ID TrendTrack | Hash MP4 | Brand | Produsul nostru | Link card | Data |
 |---|---|---|---|---|---|---|
+| negăsit | negăsit | 3f7c4b47bab39f067cc56da7d7a67bf385656dfa6e554ae4222b048966c7ca8f (MP4 7ebdf547-c052-4611-8044-dad4e1da28f6) | Hike Footwear (fiica despre durerile mamei) | ColagenForte | https://trello.com/c/ITysUpdD | 18.12.2026 |
+| negăsit | negăsit | a4a3103b209f989d184a811bb8bb696fa662a686c64afacdd7983a176849d38e (MP4 c36b5643-5fb4-4f5c-b6ce-a4459d8c03a2) | Needed (secretul mamei, colagen în cafea) | ColagenForte | https://trello.com/c/61XOXvw7 | 18.12.2026 |
+| negăsit | negăsit | 8c4a924b3a017ad16a01d33940527405fbf846c14d908fe4347b44f215b809c7 (MP4 5f7c338b-da27-4619-a269-635106b1dac1) | BioRoots Labs (bărbat 52 de ani, de ce nu mergea turmericul) | ColagenForte | https://trello.com/c/Eb6rbasS | 18.12.2026 |
+| negăsit | negăsit | 1b4348b2535900c5fe87614233b7a488cf591b7cc05205ca405f55e1015b2163 (MP4 680e1478-0af3-40ad-8c23-0b20768283fe) | Orthoflexx (explainer 3D artrita la picioare) | ColagenForte | https://trello.com/c/rD7hWmLb | 18.12.2026 |
 | negasit (cota TrendTrack epuizata) | negasit (cota TrendTrack epuizata) | 98e1f955932bd9fb12d7a299bb0daebd834ff881f0f0014d51723693aa9ee3b9 | SkinCu „povestea Elaine” (ulei de corp) | Crema Venin Albine | https://trello.com/c/uEJrxT2B | 15.12.2026 |
 | negăsit | negăsit | ca315106c42be8eff8400ee61ea6f77e198d900a9133a69079823e9e5bbc2cff (MP4 a95b38ed-4b85-4d59-a4ef-af6ba7284264) | Nectar Calm (prezentatoare în halat, cortizol de seară) | Berberină 7 în 1 | https://trello.com/c/Zb4HX5TD | 17.12.2026 |
 | 1242635515117374 | facebook_1242635515117374 | 3aad031369792376341cf0f4474e47094592a23c371112d6f964c2f90543adb8 (MP4 a8f24054-8ff9-4762-a1d6-e5fdbe746bfa) | Herbaly Glucose Tea (UGC, dulce după masă) | Berberină 7 în 1 | https://trello.com/c/v8GSnS45 | 17.12.2026 |
