@@ -20,7 +20,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
 | hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
 | ugc-oameni-reali-repo | adus în repo 2026-12-17, nefolosit încă |
-| research-referinte-repo | 2026-12-18 (Crema venin albine: 7 unghiuri, 35 referințe; ColagenForte) |
+| research-referinte-repo | 2026-12-18 (Crema venin albine: 7 unghiuri, 35 referințe; ColagenForte; AuzClar SUA: 36 referințe pe stiluri) |
 
 ## Fișiere de reguli
 | Fișier | Ultima folosire |
