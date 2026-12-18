@@ -12,7 +12,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | Skill | Ultima folosire |
 |---|---|
 | winner-mentality-razvan-test-repo | adus în repo 2026-12-17, nefolosit încă |
-| drama-ads-razvan-repo | adus în repo 2026-12-17, nefolosit încă |
+| drama-ads-razvan-repo | 2026-12-18 |
 | produse-avenora-sanatateforte-repo | 2026-12-18 |
 | produse-izvorul-sanatatii-repo | 2026-12-17 |
 | imitatie-referinta-1la1-repo | 2026-12-18 |
