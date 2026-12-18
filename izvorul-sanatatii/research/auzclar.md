@@ -1,10 +1,9 @@
-# AuzClar (Izvorul Sănătății): market research
+# AuzClar (Izvorul Sănătății): market research și avatar
 
-Data: 18.12.2026. Structura urmează PDF-ul „Comprehensive Market Research Prompt”.
+Data: 18.12.2026. Un singur document: market research (după „Comprehensive Market Research Prompt”) și avatarul (după „Target Avatar Prompt”).
 Pagina de produs: https://izvorulsanatatii.ro/products/auzclar
-Avatarul detaliat (Nea Mitică, Elena, fiica Andreea) e în `auzclar-avatar.md`.
 
-**Surse:** pagina de produs (Firecrawl), TrendTrack (reclame Meta din România, SUA, Germania, Marea Britanie), forumuri românești (ROmedic, tpu.ro, sfatulmedicului), Amazon, Reddit și forumuri americane, Cochrane.
+**Surse:** pagina de produs (Firecrawl); TrendTrack (reclame Meta din România pe „auz”, „țiuit”, aparate auditive, plus SUA, Germania, Marea Britanie); forumuri românești (ROmedic, tpu.ro, sfatulmedicului); Amazon; Reddit (r/AgingParents, r/AskOldPeopleAdvice, r/HearingAids, r/tinnitus) și forumuri americane; căutare web (prețul aparatelor, decontarea CAS, Comisia Lancet 2024); Cochrane.
 **Marcaje:** [neverificat] = din cunoștințe generale, de confirmat. [SS] = citat trecut printr-un rezumat de căutare, de verificat înainte de folosire.
 **Incomplet:** creditele Firecrawl s-au terminat la jumătate, iar Reddit și site-urile .ro nu se deschid direct din mediul ăsta. Golurile sunt la secțiunea **k**.
 
@@ -16,14 +15,15 @@ Avatarul detaliat (Nea Mitică, Elena, fiica Andreea) e în `auzclar-avatar.md`.
 2. **Doza:** 1-2 capsule pe zi; 30 de capsule = 30 de zile doar la o capsulă pe zi.
 3. **Oferta pe site:** 79 lei, tăiat de la 158 (-50%), countdown de 15 minute, „Stoc limitat”; ramburs, Cargus 24-48h, retur 30 de zile, WhatsApp și telefon.
 4. **Unghiul paginii:** „Ai grijă de auz înainte să dai televizorul și mai tare” și „„Ce-ai zis?” De câte ori ai întrebat asta azi?” (gluma neprinsă la masă, telefonul, „te prefaci că ai auzit și dai din cap”, cearta pe telecomandă).
-5. **Claim-uri:** „Ginkgo biloba contribuie la auzul și vederea bune”; „Susține circulația periferică, utilă în special pentru ochi și urechi”; „Shilajit susține funcția mentală și cognitivă”.
+5. **Claim-uri:** „Ginkgo biloba contribuie la auzul și vederea bune”; „Susține circulația periferică, utilă în special pentru ochi și urechi”; „Shilajit susține funcția mentală și cognitivă”; „Astragalus contribuie la starea de bine fizică și mentală”.
 6. **Încredere:** notificare S.N.P.M.A.P.S. AA nr. 15669/28.09.2026, GMP, ISO 9001/22000, „Produs în România”, „Nu promitem minuni de pe o zi pe alta”.
-7. **Avertismente:** auz scăzut brusc, durere sau țiuit → întâi la medic. Contraindicat la alergie la produse apicole (polenul).
+7. **Avertismente:** auz scăzut brusc, durere sau țiuit → întâi la medic. Contraindicat la alergie la produse apicole (polenul), sarcină, alăptare.
 8. **Probleme pe pagină:**
    1. recenziile: sus „peste 890”, jos „4.8 din 800”, plus „96% recomandă”; e același tipar ca pe celelalte produse ale magazinului, neverificat;
    2. countdown-ul și „Stoc limitat”;
    3. claim-ul pe cogniție (shilajit) nu ține de auz;
-   4. interacțiuni nemenționate: ginkgo și dong quai cu anticoagulantele (Sintrom, aspirină) [neverificat ce scrie pe etichetă].
+   4. cele patru recenzii spun de ce au cumpărat, nu ce rezultat au avut: bune pentru limbaj, nu ca dovadă;
+   5. interacțiuni nemenționate: ginkgo și dong quai cu anticoagulantele (Sintrom, aspirină) [neverificat ce scrie pe etichetă].
 
 ## b. Ce spun dovezile
 
@@ -35,14 +35,98 @@ Avatarul detaliat (Nea Mitică, Elena, fiica Andreea) e în `auzclar-avatar.md`.
 6. **Auz și demență:** demența e cu 61% mai frecventă la pierderea de auz moderată sau severă; e o asociere, nu o cauză dovedită. https://hub.jhu.edu/2023/01/11/hearing-loss-linked-with-dementia
 7. **Concluzie:** produsul nu are un avantaj de formulă demonstrabil. Avantajele reale sunt formatul (nouă plante într-o capsulă), plata la ușă, returul și faptul că nimeni nu vinde capsule pe acest subiect în România.
 
-## c. Avatarul pe scurt
+## c. Avatarul
 
-1. **Principal:** bărbat 60-75, sat sau oraș mic, dă televizorul tare și zice că „voi mormăiți”; nu vrea aparat („e pentru moși”).
-2. **Al doilea:** femeie 58-72, bunică, „pierde firul” la masă, râde după ceilalți, apoi tace; cere să i se repete la telefon.
-3. **Cumpărătorul decisiv:** soția și fiica de 35-45 de ani. Tiparul din toate forumurile: **familia suferă prima, omul ultimul**.
-4. **Dorința de bază:** să rămână în mijlocul familiei, nu pe margine.
+Replicile din secțiunile c2-c4 și c7 sunt limbaj reconstruit din recenziile de pe pagină, reclamele românești și Reddit, adaptat la un pensionar din provincie; nu sunt citate reale.
 
-### c1. Dorințe (30)
+### c1. Cine e
+
+**Nume:** Nea Mitică (Dumitru)
+**Vârstă:** 67 de ani (plaja 60-75)
+
+**Descriere:** Pensionar dintr-un oraș mic sau de la marginea orașului. A lucrat 30 de ani în zgomot: fabrică, atelier, tractor, șantier, CFR. Stă cu nevasta, Leana (64). Copiii sunt la oraș sau în străinătate și îi vede de sărbători și duminica. Se uită la știri și la meci și răspunde la telefon doar când sună „ai lui”. Auzul i-a scăzut încet, în 5-10 ani, și nu recunoaște. Spune că „lumea vorbește în barbă”. N-a fost niciodată la audiogramă. Aparatul auditiv i se pare „de babalâc” și scump. Nevasta și fiica au observat de mult.
+
+**Varianta feminină:** Doamna Elena, 63, fostă învățătoare sau contabilă. Recunoaște mai ușor problema, dar suferă mai tare social: masa de duminică, nepoata care vorbește repede, biserica, telefonul cu fiica plecată. Ea comandă. Recenziile de pe pagină sunt mai ales pe vocea ei (Elena din Cluj, Maria din Brașov).
+
+**Cumpărătorul secundar:** Andreea, 38, fiica. Vorbește cu tatăl la telefon și trebuie să repete totul de trei ori. Comandă de la distanță, cu plata la ușa părinților. Pe Reddit, copiii sunt cei mai vocali din toată categoria.
+
+### c2. Problema centrală
+
+**Problema:** Aude tot mai greu vocile: la masă, la telefon, la televizor. Nu e surd, aude „zgomotul”, dar nu mai prinde cuvintele, mai ales când vorbesc mai mulți deodată sau când vorbește o femeie ori un copil. Încet-încet iese din conversații și se închide în el.
+
+Durerea reală nu e urechea. E **excluderea**: masa la care râd toți și el zâmbește fără să fi prins gluma, nepotul care zice „lasă, bunicule”, nevasta care îl ceartă pentru televizor. Plus o frică pe care n-o spune: că „asta e începutul” și o să ajungă bătrânul din colț care nu mai înțelege nimic.
+
+#### Top 5 emoții în jurul problemei
+1. **Rușine:** „Am întrebat a treia oară «ce-ai zis?» și am văzut cum și-a dat ochii peste cap.”
+2. **Iritare, mutată pe ceilalți:** „Vorbiți în barbă! De ce nu vorbiți ca oamenii?”
+3. **Singurătate în mijlocul familiei:** „Stau la masă cu toți și parcă sunt la altă masă.”
+4. **Frica de bătrânețe:** „Așa a început și tata. Întâi n-a mai auzit, apoi n-a mai știut ce zi e.”
+5. **Neputință și resemnare:** „Asta e, la vârsta mea... ce să-i faci.”
+
+#### Top 5 frici (cele nespuse)
+1. **Să-și piardă mintea.** Să ajungă ca tatăl sau ca vecinul care „s-a dus cu capul”. A auzit la televizor că auzul slab „duce la demență” și i-a rămas în cap. Frica cea mai mare și cea mai puțin spusă.
+2. **Să rămână singur în casă cu televizorul.** Ceilalți nu-l mai caută, pentru că „e greu să vorbești cu el”. Copiii sună mai rar și închid mai repede.
+3. **Să nu audă ce contează:** un claxon, salvarea, nepotul care strigă la stradă, soneria, telefonul când e ceva grav.
+4. **Să fie luat de prost.** Să răspundă pe lângă subiect, să râdă lumea de el, să-l păcălească cineva la ghișeu sau la telefon pentru că „a zis da” fără să înțeleagă.
+5. **Aparatul în ureche.** Să fie văzut cu „chestia aia”. Pentru el, aparatul înseamnă oficial bătrân și infirm.
+
+#### Cum afectează fricile relațiile (5 situații)
+1. **Cu nevasta:** casa e o ceartă continuă pe volum. Ea doarme în altă cameră pentru că televizorul urlă până la 12 noaptea. Ea a încetat să-i mai spună lucruri mărunte („nu merită, oricum nu aude”), iar el simte că i se ascund lucruri.
+2. **Cu nepoții:** nepoțica de 6 ani a învățat că bunicul „nu aude” și vorbește doar cu bunica. El vede asta și îl doare mai tare decât orice.
+3. **Cu copiii la telefon:** fiica sună duminica și convorbirea se reduce la „ce faceți? / bine / bine, hai că vă las”. Ea închide frustrată, el rămâne cu senzația că a deranjat-o.
+4. **Cu prietenii:** nu mai merge la cafeneaua din centru, la pescuit cu ai lui, la nunți. „Prea multă gălăgie” e scuza. Adevărul e că nu prinde nimic și îi e rușine.
+5. **La doctor și la ghișeu:** dă din cap la tot ce zice medicul, iese și n-a înțeles ce pastile să ia. Nevasta trebuie să intre cu el peste tot, ca la un copil.
+
+#### 5 replici dureroase ale celor din jur
+1. Nevasta: „Mitică, iar ai dat-o la 40! Se aude de la poartă. Vecinii știu tot ce vorbește Ponta.”
+2. Nepoata: „Lasă, bunicule, nu contează.” (și se întoarce spre bunica)
+3. Fiica, la telefon: „Tată, ți-am zis de trei ori! Pune-o pe mama la telefon.”
+4. Ginerele, la masă, pe jumătate în glumă: „Lăsați-l, că oricum nu aude, zi-i tu, Leano.”
+5. Un prieten de pahar: „Ce, mă, ai îmbătrânit? Ți-au trebuit aparate ca la bunică-mea?”
+
+Bonus, cea care doare cel mai tare, spusă cu bunătate: „Nu te supăra, tată, dar parcă nu mai ești tu.”
+
+### c3. Ce au încercat și ce nu vor
+
+#### Ce au încercat (5)
+1. **Volumul mai tare și subtitrarea.** Prima „soluție”. Merge la televizor, nu și la masă sau la telefon.
+2. **Spălatul urechilor, bețișoarele, uleiul cald, picăturile de la farmacie.** Convins că „e dop de ceară”. Uneori chiar e și scapă câteva zile, apoi revine.
+3. **Aparatele ieftine de pe internet (amplificatoare de 100-300 de lei).** Țiuie, amplifică tot (farfuriile, mașinile), nu vocile. Au ajuns în sertar.
+4. **Ginkgo sau „ceva pentru circulație” de la farmacie,** de obicei luat pentru memorie sau la recomandarea farmacistei. O lună, fără să știe ce să urmărească, apoi a uitat de el.
+5. **Picăturile, spray-urile și plasturii de pe Facebook „pentru țiuit și auz”** (categoria e plină: Audiolin, TiniStop, Tinnidrop, plasturi „auz”). Promisiuni de „regenerare a auzului în câteva zile”. N-au făcut nimic și i-au întărit convingerea că „toate sunt țepe”.
+
+Cei mai puțini au făcut audiograma gratuită (Clarfon, Audionova, Romsound o fac la liber), iar cine a făcut-o a plecat speriat de preț: aparatul bun costă mii de lei, iar CAS decontează în jur de 1.050-1.200 de lei, o dată la 5 ani [de verificat].
+
+#### Ce spun despre soluțiile care n-au mers
+- „Am dat televizorul mai tare și m-a scos nevasta din casă.”
+- „Am cumpărat un aparat de pe net cu 150 de lei. Fluiera ca un ceainic, auzeam frigiderul mai tare ca pe fata mea.”
+- „Mi-a scos doctorul ceara, două săptămâni am auzit ca nou. Apoi iar.”
+- „Am luat picăturile alea de pe Facebook. Zicea că-ți vine auzul în trei zile. Am rămas cu banii dați și cu urechile tot așa.”
+- „Am fost la testul gratuit și mi-au zis de un aparat de 6.000 de lei. Ce, sunt nebun? Am pensie de 2.500.”
+- „Mi-a dat fata ginkgo de la farmacie. L-am luat o lună. Nu știu dacă a făcut ceva, că nu știam ce trebuie să simt.”
+
+#### Ce NU vor să facă (5)
+1. **Să poarte aparat auditiv.** „Nu-mi bag chestia aia în ureche, să râdă tot satul de mine.”
+2. **Să meargă la ORL, la cabinet, „să-l bage în aparate”.** „Ăia te testează gratis ca să-ți vândă ceva de 5.000 de lei.”
+3. **Să recunoască în fața familiei că are o problemă.** „Eu aud bine. Voi vorbiți încet.”
+4. **Să dea mulți bani sau să plătească pe ceva ce nu vede.** „Dau 300 de lei pe un flacon și pe urmă?”
+5. **Să schimbe ce face:** să stea mereu cu fața la cel care vorbește, să ceară să i se repete, să renunțe la meci la volum mare. „La vârsta mea nu mai învăț eu obiceiuri noi.”
+
+### c4. Transformarea dorită
+
+#### Ce ar face geniul (scenariul perfect)
+Duminică la prânz, toată familia la masă. Ginerele spune o glumă și Mitică râde **odată cu ceilalți**, nu cu trei secunde mai târziu. Nepoțica vine la el, nu la bunica, și îi povestește cu gura plină despre școală. El prinde tot și o întreabă „și ce-a zis doamna?”. Televizorul e la 15, nu la 35, iar nevasta stă lângă el pe canapea, nu în bucătărie. Fata sună și vorbesc 20 de minute, fără „poftim?”. Se duce iar la cafea cu ai lui și le spune bancurile. Nimeni nu-i mai vorbește tare și rar, ca la un copil. Și dispare gândul de seară: „asta e începutul”.
+
+#### Cum schimbă asta relațiile (și ce s-ar spune)
+1. Nevasta: „Ia uite, ți-ai dat seama singur că sună telefonul.”
+2. Nepoata: „Bunicule, tu ești cel mai bun la ascultat povești!”
+3. Fiica: „Tată, am vorbit azi ca pe vremuri. Nu mai trebuie să strig.”
+4. Ginerele, scepticul: „Măi, socrule, recunosc, credeam că-s prostii de-astea de pe Facebook.”
+5. Vecinul: „Ce-ai luat, mă, de nu mai aud televizorul tău de la mine? Zi-mi și mie.”
+
+Ce câștigă în sine: respect (e iar omul care participă, nu cel căruia i se traduce), încredere (iese din casă, răspunde la telefon) și liniștea că „încă sunt eu, nu mă duc”.
+
+### c5. Dorințe (30)
 
 1. Să prindă gluma odată cu ceilalți.
 2. Să nu mai întrebe „ce-ai zis?”.
@@ -75,7 +159,7 @@ Avatarul detaliat (Nea Mitică, Elena, fiica Andreea) e în `auzclar-avatar.md`.
 29. Să aibă grijă de auz ca de inimă și de tensiune.
 30. Să redevină povestitorul de la masă.
 
-### c2. Probleme (30)
+### c6. Probleme (30)
 
 1. Televizorul auzit „până în bucătărie”.
 2. „Ce-ai zis?” de zeci de ori pe zi.
@@ -107,6 +191,33 @@ Avatarul detaliat (Nea Mitică, Elena, fiica Andreea) e în `auzclar-avatar.md`.
 28. Teama nespusă de „minte”.
 29. Nu știe la cine să meargă.
 30. Confuzia cu ceara și bețișoarele.
+
+### c7. Convingeri, renunțări, vinovați
+
+#### Pe ce cred că depinde succesul
+- „Dacă aș auzi mai tare, aș înțelege.” (fals: la vârsta lor problema e claritatea vocilor, nu volumul; de-aia dau televizorul tare și tot nu înțeleg)
+- „E de la ceară, se rezolvă cu o spălătură.”
+- „E de la circulație. Dacă îmi merge sângele bine la cap, aud și țin minte.” (ginkgo e cunoscut în România de zeci de ani ca plantă de circulație)
+- „Natural e mai bun decât aparatul. Aparatul te face dependent și urechea se leneșește.” (exact convingerea tatălui de pe Reddit)
+
+#### La ce trebuie să renunțe ca să rezolve problema
+- La scuza perfectă. „Nu am auzit” îl scapă de discuțiile care nu-i plac, de rugămințile nevestei, de politica de la masă. Auzul slab e și un scut.
+- La imaginea de „om care n-are nimic”. Să ia ceva zilnic pentru auz înseamnă să recunoască măcar pentru el că are o problemă.
+- La volumul lui. Televizorul tare e teritoriul lui și ultimul lucru pe care îl mai controlează.
+
+#### Pe cine dau vina
+- Pe ceilalți: „Vorbiți în barbă, vorbiți repede, vorbiți toți odată.” Pe tinerii care „mormăie”.
+- Pe meserie: „30 de ani în hală, la strung. Nimeni nu ne dădea dopuri.”
+- Pe vârstă și pe gene: „Și tata a fost tare de urechi.”
+- Pe doctori și pe sistem: „ORL-istul ți se uită 2 minute și te trimite la aparate. CAS-ul dă 1.000 de lei pe un aparat de 5.000.”
+- Pe ei înșiși, în tăcere: „Trebuia să am grijă de mine mai demult.”
+
+#### Obiecțiile principale, pe larg
+1. **„Pastile pentru auz? Asta nu există. Doctorul zice că auzul pierdut nu mai vine înapoi.”** Și are dreptate: auzul pierdut nu revine.
+2. **„Iar o țeapă de pe Facebook, ca picăturile alea.”** Categoria e arsă de Audiolin, TiniStop, plasturi și „aparatul recomandat de doctorul Lupescu”.
+3. **„Iau pastile de tensiune și de inimă. Merge cu ele?”** Ginkgo plus anticoagulante (aspirină, Xarelto, Sintrom) e o întrebare reală și pagina trimite la medic. Pagina nu are un răspuns clar.
+4. **„În cât timp aud mai bine?”** Pagina zice „plantele cer răbdare”. Fără termen promis, abandonul vine după primul flacon.
+5. **„De ce să iau 9 plante? Iau ginkgo de la farmacie cu 30 de lei.”** Ginkgo singur se găsește peste tot. Argumentul paginii e „un raft de plante într-o capsulă”, dar avatarul nu știe ce sunt rehmannia sau dong quai.
 
 ## d. Concurența
 
@@ -295,7 +406,7 @@ Distribuții: Lipo-Flavonoid 5★ 49%, 1★ 19%; la „merită banii”, 234 de 
 6. „Mai bine îmi iau aparat.”
 7. „E scump din pensie.”
 8. „Cât durează până simt ceva?”
-9. „Iau Sintrom, aspirină, pastile de tensiune.”
+9. „Iau Sintrom, aspirină, pastile de tensiune.” (vezi c7)
 10. „Sunt alergic la miere sau polen.”
 11. „Ginkgo am luat și n-a mers.”
 12. „Nu e la farmacie.”
@@ -305,7 +416,9 @@ Distribuții: Lipo-Flavonoid 5★ 49%, 1★ 19%; la „merită banii”, 234 de 
 
 ### i3. Cuvintele lor
 
-ce-ai zis; poftim; repetă te rog; televizorul dat tare; se aude din bucătărie; telecomanda; la masă; pierd firul; dau din cap; mă prefac că am auzit; vocea nepoților; la telefon; mormăie; aud, dar nu înțeleg; nervul; aparatul; mă face bătrân; ce zice lumea; din plante; degeaba; la ușă; plătești la curier.
+**Din avatar:** ce-ai zis?; poftim?; zi mai tare; vorbiți în barbă; nu vorbiți toți odată; am dat televizorul mai tare; se aude până în bucătărie / de la poartă; nu prind ce zice; am prins doar jumătate; dau din cap ca să nu mai întreb; la telefon mă încurc la nume și la cifre; nepoata vorbește repede; lasă, bunicule; pierd firul; despre ce se râde?; m-am făcut tare de urechi; mi s-a înfundat urechea; e de la ceară; 30 de ani în hală / la strung; aparat ca la bătrâni; nu-mi bag chestia aia în ureche; din plante; pentru circulație; să nu mă duc cu capul; ca tata; plătești când vine curierul.
+
+**Din research:** ce-ai zis; poftim; repetă te rog; televizorul dat tare; se aude din bucătărie; telecomanda; la masă; pierd firul; dau din cap; mă prefac că am auzit; vocea nepoților; la telefon; mormăie; aud, dar nu înțeleg; nervul; aparatul; mă face bătrân; ce zice lumea; din plante; degeaba; la ușă; plătești la curier.
 **Termeni pe care ei nu-i folosesc:** presbiacuzie, decibeli, nerv auditiv (doar când repetă diagnosticul), tinitus (spun „țiuit”, „bâzâit”, „greieri”).
 
 ## j. Reglementare și Meta
