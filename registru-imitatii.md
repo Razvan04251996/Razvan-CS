@@ -94,6 +94,8 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | ed85ec914c05cac60068d82175fcde3dffa2eb28bfc6aaacc849d74f43fa8d6c | Zovamuse (bătătura care crește la loc, explainer 3D) | Crema cu venin de albine | https://trello.com/c/Ad4pQVfx | 18.12.2026 |
 | negăsit | negăsit | 57d1565eb3498ec5766c16dc72dbdb2389fba7078e7d03e4f98c032af29bd880 | Miracle de Paris Body Perfector (UGC, prietena din Australia) | Crema cu venin de albine | https://trello.com/c/lqYVK3AO | 18.12.2026 |
 | negăsit | negăsit | 6b952410fa9dace6da2c6fd2e995bd7d036960722d6e9b5f4e2193eaabe3fa90 | Miracle de Paris Body Perfector (UGC, franțuzoaicele) | Crema cu venin de albine | https://trello.com/c/qVAvpQ3v | 18.12.2026 |
+| negăsit | negăsit | 7c18f6a6db19e1540fca78d99af6224a2dcd4d45d8786f1f6d328adcb8ee62af | Astavin (audiologul, astaxantină, țiuit) | AuzClar | https://trello.com/c/fQNJgwRy | 18.12.2026 |
+| negăsit | negăsit | 55a3cb7003acfe97c60114433fef12887848b5b825631ee50e383620d7f5a462 | Aurivo ReHears (dramă căminul de bătrâni, lumină roșie) | AuzClar | https://trello.com/c/17K4deeh | 18.12.2026 |
 
 ## Scripturi care au mers
 
