@@ -23,6 +23,7 @@ Răzvan, creative strategist. Lucrez doar pe magazinele **Avenora** și **Izvoru
 - `winner-mentality-repo`: varianta originală a colegilor pentru winnere (implicit folosim `winner-mentality-razvan-test-repo`).
 - `hook-andromeda-repo`: hook-uri noi pe modelele After Andromeda, cu cuvinte-cheie de problemă și inspirație din SUA.
 - `ugc-oameni-reali-repo`: scripturi UGC pentru oamenii reali care filmează pentru noi.
+- `research-referinte-repo`: referințe de reclame video (SUA) pe orice produs: probleme, unghiuri din winnere, 4-5 referințe pe unghi, ca linkuri MP4.
 
 ## Unde se pun lucrurile
 - `avenora/` și `izvorul-sanatatii/`: `produse/`, `scripturi/`, `brief-uri/`, `research/`.

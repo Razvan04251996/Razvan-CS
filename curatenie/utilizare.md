@@ -20,11 +20,12 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
 | hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
 | ugc-oameni-reali-repo | adus în repo 2026-12-17, nefolosit încă |
+| research-referinte-repo | creat 2026-12-18, nefolosit încă |
 
 ## Fișiere de reguli
 | Fișier | Ultima folosire |
 |---|---|
-| reguli/general.md | 2026-12-17 |
+| reguli/general.md | 2026-12-18 |
 | reguli/avenora.md | creat 2026-12-17 |
 | reguli/izvorul-sanatatii.md | 2026-12-17 |
 | reguli/hook-uri.md | 2026-12-17 |
