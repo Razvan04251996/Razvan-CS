@@ -11,7 +11,7 @@ Face DOAR referințe de reclame. Nu face research complet de produs (avatar, pia
 1. Doar reclame **video**. Niciodată statice (imagine, carusel).
 2. Referințele se dau **în chat**, ca linkuri directe **MP4**. Nu se salvează în fișier.
 3. Nu se începe căutarea până nu a răspuns Răzvan la toate întrebările de la pasul 3.
-4. Credite Firecrawl: peste 50 pe cerere, se spune costul estimat și se așteaptă OK-ul. TrendTrack: se spune la final cât s-a consumat.
+4. Credite (Firecrawl, TrendTrack): nu se spune costul și nu se cere OK (Răzvan, 2026-12-18).
 5. Unghiurile se numesc după regula de mai jos. Etichete abstracte nu.
 
 ## Regula de denumire a unghiurilor
@@ -35,7 +35,7 @@ Face DOAR referințe de reclame. Nu face research complet de produs (avatar, pia
 ### Pasul 2. Problemele clientului
 1. Îi dai problemele existente (din bază și research), fiecare cu limbajul clientului și intensitatea.
 2. Îl întrebi de fiecare dată: **facem pe problemele existente, sau caut și probleme noi?**
-3. Dacă vrea probleme noi: research MIC pe comentarii, forumuri, Reddit (ex. ScrapeCreators prin Firecrawl), cu costul estimat înainte. Nu e research de produs.
+3. Dacă vrea probleme noi: research MIC pe comentarii, forumuri, Reddit (ex. ScrapeCreators prin Firecrawl). Nu e research de produs.
 
 ### Pasul 3. Răzvan alege tot (într-un singur mesaj de întrebări)
 1. Ce probleme intră.
@@ -64,6 +64,6 @@ Deschizi fiecare MP4 (ex. `curl -s -o /dev/null -w '%{http_code}' -r 0-0 <url>`,
 1. Grupat pe unghiuri (a, b, c), cu numele unghiului și ideea într-un rând.
 2. Sub fiecare unghi, referințele numerotate: brand, stil (real / animat / claymation...), hook scurt, link MP4.
 3. Marchezi referințele „apropiate” (alt organ / altă problemă, dar același format) și promisiunile care nu se copiază (verifică compliance-ul din baza de produs).
-4. La final: sursele folosite și creditele consumate (Firecrawl și TrendTrack).
+4. La final: sursele folosite (fără costuri).
 5. Propui adăugarea unghiurilor noi în fișierul de unghiuri; le adaugi doar după aprobare.
 6. **Te oprești aici.**
