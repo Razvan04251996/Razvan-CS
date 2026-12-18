@@ -11,6 +11,7 @@ Status: netestat / în test / merge / nu merge. „folosit, de completat” = R�
 | Borcanele de colagen din dulap | Ai mai luat colagen și n-a mers: n-a fost colagenul potrivit. | Colagenul luat înainte care n-a mers | Claude, 2026-12-18 (din winnere SUA) | de completat |
 | Noaptea pe partea cealaltă | Durerea te trezește noaptea și nu mai poți dormi pe o parte. | Durerea de noapte | Claude, 2026-12-18 | folosit, de completat (Răzvan: încercat deja) |
 | Borcanul pe care nu-l mai deschide | Mâinile țepene ți-au luat lucrurile mărunte, nu doar mersul. | Mâinile înțepenite | Claude, 2026-12-18 | folosit, de completat (Răzvan: încercat deja) |
+| Îngenuncheatul la slujbă | Nu mai poate îngenunchea la biserică sau se ridică sprijinită de strană; asta doare mai tare decât scara. | Genunchii care cedează la îngenunchere | Claude, 2026-12-18 (ales de Răzvan ca unghi nou; în SUA nu l-am găsit pe biserică) | netestat |
 | Fiica comandă pentru mama | Fiica, de departe, găsește soluția pentru durerile mamei. | Copilul adult care vrea s-o ajute pe mama | Claude, 2026-12-18 (seamănă cu C3 „Pentru mama ta” din research) | de completat |
 
 ## Punte articulații + piele
