@@ -321,6 +321,18 @@ Aceleași 7 arhetipuri se repetă pe toate produsele. Fiecare fișă spune care 
 
 ---
 
+## VermiProtect, burta tare după masă și frica de paraziți (fișă scurtă, 18.12.2026)
+
+**Link:** https://izvorulsanatatii.ro/products/vermiprotect . **Research complet:** `izvorul-sanatatii/research/vermiprotect.md` (citește-l întâi; conceptele de acolo sunt propuse, neaprobate).
+**Produs:** supliment, 30 de capsule, 1-2 pe zi. Pe capsulă: nucă-neagră frunze 100 mg, vidanga (Embelia ribes) 80 mg, pelin-negru (Artemisia vulgaris) 60 mg, neem 60 mg, moringa 50 mg, Operculina turpethum 30 mg, Triphala 20 mg, dafin 15 mg, ghimbir 15 mg. Pe site: 79 lei la un flacon (tăiat 158), plata la primire, retur 30 de zile.
+**Avatare:** nea Ion 62, gospodarul cu animale în curte (deparazitează câinele, pe el niciodată); doamna Maria 58, care a încercat tot și „analizele au ieșit bine”; fiica 40-50 care comandă pentru părinți.
+**Compliance, pe scurt:** infestarea cu paraziți e boală, deci în reclame NU: deparazitare, antiparazitar, elimină / omoară / scapi de paraziți sau viermi, nume de paraziți sau boli, detox, viermi, toaletă, înainte/după, medici, copii, gravide. Claim-ul de pe pagină cu Terminalia bellirica „liber de paraziți” nu se folosește în reclame. Folosirea cuvântului „paraziți” în general e decizia lui Răzvan (secțiunea i din research). Nu există dovezi pe om că formula elimină paraziții.
+**Siguranță:** nu pentru copii, gravide, alăptare sau cei care încearcă să conceapă (embelină, neem, pelin); Operculina e purgativ, deci fără „blând cu stomacul” ca garanție.
+**Concurență:** farmacia, 20-70 lei, rețeta cuișoare + pelin + nucă; Flora Pharma RO (tinctură, 5,5M reach, povești de forum la persoana I); COD-urile țeapă (Toxic OFF, Detoxic, Germitox).
+**Capcane:** canibalizare cu FicatProtect (aceeași burtă după masă, același public); pagina are „alergic la produse apicole” fără produse apicole, „890+” față de „800+” recenzii, countdown de 15 minute: nu se preiau.
+
+---
+
 ## Capcane comune magazinului
 
 1. **Textele rămase de la alt magazin.** Pe paginile RenalProtect și FicatProtect apare "90% dintre clienții Avenora ar recomanda...", iar pe FicatProtect recenziile au titlul „Păreri de la bărbații care au ales TestoPlus”. E copy-paste și scepticii îl folosesc ca dovadă că totul e fabricat. Semnalează-l, nu-l cita în creative.
