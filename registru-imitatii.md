@@ -96,6 +96,9 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | 6b952410fa9dace6da2c6fd2e995bd7d036960722d6e9b5f4e2193eaabe3fa90 | Miracle de Paris Body Perfector (UGC, franțuzoaicele) | Crema cu venin de albine | https://trello.com/c/qVAvpQ3v | 18.12.2026 |
 | negăsit | negăsit | 7c18f6a6db19e1540fca78d99af6224a2dcd4d45d8786f1f6d328adcb8ee62af | Astavin (audiologul, astaxantină, țiuit) | AuzClar | https://trello.com/c/fQNJgwRy | 18.12.2026 |
 | negăsit | negăsit | 55a3cb7003acfe97c60114433fef12887848b5b825631ee50e383620d7f5a462 | Aurivo ReHears (dramă căminul de bătrâni, lumină roșie) | AuzClar | https://trello.com/c/17K4deeh | 18.12.2026 |
+| negăsit | negăsit | dcbf526e6430a32ea6844d0eccee72064135ff4c2855cc8a470339000ba6467c | True Nutra (cinci picături care vorbesc, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/ve2TdfT5 | 18.12.2026 |
+| negăsit | negăsit | 3b1c174ce8fc2383e76aefb20c59fe5133cb664a9542f6f082062fe6fbf96cc7 | True Nutra (femeia și cablurile din ureche, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/QncmxJn8 | 18.12.2026 |
+| negăsit | negăsit | 05012666b01d4260326b432e7377fb6e6359dc76e3edbdb6ec81b28536488e45 | Revella (omul din plastilină, săptămânile 1-4, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/rX6Wzkm3 | 18.12.2026 |
 
 ## Scripturi care au mers
 
