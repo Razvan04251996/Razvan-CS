@@ -86,6 +86,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | 9a9b5db3e577680e9504e43c31e3d04c58c350f7397a00e2c7d2436d89ac455c (MP4 3b2941d3-2f1e-45df-b5c4-4ea4fb293cf5) | brand necunoscut (prezentatoare în uniformă bleumarin, pielea ca foița) | Crema venin albine | https://trello.com/c/fTreYvm9 | 18.12.2026 |
 | negăsit | negăsit | 463b145006922b1fa222cbfac30c26d0a0e92b6925bb1a586a92a3be5f9cc1ce | Skincu Anti-Aging Body Oil (planșa cu markerul, același răspuns de fiecare dată) | Crema venin albine | https://trello.com/c/uH01MtqQ | 18.12.2026 |
 | negăsit | negăsit | 1601d468ab4f0a0e960f3c527401e051886109ecf838cc3ffe2fb3f50ad13340 (MP4 9df6ff6d-5815-4fd2-8b19-a973ad23d6bd) | TurmSkin (3D, liniile de marionetă se prezintă, ca o vrăjitoare) | Crema venin albine | https://trello.com/c/3OlfXm0E | 18.12.2026 |
+| negăsit | negăsit | dd59dc4e785ccd5e816f59bd5fe3c4da896f2e639c9ee489b806d47e6c6dae36 | Zovamuse (tălpi cu monștri 3D, bătături) | Crema cu venin de albine | https://trello.com/c/tN1WN0q6 | 18.12.2026 |
+| negăsit | negăsit | ed85ec914c05cac60068d82175fcde3dffa2eb28bfc6aaacc849d74f43fa8d6c | Zovamuse (bătătura care crește la loc, explainer 3D) | Crema cu venin de albine | https://trello.com/c/Ad4pQVfx | 18.12.2026 |
+| negăsit | negăsit | 57d1565eb3498ec5766c16dc72dbdb2389fba7078e7d03e4f98c032af29bd880 | Miracle de Paris Body Perfector (UGC, prietena din Australia) | Crema cu venin de albine | https://trello.com/c/lqYVK3AO | 18.12.2026 |
+| negăsit | negăsit | 6b952410fa9dace6da2c6fd2e995bd7d036960722d6e9b5f4e2193eaabe3fa90 | Miracle de Paris Body Perfector (UGC, franțuzoaicele) | Crema cu venin de albine | https://trello.com/c/qVAvpQ3v | 18.12.2026 |
 
 ## Scripturi care au mers
 
