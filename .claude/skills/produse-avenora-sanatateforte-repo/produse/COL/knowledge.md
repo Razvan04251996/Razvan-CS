@@ -6,7 +6,8 @@
 Supliment alimentar cu **colagen** in **capsule vegetale**, pentru articulatii puternice, oase si mobilitate. Brand Avenora. Produs in Romania.
 
 ## Link & oferta (de pe pagina)
-- URL: https://avenora.ro/products/colagenforte-1-plus-1-gratis
+- URL articulatii: https://avenora.ro/products/sprijin-pentru-oase-si-articulatii (din 18.12.2026; vechiul colagenforte-1-plus-1-gratis redirectioneaza aici)
+- URL riduri: https://avenora.ro/products/colagenforte-ridurile-dispar-pielea-e-intinerita
 - Pret: **74,99 lei** (**1+1 GRATIS**) — verifica oferta curenta.
 
 ## Ingrediente reale (cantitati de pe pagina)

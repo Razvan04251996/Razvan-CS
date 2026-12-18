@@ -37,6 +37,8 @@ Pagina produsului a fost actualizata pe 19.10.2026, iar formula noua e cea reala
 
 Surse: avenora.ro/products/colagenforte-1-plus-1-gratis (articulatii) si avenora.ro/products/colagenforte-ridurile-dispar-pielea-e-intinerita (riduri), verificate pe 19.10.2026.
 
+**Verificare 18.12.2026 (confirmata de Razvan):** linkul de articulatii e acum **avenora.ro/products/sprijin-pentru-oase-si-articulatii** (cel vechi redirectioneaza aici). Formula, cifrele 90% / 87% si pretul sunt neschimbate. Pagina de riduri are titlul "ColagenForte - Piele ferma si riduri estompate" si bulinele: "Reduce vizibil ridurile fine", "Piele mai elastica si mai ferma", "Stimuleaza colagenul natural", "Produs unic, nu se gaseste in farmacii" (ultima ramane interzisa in reclame).
+
 - **Nume pe pagina:** "ColagenForte – Sprijin pentru oase si articulatii" (SKU AVE0005).
 - **Per capsula:** colagen **bovin** hidrolizat de **tip I si II, 300 mg** + pulbere din radacina de **gheara-diavolului** (Harpagophytum procumbens), **75 mg**. Capsula vegetala din hipromeloza (HPMC).
 - **Flacon:** 30 capsule vegetale / **14,19 g**.

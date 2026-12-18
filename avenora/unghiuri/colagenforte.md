@@ -9,6 +9,8 @@ Status: netestat / în test / merge / nu merge. „folosit, de completat” = R�
 | Genunchii care scârțâie pe scară | Genunchii trosnesc și dor la scară pentru că scade colagenul. | Scara, genunchii care trosnesc | Claude, 2026-12-18 (din winnere SUA; seamănă cu C1 „Două lemne uscate” din research) | folosit, de completat |
 | Primul pas din pat | Înțepeneala de dimineață e semnul că articulațiile duc lipsă de colagen. | Înțepeneala de dimineață | Claude, 2026-12-18 (din winnere SUA) | folosit, de completat |
 | Borcanele de colagen din dulap | Ai mai luat colagen și n-a mers: n-a fost colagenul potrivit. | Colagenul luat înainte care n-a mers | Claude, 2026-12-18 (din winnere SUA) | de completat |
+| Noaptea pe partea cealaltă | Durerea te trezește noaptea și nu mai poți dormi pe o parte. | Durerea de noapte | Claude, 2026-12-18 | folosit, de completat (Răzvan: încercat deja) |
+| Borcanul pe care nu-l mai deschide | Mâinile țepene ți-au luat lucrurile mărunte, nu doar mersul. | Mâinile înțepenite | Claude, 2026-12-18 | folosit, de completat (Răzvan: încercat deja) |
 | Fiica comandă pentru mama | Fiica, de departe, găsește soluția pentru durerile mamei. | Copilul adult care vrea s-o ajute pe mama | Claude, 2026-12-18 (seamănă cu C3 „Pentru mama ta” din research) | de completat |
 
 ## Punte articulații + piele
@@ -21,3 +23,6 @@ Status: netestat / în test / merge / nu merge. „folosit, de completat” = R�
 |---|---|---|---|---|
 | Bărbatul care îi dă 60 de ani | Alții îți dau mai mulți ani decât ai; ce lipsește e colagenul. | I se dau ani în plus | Claude, 2026-12-18 (din winnere SUA) | de completat |
 | Sertarul cu creme din baie | Cremele stau deasupra pielii, colagenul lucrează dedesubt. | Cremele scumpe care n-au făcut nimic | Claude, 2026-12-18 (din winnere SUA) | de completat |
+
+## Respinse
+- Vânătaia de pe braț (Claude, 2026-12-18): Răzvan nu-l vrea; vânătăile nici nu apar pe pagină.
