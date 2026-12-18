@@ -24,7 +24,7 @@ Status: netestat / în test / merge / nu merge. „folosit, de completat” = R�
 |---|---|---|---|---|
 | Bărbatul care îi dă 60 de ani | Alții îți dau mai mulți ani decât ai; ce lipsește e colagenul. | I se dau ani în plus | Claude, 2026-12-18 (din winnere SUA) | de completat |
 | Sertarul cu creme din baie | Cremele stau deasupra pielii, colagenul lucrează dedesubt. | Cremele scumpe care n-au făcut nimic | Claude, 2026-12-18 (din winnere SUA) | de completat |
-| Permisul de la 61 de ani | Poliția nu o crede că are 61 de ani și o arestează pentru că arată prea tânără. Iterație după drama ad-ul care a mers pe Crema Venin Albine. La iterații se păstrează același schelet (customer journey și ideea de script); se schimbă doar produsul sau scenariul (ex. pașapoarte, tren, bancă). Reclama rămâne indirectă: fără detalii de produs care scot din poveste. Regula ține doar de acest concept. | Nu e crezută că are vârsta din acte | Răzvan, 2026-12-18 (referință 0xROAS pe X, făcută întâi pe Venin) | în test (varianta 1: poliția) |
+| Permisul de la 61 de ani | Poliția nu o crede că are 61 de ani și o arestează pentru că arată prea tânără. Iterație după drama ad-ul care a mers pe Crema Venin Albine. La iterații se păstrează același schelet (customer journey și ideea de script); se schimbă doar produsul sau scenariul (ex. pașapoarte, tren, bancă). Reclama rămâne indirectă: fără detalii de produs care scot din poveste. Regula ține doar de acest concept. | Nu e crezută că are vârsta din acte | Răzvan, 2026-12-18 (referință 0xROAS pe X, făcută întâi pe Venin) | în test (varianta 1: poliția, https://trello.com/c/eHfpUSzO) |
 
 ## Respinse
 - Vânătaia de pe braț (Claude, 2026-12-18): Răzvan nu-l vrea; vânătăile nici nu apar pe pagină.
