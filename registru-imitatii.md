@@ -99,6 +99,9 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | dcbf526e6430a32ea6844d0eccee72064135ff4c2855cc8a470339000ba6467c | True Nutra (cinci picături care vorbesc, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/ve2TdfT5 | 18.12.2026 |
 | negăsit | negăsit | 3b1c174ce8fc2383e76aefb20c59fe5133cb664a9542f6f082062fe6fbf96cc7 | True Nutra (femeia și cablurile din ureche, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/QncmxJn8 | 18.12.2026 |
 | negăsit | negăsit | 05012666b01d4260326b432e7377fb6e6359dc76e3edbdb6ec81b28536488e45 | Revella (omul din plastilină, săptămânile 1-4, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/rX6Wzkm3 | 18.12.2026 |
+| 1591511405977942 | facebook_1591511405977942 | cae05d11f8ab7fc239ab4794bde6a2131e3ec5db54bedd8c64a131dd735c24ab | Jennah Organics Colon Support (schelet de sticlă, ziua 1-14, paraziți) | VermiProtect | https://trello.com/c/MrH2hmuC | 18.12.2026 |
+| negăsit | negăsit | 8e68a133d3cf7dd4a06667e030719839b6949f2bd8ea419d08b49653e36acb18 | Cleansl8 (parazitul 3D care vorbește, flaconul-erou) | VermiProtect | https://trello.com/c/hxLU711r | 18.12.2026 |
+| 1691321548494270 | facebook_1691321548494270 | 0b40114e9635331563c64533edd3d1e64865b1e17b88ebf5500a4c33593103a2 | Herbies Oregano+ (soția în mașină, nu e gras, e infestat) | VermiProtect | https://trello.com/c/zOWk739O | 18.12.2026 |
 | negăsit | negăsit | d52d2ad4fdf3bbd068315502cef2f8976eb541eb5df8edaf3cb5fef61fe50c79 | Hippie Farms Orchard Tart Cherry (bunica cântată, desen animat anii '30) | VermiProtect | https://trello.com/c/hcfxzvjp | 18.12.2026 |
 | negăsit | negăsit | b5394d4864e6979bb9cfee6e4af8bc695f6bcb1e1675b8ce0479fc677bb3b94a | Cleansl8 (podcast, cure de paraziți incomplete, test paraziți) | VermiProtect | https://trello.com/c/o9Ek8RrI | 18.12.2026 |
 
