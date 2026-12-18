@@ -82,6 +82,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | 27834308559603269 | facebook_27834308559603269 | 5b62e816335ac055c61a484636315c9121afee896ee9a4f41f7a4288767154d4 (MP4 aff2b98b-c057-4390-8fb1-fb4897b5f42a) | Mirai Clinical (3D, soțul cu o femeie de vârsta ei) | ColagenForte | https://trello.com/c/Fl3eolZr | 18.12.2026 |
 | negăsit | negăsit | 1c35043ab26762f39b2b9d93bc39614bd0d57324fc6e507f7efd79c9a16f9efa (MP4 dd7cbdd9-ffa8-4296-8fc1-6971c840ded1) | TurmSkin (liniile de marionetă vorbesc, mascote-ingrediente) | ColagenForte | https://trello.com/c/vcHNOUKr | 18.12.2026 |
 | 1433377191314898 | facebook_1433377191314898 | b4a588ac7cc1e105031f40f1f28aea77ce3af2e787751a5196c2fa484b7b097c (MP4 fb4c88b2-0eed-4bc1-95f7-e620d694555e, trunchiat; reclama completă din TrendTrack) | Ancestral Cosmetics (3D, pielea care vorbește, seu de vită) | ColagenForte | https://trello.com/c/J2k7RKNs | 18.12.2026 |
+| negăsit | negăsit | dd59dc4e785ccd5e816f59bd5fe3c4da896f2e639c9ee489b806d47e6c6dae36 | Zovamuse (tălpi cu monștri 3D, bătături) | Crema cu venin de albine | https://trello.com/c/tN1WN0q6 | 18.12.2026 |
+| negăsit | negăsit | ed85ec914c05cac60068d82175fcde3dffa2eb28bfc6aaacc849d74f43fa8d6c | Zovamuse (bătătura care crește la loc, explainer 3D) | Crema cu venin de albine | https://trello.com/c/Ad4pQVfx | 18.12.2026 |
+| negăsit | negăsit | 57d1565eb3498ec5766c16dc72dbdb2389fba7078e7d03e4f98c032af29bd880 | Miracle de Paris Body Perfector (UGC, prietena din Australia) | Crema cu venin de albine | https://trello.com/c/lqYVK3AO | 18.12.2026 |
+| negăsit | negăsit | 6b952410fa9dace6da2c6fd2e995bd7d036960722d6e9b5f4e2193eaabe3fa90 | Miracle de Paris Body Perfector (UGC, franțuzoaicele) | Crema cu venin de albine | https://trello.com/c/qVAvpQ3v | 18.12.2026 |
 
 ## Scripturi care au mers
 
