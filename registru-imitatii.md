@@ -6,6 +6,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 
 | ID Facebook Ad Library | ID TrendTrack | Hash MP4 | Brand | Produsul nostru | Link card | Data |
 |---|---|---|---|---|---|---|
+| negăsit | negăsit | ba21166fb9b2d943f6c772411eb138702055960c8dfbb551cb9442cb440701b4 (MP4 8575a40f-d6ee-45e7-9c12-317a4eba2909) | Marrow (personaje 3D, artrita la menopauză) | ColagenForte | https://trello.com/c/oBw8FPZV | 18.12.2026 |
+| negăsit | negăsit | 125c05ac4fb499ed9e975f2f4910e070057158e9b817cbc79e76b0c38dfdc184 (MP4 fc2ca2eb-2a34-445d-a46a-176b8696af6d) | IM8 (cronologie 90 de zile) | ColagenForte | https://trello.com/c/x5vhjy9o | 18.12.2026 |
+| negăsit | negăsit | a996805b838cc7c68cf04f9183153e3dbecf9dab2ae3f9046f6c432565a0fc43 (MP4 3ac86c85-479d-41ac-b682-eddf9c8314d0) | Serene Herbs Turmeric Bitters (genunchiul care strigă) | ColagenForte | https://trello.com/c/4kiTqMZt | 18.12.2026 |
+| negăsit | negăsit | 9b34bb9ec4196bfdeed6095234c3e0e1c6ca15b052583fba2757602458c11c70 (MP4 f63c9c23-8b7b-41db-a1f8-568f16df8dc5) | NativePath (UGC, borcanele de colagen începute) | ColagenForte | https://trello.com/c/F6xfWN42 | 18.12.2026 |
 | negasit (cota TrendTrack epuizata) | negasit (cota TrendTrack epuizata) | 98e1f955932bd9fb12d7a299bb0daebd834ff881f0f0014d51723693aa9ee3b9 | SkinCu „povestea Elaine” (ulei de corp) | Crema Venin Albine | https://trello.com/c/uEJrxT2B | 15.12.2026 |
 | negăsit | negăsit | ca315106c42be8eff8400ee61ea6f77e198d900a9133a69079823e9e5bbc2cff (MP4 a95b38ed-4b85-4d59-a4ef-af6ba7284264) | Nectar Calm (prezentatoare în halat, cortizol de seară) | Berberină 7 în 1 | https://trello.com/c/Zb4HX5TD | 17.12.2026 |
 | 1242635515117374 | facebook_1242635515117374 | 3aad031369792376341cf0f4474e47094592a23c371112d6f964c2f90543adb8 (MP4 a8f24054-8ff9-4762-a1d6-e5fdbe746bfa) | Herbaly Glucose Tea (UGC, dulce după masă) | Berberină 7 în 1 | https://trello.com/c/v8GSnS45 | 17.12.2026 |
