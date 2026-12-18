@@ -1,6 +1,6 @@
 ---
 name: "produse-izvorul-sanatatii-repo"
-description: "Baza de produs, avatare si compliance pentru magazinul Izvorul Sanatatii. Se incarca la ORICE creative (video sau static) pe GlucoControl, ProstatoForte, RenalProtect, FicatProtect, CoActiv Suport, SlimNatur, MagneZen Bisglicinat, HemoroCalmin si Parfum de gura."
+description: "Baza de produs, avatare si compliance pentru magazinul Izvorul Sanatatii. Se incarca la ORICE creative (video sau static) pe GlucoControl, ProstatoForte, RenalProtect, FicatProtect, CoActiv Suport, SlimNatur, MagneZen Bisglicinat, HemoroCalmin, Parfum de gura si VermiProtect."
 ---
 
 # Izvorul Sănătății, bază de produs pentru reclame
@@ -318,6 +318,13 @@ Aceleași 7 arhetipuri se repetă pe toate produsele. Fiecare fișă spune care 
 **Sezon:** Crăciun și Paște (cârnați, usturoi, ceapă, țuică, rude în vizită), nunți și botezuri (mai-septembrie), slujbe mari, hramuri, parastase; iarna, gura uscată din căldura din casă și de la medicamentele de răceală.
 **Leacuri populare confirmate (se pot folosi în script ca „ce am încercat”, fără batjocură):** pătrunjel mestecat, cuișoare, gargară cu apă călduță și sare grunjoasă, bicarbonat, oțet de mere, ceai sau gargară cu salvie și mușețel, tinctură de propolis, mentă din grădină. Feniculul și uleiul de oregano apar doar în surse străine, nu se folosesc.
 **Capcane:** produsul e superior pe FORMAT, nu pe formulă; nu construim pe „formulă unică”. „Produs unic, nu se găsește în farmacii” se citește ca „neverificat”; formularea sigură e „îl găsești doar la noi, direct”. Nu negăm că „maschează”: spunem „prospețime pe loc, oricând, acolo unde guma nu ajunge”. Unghiul „de la stomac” nu se preia ca promisiune (e cosmetic de gură); se răspunde cu „în cele mai multe cazuri mirosul pornește din gură, iar dacă persistă, la doctor”. Umorul doar blând, de familie, niciodată batjocură: problema e jenantă, nu umilitoare. Fără cadre umilitoare sau dezgustătoare. Nu punem guma sau leacurile într-o lumină umilitoare, arătăm doar de ce nu se potrivesc în situațiile lor. Pagina are countdown „Black Friday” în octombrie, endorsement de specialist numit, widget-uri de urgență („15 comenzi în ultima oră”) și blocul de recenzii neverificat: nu se preiau în reclame. Gustul propolisului și pompa care curge sau se strică sunt plângeri reale în categorie: arătăm reacția de mentă și pulverizarea fină, fără scurgeri, și nu promitem nimic despre gust sau pompă. Hook-ul „stomatologii spun că guma îl face mai tare” nu se folosește (sursă: medic real de la TV, pune guma în lumină proastă). De cerut: câte pulverizări are un flacon (pentru „ține luni”).
+
+## VermiProtect, burta tare după masă și grija de paraziți (produs nou, 18.12.2026)
+
+**Link:** https://izvorulsanatatii.ro/products/vermiprotect
+**Avatarul complet și research-ul:** `izvorul-sanatatii/research/vermiprotect-avatar.md` (citește-l integral, mai ales secțiunea „Capcane și compliance”).
+**Pe scurt:** supliment cu 9 plante (nucă-neagră, vidanga, pelin-negru, neem, moringa, Operculina, Triphala, dafin, ghimbir), 1-2 capsule pe zi, 30 de capsule. Avatar principal: Mariana, 58 de ani, casă cu curte, grădină și animale; secundar: Ion, 55-68, om cu animale.
+**Compliance pe scurt:** paraziții doar cu formularea de pe pagină („ajută la menținerea tractului digestiv liber de paraziți”); niciodată „omoară / elimină / scoate paraziții”; fără „ai paraziți?” la persoana a II-a; fără viermi arătați, fără toaletă, fără termene.
 
 ---
 
