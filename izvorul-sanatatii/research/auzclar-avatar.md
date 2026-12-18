@@ -149,23 +149,15 @@ Ce câștigă în sine: respect (e iar omul care participă, nu cel căruia i se
 
 ---
 
-## g. Ce înseamnă asta pentru reclame (părerea mea, de discutat)
+## g. Compliance și capcane
 
-1. **Problema de intrare e momentul social, nu urechea.** Masa de duminică, telefonul cu fiica, televizorul tare, „lasă, bunicule”. Pagina e deja scrisă pe asta, și e cel mai curat teritoriu legal.
-2. **Nu mergem pe țiuit.** Toată concurența de pe Facebook din România e pe „scapi de țiuit în câteva zile” (Audiolin, TiniStop, Tinnidrop, plasturi). E aglomerat, e plin de claim-uri ilegale, iar Cochrane spune că ginkgo nu ajută la țiuit. În plus, pagina noastră trimite țiuitul la medic. Ne diferențiem tocmai prin asta.
-3. **Poziționarea care rezolvă obiecția 1: „înainte să dai televizorul și mai tare”.** Grijă zilnică pentru auzul pe care îl ai, ca la ochi și la circulație, nu „auz înapoi”. E promisiunea paginii, e onestă și îl prinde pe omul în negare, care nu vrea aparat, dar acceptă „ceva din plante pentru circulația din urechi”.
-4. **Aparatul auditiv e ușa.** Avatarul principal îl refuză. Nu-l atacăm (e soluția medicală corectă pentru pierderea mare), dar putem spune adevărul: mulți nu sunt încă acolo sau nu vor, iar până atunci pot avea grijă zilnic.
-5. **Al doilea strat: memoria.** Shilajit „susține funcția mentală și cognitivă”, iar frica numărul unu e „să mă duc cu capul”. Legătura „auz-minte” e reală (Comisia Lancet 2024: pierderea auzului e cel mai mare factor de risc modificabil pentru demență de la vârsta mijlocie), dar NU se leagă de produs. Se poate folosi doar ca emoție a personajului („mi-e frică să nu ajung ca tata”), fără „previne demența” și fără statistici atribuite produsului.
-6. **Fiica cumpărătoare e un unghi separat și probabil puternic.** Fiica de pe Reddit e cea mai frustrată voce din categorie. „Tata nu vrea aparat. Măcar asta o ia.”
-7. **Casting pe gen:** bărbat pentru Nea Mitică, femeie pentru Elena, fiica pentru cumpărătorul secundar.
-
-### Compliance (de verificat cu fișa Izvorul înainte de scripturi)
+### Compliance (de verificat cu fișa Izvorul)
 - Verbe permise: susține, contribuie la, ajută la menținerea. Formularea sigură e exact cea de pe pagină: „ginkgo biloba contribuie la auzul și vederea bune” (claim botanic în așteptare la nivel UE, folosit pe pagină).
 - Interzis: „îți redă auzul”, „regenerează”, „vindecă surditatea”, „scapi de aparat”, „scapi de țiuit”, „previne demența sau Alzheimer”, termene („în 30 de zile auzi”), „fără efecte secundare”, procente de rezultat.
 - Meta: fără „Auzi greu?” sau „Ai probleme cu auzul?” la persoana a II-a. Problema stă pe un personaj, la persoana I sau la general. Hook-ul de pe pagină („Ce-ai zis? De câte ori ai întrebat asta azi?”) e la persoana a II-a: în reclamă îl mutăm pe personaj.
 - Fără medic real și fără „sunt medic ORL”. Concurența (Sonaris: „Dr. Lupescu”, „Doctor Alexandrescu”) face exact tiparul de fraudă pe care îl evităm.
 
-### Capcane pe pagină (de semnalat, nu de preluat în reclame)
+### Capcane pe pagină (de semnalat)
 1. „4.8 · peste 890 de recenzii” sus și „800 recenzii verificate” jos: cifre diferite pe aceeași pagină, iar „890+” e cifra repetată pe mai multe produse Izvorul. Plus „96% recomandă produsul”. Nu le punem pe ecran.
 2. „-50%, oferta se încheie în 15:00”: countdown. Nu intră în reclame (regula de preț și ofertă).
 3. Cele patru recenzii sunt despre motivul pentru care au cumpărat, nu despre rezultat. Sunt bune pentru limbaj, nu ca dovadă.
@@ -173,5 +165,5 @@ Ce câștigă în sine: respect (e iar omul care participă, nu cel căruia i se
 
 ---
 
-## h. Limbajul lor (expresii de folosit în hook-uri)
+## h. Limbajul lor
 ce-ai zis?; poftim?; zi mai tare; vorbiți în barbă; nu vorbiți toți odată; am dat televizorul mai tare; se aude până în bucătărie / de la poartă; nu prind ce zice; am prins doar jumătate; dau din cap ca să nu mai întreb; la telefon mă încurc la nume și la cifre; nepoata vorbește repede; lasă, bunicule; pierd firul; despre ce se râde?; m-am făcut tare de urechi; mi s-a înfundat urechea; e de la ceară; 30 de ani în hală / la strung; aparat ca la bătrâni; nu-mi bag chestia aia în ureche; din plante; pentru circulație; să nu mă duc cu capul; ca tata; plătești când vine curierul.
