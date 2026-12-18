@@ -78,6 +78,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | 1685911676438905 | facebook_1685911676438905 | e5b857cdae06fb356ab28d24b3d21c72d688c2c477d68c73ecc202cf5df2c0ed | Inmunoferon Energy (talking-head, mai obosit decât de obicei) | ImunoForte | https://trello.com/c/TVe9yk8G | 17.12.2026 |
 | negăsit (cota TrendTrack epuizată) | negăsit (cota TrendTrack epuizată) | 06496103ff7f69c0d0a03179c9f89371fc7be67b2e0f060a88276163a3a74429 | Elvera elderberry (paza clădirii, explicat ca la 5 ani, omuleți) | ImunoForte | https://trello.com/c/sHpuQlgI | 17.12.2026 |
 | negăsit (cota TrendTrack epuizată) | negăsit (cota TrendTrack epuizată) | 164bbb190d58081f6f6cfba53e94142b95628a83dd61d6cb474135f39e721009 | Richvell NAC (bunica pierde ziua nepoatei, dramă) | ImunoForte | https://trello.com/c/EEYtBQiB | 17.12.2026 |
+| negăsit | negăsit | dd974b5857023b8d36864c4d9f9fc4706d8dd24125557330d0aff572afc8a0d5 (MP4 1c3ec933-4f9e-4ad2-8376-43af52d4da03) | FEM+ PDRN Pink Collagen Balm (3D, fostul soț la Walmart) | ColagenForte | https://trello.com/c/ZhGeAf3R | 18.12.2026 |
+| 27834308559603269 | facebook_27834308559603269 | 5b62e816335ac055c61a484636315c9121afee896ee9a4f41f7a4288767154d4 (MP4 aff2b98b-c057-4390-8fb1-fb4897b5f42a) | Mirai Clinical (3D, soțul cu o femeie de vârsta ei) | ColagenForte | https://trello.com/c/Fl3eolZr | 18.12.2026 |
+| negăsit | negăsit | 1c35043ab26762f39b2b9d93bc39614bd0d57324fc6e507f7efd79c9a16f9efa (MP4 dd7cbdd9-ffa8-4296-8fc1-6971c840ded1) | TurmSkin (liniile de marionetă vorbesc, mascote-ingrediente) | ColagenForte | https://trello.com/c/vcHNOUKr | 18.12.2026 |
+| 1433377191314898 | facebook_1433377191314898 | b4a588ac7cc1e105031f40f1f28aea77ce3af2e787751a5196c2fa484b7b097c (MP4 fb4c88b2-0eed-4bc1-95f7-e620d694555e, trunchiat; reclama completă din TrendTrack) | Ancestral Cosmetics (3D, pielea care vorbește, seu de vită) | ColagenForte | https://trello.com/c/J2k7RKNs | 18.12.2026 |
 
 ## Scripturi care au mers
 
