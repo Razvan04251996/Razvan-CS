@@ -4,6 +4,8 @@
 - Varianta noastră care a mers (Crema Venin Albine): https://www.facebook.com/61550065621750/posts/122384414324002187/
 - Referința originală (SUA): https://x.com/0xROAS/status/2126006645910122544
 
+**Card Trello:** https://trello.com/c/eHfpUSzO
+
 **Produs:** ColagenForte, https://avenora.ro/products/colagenforte-ridurile-dispar-pielea-e-intinerita
 
 **Unghi:** Permisul de la 61 de ani. Poliția nu o crede că are 61 de ani și o arestează pentru că arată prea tânără.
