@@ -10,9 +10,9 @@
 
 **Produs:** ColagenForte, https://avenora.ro/products/colagenforte-ridurile-dispar-pielea-e-intinerita
 
-**Ipoteza:** Povestea a vândut pe crema cu venin de albine. Testăm dacă vinde și pe ColagenForte, cu același schelet și același script. Schimbăm produsul și toate personajele, ca reclama să nu arate la fel.
+**Cadre (Drive):** https://drive.google.com/drive/folders/1oaQWFGiD3cDuONIm8193IkcQAa4NNDR5 (arhiva cu Pas 01 - Pas 17 și cele 2 clipuri de mișcare, plus video-ul cu crema cu venin de albine)
 
-**Cadre:** în arhiva „ColagenForte cadre drama permisul de la 61 de ani.zip” (Pas 01 - Pas 17, 2 clipuri de mișcare și video-ul cu crema cu venin de albine).
+**Ipoteza:** Povestea a vândut pe crema cu venin de albine. Testăm dacă vinde și pe ColagenForte, cu același schelet și același script. Schimbăm produsul și toate personajele, ca reclama să nu arate la fel.
 
 ## Direcții generale
 - Femeia (Gabriela Munteanu): 61 de ani în acte, arată pe la 45-48. Femeie de oraș mic, îngrijită, nu sofisticată.
@@ -92,7 +92,7 @@
 | Text pe ecran (ea iese; packshot cu ColagenForte): „Pentru femeile care vor să arate cu 10 ani mai tinere” + „APASĂ MAI JOS!” | Text schimbat (în reclama cu crema: „din nou ca la 20 de ani”). |
 
 ## Customer journey
-Cadrele sunt atașate pe card (Pas 01 - Pas 17, plus 2 clipuri de mișcare). Pe fiecare cadru vei avea scris „se respectă” și „orientativ”, mai jos ai ce înseamnă fiecare: SE RESPECTĂ (verde) = refaci același unghi de cameră, aceeași încadrare, același decor și aceeași poziție a personajului; schimbi doar ce scrie la „Ce schimbăm”. ORIENTATIV (portocaliu) = iei doar ideea, alegi tu cum prezinți vizualul.
+Cadrele sunt în folderul de Drive de sus (Pas 01 - Pas 17, plus 2 clipuri de mișcare). Pe fiecare cadru vei avea scris „se respectă” și „orientativ”, mai jos ai ce înseamnă fiecare: SE RESPECTĂ (verde) = refaci același unghi de cameră, aceeași încadrare, același decor și aceeași poziție a personajului; schimbi doar ce scrie la „Ce schimbăm”. ORIENTATIV (portocaliu) = iei doar ideea, alegi tu cum prezinți vizualul.
 
 1. **Pas 1. Hook: permisul cui?** (Pas 01.jpg) Ce schimbăm: polițistul nou, femeia nouă, mașina gri, drumul de câmpie.
 2. **Pas 2. Poza de pe permis** (Pas 02.jpg) Ce schimbăm: pe permis e femeia nouă, la 61 de ani, cu riduri la gură.
