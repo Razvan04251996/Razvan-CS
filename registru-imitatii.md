@@ -6,6 +6,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 
 | ID Facebook Ad Library | ID TrendTrack | Hash MP4 | Brand | Produsul nostru | Link card | Data |
 |---|---|---|---|---|---|---|
+| negăsit | negăsit | 5d1bfac8cfb91c47d697040979cefcd4c3a7b50fb4877ae0fe8604ee69138b81 (MP4 a7786d86-fd2f-449e-986e-0113c5b486fb) | Elavate (3 mascote colagen tip I/II/III, față și genunchi) | ColagenForte | https://trello.com/c/dyHdFDDB | 18.12.2026 |
+| negăsit | negăsit | 458c9dbce089674829713db1ab974312451f057dbbee5dd099af48b86f5bce37 (MP4 caf46e50-d387-4ac9-b8a3-1e6049990d96) | Paleovalley Bone Broth (echipa colagenului, mascote 3D) | ColagenForte | https://trello.com/c/HWlIzp8a | 18.12.2026 |
+| negăsit | negăsit | d71f0efa1087b4c299dd18e007b5eefd40b7b0ce187ab83d41d1e83ea27402ff (MP4 a7314b26-2db8-444a-961c-65b54e393252) | Everyday Dose (UGC, semnele lipsei de colagen) | ColagenForte | https://trello.com/c/1Q7bqmJB | 18.12.2026 |
+| negăsit | negăsit | c12a6011d8d82035294b7817df364193332e3cc7fcb397761fcc2758414ab32d (MP4 64b3ba8b-27a3-4e55-a3c8-f8b38f819e43) | brand necunoscut (doar text, vânătăi mov, „eat this once a day”) | ColagenForte | https://trello.com/c/0rs8ADhQ | 18.12.2026 |
 | negasit (cota TrendTrack epuizata) | negasit (cota TrendTrack epuizata) | 98e1f955932bd9fb12d7a299bb0daebd834ff881f0f0014d51723693aa9ee3b9 | SkinCu „povestea Elaine” (ulei de corp) | Crema Venin Albine | https://trello.com/c/uEJrxT2B | 15.12.2026 |
 | negăsit | negăsit | ca315106c42be8eff8400ee61ea6f77e198d900a9133a69079823e9e5bbc2cff (MP4 a95b38ed-4b85-4d59-a4ef-af6ba7284264) | Nectar Calm (prezentatoare în halat, cortizol de seară) | Berberină 7 în 1 | https://trello.com/c/Zb4HX5TD | 17.12.2026 |
 | 1242635515117374 | facebook_1242635515117374 | 3aad031369792376341cf0f4474e47094592a23c371112d6f964c2f90543adb8 (MP4 a8f24054-8ff9-4762-a1d6-e5fdbe746bfa) | Herbaly Glucose Tea (UGC, dulce după masă) | Berberină 7 în 1 | https://trello.com/c/v8GSnS45 | 17.12.2026 |
