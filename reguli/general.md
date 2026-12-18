@@ -26,3 +26,4 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
   - imitație 1:1 după o referință → „🎭 Imitatie” (`6a8301b2db3a624f06877e85`);
   - Colagen, problema oaselor → „Oase Articulatii” (`6afebd9b49a0339822af6251`);
   - Colagen, problema ridurilor → „Riduri Piele” (`6b104f400140c9710bd7e3d1`).
+- 2026-12-18: În `de-amintit.md` trec ceva doar când îmi ceri explicit („amintește-mi”, „lasă pe mai târziu”). Când spui doar că aștepți ceva sau că amânăm, nu notez nimic acolo.
