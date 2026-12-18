@@ -1,6 +1,6 @@
 ---
 name: "produse-izvorul-sanatatii-repo"
-description: "Baza de produs, avatare si compliance pentru magazinul Izvorul Sanatatii. Se incarca la ORICE creative (video sau static) pe GlucoControl, ProstatoForte, RenalProtect, FicatProtect, CoActiv Suport, SlimNatur, MagneZen Bisglicinat, HemoroCalmin si Parfum de gura."
+description: "Baza de produs, avatare si compliance pentru magazinul Izvorul Sanatatii. Se incarca la ORICE creative (video sau static) pe GlucoControl, ProstatoForte, RenalProtect, FicatProtect, CoActiv Suport, SlimNatur, MagneZen Bisglicinat, HemoroCalmin, Parfum de gura si AuzClar."
 ---
 
 # Izvorul Sănătății, bază de produs pentru reclame
@@ -318,6 +318,19 @@ Aceleași 7 arhetipuri se repetă pe toate produsele. Fiecare fișă spune care 
 **Sezon:** Crăciun și Paște (cârnați, usturoi, ceapă, țuică, rude în vizită), nunți și botezuri (mai-septembrie), slujbe mari, hramuri, parastase; iarna, gura uscată din căldura din casă și de la medicamentele de răceală.
 **Leacuri populare confirmate (se pot folosi în script ca „ce am încercat”, fără batjocură):** pătrunjel mestecat, cuișoare, gargară cu apă călduță și sare grunjoasă, bicarbonat, oțet de mere, ceai sau gargară cu salvie și mușețel, tinctură de propolis, mentă din grădină. Feniculul și uleiul de oregano apar doar în surse străine, nu se folosesc.
 **Capcane:** produsul e superior pe FORMAT, nu pe formulă; nu construim pe „formulă unică”. „Produs unic, nu se găsește în farmacii” se citește ca „neverificat”; formularea sigură e „îl găsești doar la noi, direct”. Nu negăm că „maschează”: spunem „prospețime pe loc, oricând, acolo unde guma nu ajunge”. Unghiul „de la stomac” nu se preia ca promisiune (e cosmetic de gură); se răspunde cu „în cele mai multe cazuri mirosul pornește din gură, iar dacă persistă, la doctor”. Umorul doar blând, de familie, niciodată batjocură: problema e jenantă, nu umilitoare. Fără cadre umilitoare sau dezgustătoare. Nu punem guma sau leacurile într-o lumină umilitoare, arătăm doar de ce nu se potrivesc în situațiile lor. Pagina are countdown „Black Friday” în octombrie, endorsement de specialist numit, widget-uri de urgență („15 comenzi în ultima oră”) și blocul de recenzii neverificat: nu se preiau în reclame. Gustul propolisului și pompa care curge sau se strică sunt plângeri reale în categorie: arătăm reacția de mentă și pulverizarea fină, fără scurgeri, și nu promitem nimic despre gust sau pompă. Hook-ul „stomatologii spun că guma îl face mai tare” nu se folosește (sursă: medic real de la TV, pune guma în lumină proastă). De cerut: câte pulverizări are un flacon (pentru „ține luni”).
+
+---
+
+## AuzClar, „Ce-ai zis?” și televizorul dat tare (auzul cu vârsta)
+
+**Link:** https://izvorulsanatatii.ro/products/auzclar . **Research complet:** `izvorul-sanatatii/research/auzclar.md` (18.12.2026, cu golurile de completat la secțiunea o). **Unghiuri:** `izvorul-sanatatii/unghiuri/auzclar.md`.
+**Produs:** 9 plante pe capsulă: ginkgo 105 mg, rehmannia 105 mg, polen fermentat 100 mg, astragalus, colții-babei, reishi, shilajit, dong quai, ginseng roșu. 30 de capsule, 1-2 pe zi (un flacon = 30 de zile doar la 1 capsulă pe zi).
+**Ofertă (18.12.2026):** 79 lei, tăiat de la 158; ramburs, Cargus 24-48h, retur 30 de zile. Pachetele se verifică pe pagină. În reclame: doar „e la reducere”.
+**Avatare:** A, Nea Gheorghe 68, dă televizorul tare și zice că „voi mormăiți”, nu vrea aparat. B, Doamna Elena 64, râde după ceilalți la masă, apoi tace. Cumpărătorul decisiv: soția și fiica de 35-45 (familia suferă prima).
+**Durerea reală:** nu auzul, ci locul în familie: masa, nepoții, telefonul, cearta pe telecomandă.
+**Mecanismul de comunicat:** „Aud, dar nu înțeleg”: se pierd întâi sunetele subțiri (s, ș, f, t) și vocile subțiri, deci volumul nu ajută (formularea se verifică înainte de producție). Plus „grija de zi cu zi pentru auz, ca pentru inimă”, „nouă plante, un flacon”, „câteva săptămâni, nu o zi”.
+**Compliance:** permis „ginkgo biloba contribuie la menținerea auzului” (claim „on hold” în UE, folosit în farmacii; se verifică pe eticheta notificată) și „susține circulația periferică”. **Interzis:** redă, reface, regenerează auzul; scapi de țiuit; „în loc de aparat”; orice legătură cu demența sau memoria (nici claim-ul shilajit pe cogniție); termene; medici. Meta: fără „Auzi greu?” sau „Dai volumul mai tare?”, doar persoana I sau a III-a.
+**Capcane:** dovezile pe ginkgo sunt slabe (Cochrane 2022: incert pe țiuit; niciun studiu pe auzul cu vârsta): nu construim pe formulă, promitem rutină. Țiuitul nu se țintește deocamdată: pagina îl trimite la medic. Ginkgo și dong quai la anticoagulante, polenul la alergici. Pagina are 800 / 890+ recenzii inconsecvent, „96% recomandă”, countdown de 15 minute: nu se preiau. Clinicile (Clarfon) cumpără deja hook-ul cu televizorul.
 
 ---
 

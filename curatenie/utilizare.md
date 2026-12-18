@@ -14,7 +14,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | winner-mentality-razvan-test-repo | adus în repo 2026-12-17, nefolosit încă |
 | drama-ads-razvan-repo | 2026-12-18 |
 | produse-avenora-sanatateforte-repo | 2026-12-18 (Crema venin albine) |
-| produse-izvorul-sanatatii-repo | 2026-12-17 |
+| produse-izvorul-sanatatii-repo | 2026-12-18 |
 | imitatie-referinta-1la1-repo | 2026-12-18 |
 | ad-creative-machine-repo | adus în repo 2026-12-17, nefolosit încă |
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
@@ -27,6 +27,6 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 |---|---|
 | reguli/general.md | 2026-12-18 |
 | reguli/avenora.md | 2026-12-18 (prima regulă: compliance ColagenForte) |
-| reguli/izvorul-sanatatii.md | 2026-12-17 |
+| reguli/izvorul-sanatatii.md | 2026-12-18 |
 | reguli/hook-uri.md | 2026-12-18 |
 | reguli/scripturi.md | 2026-12-18 |
