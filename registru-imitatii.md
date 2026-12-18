@@ -82,6 +82,9 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | 27834308559603269 | facebook_27834308559603269 | 5b62e816335ac055c61a484636315c9121afee896ee9a4f41f7a4288767154d4 (MP4 aff2b98b-c057-4390-8fb1-fb4897b5f42a) | Mirai Clinical (3D, soțul cu o femeie de vârsta ei) | ColagenForte | https://trello.com/c/Fl3eolZr | 18.12.2026 |
 | negăsit | negăsit | 1c35043ab26762f39b2b9d93bc39614bd0d57324fc6e507f7efd79c9a16f9efa (MP4 dd7cbdd9-ffa8-4296-8fc1-6971c840ded1) | TurmSkin (liniile de marionetă vorbesc, mascote-ingrediente) | ColagenForte | https://trello.com/c/vcHNOUKr | 18.12.2026 |
 | 1433377191314898 | facebook_1433377191314898 | b4a588ac7cc1e105031f40f1f28aea77ce3af2e787751a5196c2fa484b7b097c (MP4 fb4c88b2-0eed-4bc1-95f7-e620d694555e, trunchiat; reclama completă din TrendTrack) | Ancestral Cosmetics (3D, pielea care vorbește, seu de vită) | ColagenForte | https://trello.com/c/J2k7RKNs | 18.12.2026 |
+| negăsit | negăsit | dcbf526e6430a32ea6844d0eccee72064135ff4c2855cc8a470339000ba6467c | True Nutra (cinci picături care vorbesc, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/ve2TdfT5 | 18.12.2026 |
+| negăsit | negăsit | 3b1c174ce8fc2383e76aefb20c59fe5133cb664a9542f6f082062fe6fbf96cc7 | True Nutra (femeia și cablurile din ureche, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/QncmxJn8 | 18.12.2026 |
+| negăsit | negăsit | 05012666b01d4260326b432e7377fb6e6359dc76e3edbdb6ec81b28536488e45 | Revella (omul din plastilină, săptămânile 1-4, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/rX6Wzkm3 | 18.12.2026 |
 
 ## Scripturi care au mers
 
