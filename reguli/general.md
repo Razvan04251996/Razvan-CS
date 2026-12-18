@@ -23,5 +23,6 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
   - melodie → „Singing Ad” (`6b1c55afa2377534fc3a87fe`);
   - drama ad → „Drama Ads” (`6abe90812831730f3872fff9`);
   - iterație → „🔁 Iteratie” (`6a8301b2db3a624f06877e86`), nu „Imitatie”;
+  - imitație 1:1 după o referință → „🎭 Imitatie” (`6a8301b2db3a624f06877e85`);
   - Colagen, problema oaselor → „Oase Articulatii” (`6afebd9b49a0339822af6251`);
   - Colagen, problema ridurilor → „Riduri Piele” (`6b104f400140c9710bd7e3d1`).
