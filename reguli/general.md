@@ -19,3 +19,10 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
 - 2026-12-18: Un unghi nou se testează cu 4-5 variații, nu cu un singur video. La research, referințele vin câte 4-5 pe unghi.
 - 2026-12-18: Limbaj: fii atent la cum scriu și cum mă exprim și răspunde-mi în același stil, dar mai bine (cuvinte mai precise, exprimări mai fluente, expresii mai clare). Nu mă imita și nu sări la un nivel cu totul diferit: diferența trebuie să rămână mică, ca să pot învăța din ea. Pe măsură ce eu scriu mai bine, urci și tu un pic. Ce înveți despre felul în care gândesc și scriu folosești și la scripturi.
 - 2026-12-18: Sugestiile de exprimare nu mi le dai la finalul mesajelor. Le notezi în `stil-de-scriere.md` și mi le arăți doar când le cer.
+- 2026-12-18: Label-uri Trello pe cardurile mele (board „Razvan Tomuta - Creative Strategist”). Se folosesc label-urile existente, nu se creează altele noi:
+  - melodie → „Singing Ad” (`6b1c55afa2377534fc3a87fe`);
+  - drama ad → „Drama Ads” (`6abe90812831730f3872fff9`);
+  - iterație → „🔁 Iteratie” (`6a8301b2db3a624f06877e86`), nu „Imitatie”;
+  - imitație 1:1 după o referință → „🎭 Imitatie” (`6a8301b2db3a624f06877e85`);
+  - Colagen, problema oaselor → „Oase Articulatii” (`6afebd9b49a0339822af6251`);
+  - Colagen, problema ridurilor → „Riduri Piele” (`6b104f400140c9710bd7e3d1`).
