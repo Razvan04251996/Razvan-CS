@@ -371,6 +371,7 @@ Variantele alternative și riscurile lor:
 **Folosim cuvântul „paraziți” în reclame sau nu?**
 - **Pentru:** pagina îl are în H1; e motorul concurentului (5,5M reach în RO); segmentul „fierbinte” caută exact asta.
 - **Contra:** e claim de boală dacă e legat de produs (g1); Meta respinge des; categoria e asociată cu țepe (c2); nu avem dovezi pe formulă (g2); și ne pune în aceeași oală cu Toxic OFF.
+- **Decizia lui Răzvan (18.12.2026): valul 1 fără cuvântul „paraziți”.**
 - **Ce aș face eu:** val 1 fără cuvântul „paraziți” (burta, animalele, „ai încercat tot”). Separat, 1-2 reclame de test în care „paraziții” apar **doar ca frica personajului, la persoana I** („Eram convins că am paraziți, de la câini”), niciodată ca efect al produsului, ca să vedem dacă trec de Meta și cum convertesc. Nu e soluție sigură legal; e un risc controlat. Decizia e a ta.
 
 ---
