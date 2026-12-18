@@ -26,7 +26,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | Fișier | Ultima folosire |
 |---|---|
 | reguli/general.md | 2026-12-18 |
-| reguli/avenora.md | 2026-12-18 |
+| reguli/avenora.md | 2026-12-18 (prima regulă: compliance ColagenForte) |
 | reguli/izvorul-sanatatii.md | 2026-12-17 |
 | reguli/hook-uri.md | 2026-12-18 |
 | reguli/scripturi.md | 2026-12-18 |
