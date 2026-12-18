@@ -9,3 +9,4 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
 - 2026-12-18, ColagenForte, riduri: nu spunem „ridurile dispar”, dar putem spune lucruri din care se înțelege asta, fără să mergem mult mai departe de idee: „vei arăta mai tânără”, „fața ta va arăta mult mai bine”, „arăți cu 10 ani mai tânără”.
 - 2026-12-18: Ingredientele pe care produsul nostru nu le are (din reclamele de referință) nu apar niciodată.
 - 2026-12-18, ColagenForte: scenele cu fostul soț / femeia mai tânără din reclamele de riduri rămân (sunt ideea poveștii); scena se termină cu femeia care se simte bine, nu cu rușinea ei.
+- 2026-12-18, ColagenForte, riduri (completare): putem spune „am mai puține riduri”. În dialog, un personaj poate întreba „Ce ai folosit de arăți așa de tânără?” sau „Ce ai folosit de ai scăpat de riduri?”; exprimările de felul ăsta se acceptă.
