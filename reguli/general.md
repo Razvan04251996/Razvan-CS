@@ -8,7 +8,7 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
 - 2026-12-17: Pozele de produs nu se țin în repo. Când e nevoie de ele, se iau de pe landing page.
 - 2026-12-17: În răspunsuri, listele se numerotează cu cifre (1, 2, 3), nu cu buline. Unde există titluri de secțiune, secțiunile se notează cu litere (a, b, c), ca să pot face trimitere ușor.
 - 2026-12-17: Ședințe Jamie: mă interesează doar ședințele ținute de Răzvan Tomuta sau cele la care a participat. Pe celelalte (contul Jamie e comun echipei) le ignori. Dacă am nevoie de altă ședință, ți-o cer explicit.
-- 2026-12-17: Firecrawl: aleg singur sursele (căutare web, pagini, surse Alexandria) potrivite cerinței, fără să întreb. Pe o cerere pot cheltui până la 50 de credite; peste 50, îți spun costul estimat și aștept OK-ul tău. La final îți spun ce surse am folosit și cât am consumat. Căutarea în catalog e gratuită și o fac oricând.
+- 2026-12-17 (actualizat 2026-12-18): Firecrawl: aleg singur sursele (căutare web, pagini, surse Alexandria) potrivite cerinței, fără să întreb. Nu-ți mai spun costul (nici înainte, nici la final) și nu mai aștept OK pentru credite; îți spun doar ce surse am folosit. Căutarea în catalog e gratuită și o fac oricând.
 - 2026-12-17: Reclamele de referință găsite (TrendTrack, Ad Library) nu se salvează în fișier. Mi le dai direct în chat, ca linkuri.
 - 2026-12-17: La reclamele de referință îmi dai direct linkul către fișierul video MP4, nu linkul din Ads Library (dacă nu există MP4, îmi spui).
 - 2026-12-17: Reclamele de referință pe care le caut sunt doar video, nu statice (imagine, carusel de imagini).

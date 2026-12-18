@@ -5,7 +5,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 ## Verificări periodice
 | Ce | Ultima dată | Următoarea |
 |---|---|---|
-| Comparare landing page-uri cu bazele (la 14 zile) | încă nefăcută pe toate (2026-12-17 doar Berberină 7 în 1: 79 lei la 1 flacon, față de 99,99 în research; 2026-12-18 ColagenForte pagina de riduri: identică cu baza) | la prima sesiune de lucru pe produse |
+| Comparare landing page-uri cu bazele (la 14 zile) | încă nefăcută pe toate (2026-12-17 Berberină 7 în 1: 79 lei la 1 flacon, față de 99,99 în research; 2026-12-18 ColagenForte, ambele pagini: formula și cifrele neschimbate, URL-ul de articulații redirecționează, bulinele noi pe riduri; baza se actualizează după confirmare) | la prima sesiune de lucru pe celelalte produse |
 | Curățenie lunară (`curatenie/AAAA-LL.md`) | nu e cazul pentru 2026-12 (repo creat pe 2026-12-17) | prima sesiune din 2027-01 |
 
 ## Skill-uri
@@ -20,13 +20,13 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
 | hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
 | ugc-oameni-reali-repo | adus în repo 2026-12-17, nefolosit încă |
-| research-referinte-repo | creat 2026-12-18, nefolosit încă |
+| research-referinte-repo | 2026-12-18 (ColagenForte; actualizat: fără costuri) |
 
 ## Fișiere de reguli
 | Fișier | Ultima folosire |
 |---|---|
 | reguli/general.md | 2026-12-18 |
-| reguli/avenora.md | 2026-12-18 |
+| reguli/avenora.md | 2026-12-18 (prima regulă: compliance ColagenForte) |
 | reguli/izvorul-sanatatii.md | 2026-12-17 |
 | reguli/hook-uri.md | 2026-12-18 |
 | reguli/scripturi.md | 2026-12-18 |

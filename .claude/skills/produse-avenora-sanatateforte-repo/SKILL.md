@@ -37,6 +37,8 @@ Pagina produsului a fost actualizata pe 19.10.2026, iar formula noua e cea reala
 
 Surse: avenora.ro/products/colagenforte-1-plus-1-gratis (articulatii) si avenora.ro/products/colagenforte-ridurile-dispar-pielea-e-intinerita (riduri), verificate pe 19.10.2026.
 
+**Verificare 18.12.2026 (confirmata de Razvan):** linkul de articulatii e acum **avenora.ro/products/sprijin-pentru-oase-si-articulatii** (cel vechi redirectioneaza aici). Formula, cifrele 90% / 87% si pretul sunt neschimbate. Pagina de riduri are titlul "ColagenForte - Piele ferma si riduri estompate" si bulinele: "Reduce vizibil ridurile fine", "Piele mai elastica si mai ferma", "Stimuleaza colagenul natural", "Produs unic, nu se gaseste in farmacii" (ultima ramane interzisa in reclame).
+
 - **Nume pe pagina:** "ColagenForte – Sprijin pentru oase si articulatii" (SKU AVE0005).
 - **Per capsula:** colagen **bovin** hidrolizat de **tip I si II, 300 mg** + pulbere din radacina de **gheara-diavolului** (Harpagophytum procumbens), **75 mg**. Capsula vegetala din hipromeloza (HPMC).
 - **Flacon:** 30 capsule vegetale / **14,19 g**.
@@ -320,6 +322,7 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 - Checklist 300+ zile: intrebare pe simptom, o propozitie de mecanism, cronologie, testimonial nume+varsta+oras, ramburs in creative, pret taiat. Vizual: balustrada, ridicare de pe scaun fara maini, curier platit cash. Persoane de 60+ reale, UGC, ton serios-cald. Onoreaza munca, nu varsta; nu ataca medicul.
 
 #### Ce putem si ce NU putem afirma (compliance)
+- **Actualizare 18.12.2026 (Razvan):** formularile permise pe cartilaj si pe aratat mai tanar sunt in `reguli/avenora.md`; acolo unde se contrazic cu lista de mai jos, bat ele.
 - Aprobate: doar ce e pe pagina (19.10.2026): "90% dintre clientii Avenora ar recomanda Colagen Forte unui prieten", "87% simt articulatii mai suple dupa primele saptamani", "sustine articulatiile, mobilitatea si confortul". -43% / +39% nu se mai folosesc.
 - Sigure: declaratii compozitionale (colagen bovin hidrolizat tip I si II 300 mg, gheara-diavolului 75 mg per capsula); gheara-diavolului "folosita traditional pentru confort articular" / "contribuie la mentinerea sanatatii articulatiilor" (atenuat); "Se comanda direct de la producator - fara adaos de farmacie." Nimic despre Boswellia / tamaie: nu mai e in produs.
 - Interzise: trateaza/vindeca artroza, artrita, sciatica; regenereaza/reface cartilajul; reduce inflamatia; "alternativa naturala la antiinflamatoare"; fara efecte secundare / natural deci sigur; garantat; minune; 100%; inlocuieste medicamentele; previne artroza; evitarea operatiei (doar "pana la operatie"); "studiat clinic"; "rezultate in 5-7 zile" fara AKBA; piele ca promisiune de brand (doar observatie personala); "nu se gaseste in farmacii"; "tratament complet 2 luni".
