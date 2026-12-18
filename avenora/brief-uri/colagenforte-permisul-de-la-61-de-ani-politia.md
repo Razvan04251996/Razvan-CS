@@ -44,15 +44,15 @@
 | Polițistul: Asta e permisul unei femei de 61 de ani. | Polițistul nou. |
 | Gabriela: Am 61 de ani. | Replică nouă (din referința originală). |
 | Polițistul: Nu, nu aveți. | Replică nouă (din referința originală). |
-| Polițistul: Uitați-vă la gura din poză. | Poza de pe permis cu femeia nouă, la 61 de ani. |
-| Polițistul: Ridurile astea nu sunt pe fața dumneavoastră. | — |
+| Uitați-vă la gura din poză. | Poza de pe permis cu femeia nouă, la 61 de ani. |
+| Ridurile astea nu sunt pe fața dumneavoastră. | — |
 | Gabriela: Pentru că am scăpat de ele. | — |
 | Polițistul: De așa ceva nu scapi. Coborâți din mașină. | Mașina și drumul noi. |
 | Gabriela: Pentru un stop ars? | — |
 | Polițistul: Permisul nu e al dumneavoastră. | — |
 | Gabriela: Numele meu e pe talon. | — |
-| Gabriela: Adresa mea e pe buletin. | — |
-| Gabriela: Ați văzut o față tânără și ați hotărât că permisul e furat? | Replică nouă (indignarea din referința originală, mutată pe vârstă). |
+| Adresa mea e pe buletin. | — |
+| Ați văzut o față tânără și ați hotărât că permisul e furat? | Replică nouă (indignarea din referința originală, mutată pe vârstă). |
 | Polițistul: Nu faceți din asta o problemă de vârstă. | Replică nouă. |
 | Gabriela: Dumneavoastră ați făcut-o deja. Chemați-vă șeful. | Replică schimbată (în reclama cu crema: „Chemați-vă șeful, dacă nu mă credeți”). |
 | Polițistul: Îl vedeți la secție. Desfaceți centura. Încet. | — |
@@ -60,19 +60,19 @@
 | Polițistul: Întoarceți-vă. Mâinile la spate. | — |
 | Gabriela: Nu mă opun. | Omul care filmează e altul (femeia de 40-45 de ani). |
 | Șeful: (la secție) Șoferița nu semăna cu poza din permis. | Șeful nou. |
-| Șeful: Așa că i-am zis s-o aducă. | — |
+| Așa că i-am zis s-o aducă. | — |
 | Gabriela: Adică nu se potrivea fața? | Replică nouă. |
 | Șeful: Nu faceți asta. | Replică nouă. |
 | Funcționara: Amprentele se potrivesc. | Funcționara nouă. |
-| Funcționara: Gabriela Munteanu. | Nume nou (în reclama cu crema: Mariana Dobre). |
+| Gabriela Munteanu. | Nume nou (în reclama cu crema: Mariana Dobre). |
 | Șeful: Atunci e ea. | — |
 | Polițistul: Nu se poate. | — |
 | Funcționara: Aceiași ochi. Aceeași cicatrice pe bărbie. | — |
 | Șeful: Scoateți-i cătușele. | — |
-| Șeful: Doamna Munteanu, ce ați făcut? | Nume nou. |
+| Doamna Munteanu, ce ați făcut? | Nume nou. |
 | Gabriela: Întâi permisul. | — |
 | Șeful: Nu. Întâi fața. | — |
-| Șeful: Operație? | — |
+| Operație? | — |
 | Gabriela: Nu. | — |
 | Șeful: Botox? Știu cum arată botoxul. | „Operație” nu se mai repetă. |
 | Gabriela: Atunci știți că n-am botox. | — |
@@ -87,7 +87,7 @@
 | (șeful ia flaconul, se uită la el, apoi la poza de pe permis; funcționara se apleacă să vadă) | — |
 | Funcționara: Și cu ăsta ați scăpat de ridurile de la gură? | Replică nouă. |
 | Gabriela: Uitați-vă la poza din permis. Și uitați-vă la mine. | Replică nouă (în reclama cu crema: „Asta am folosit, ca să arăt din nou ca la 20 de ani”). |
-| Gabriela: Vă las flaconul. Mi-am luat mai multe, că era la reducere. | „Flaconul” în loc de „borcănelul”. |
+| Vă las flaconul. Mi-am luat mai multe, că era la reducere. | „Flaconul” în loc de „borcănelul”. |
 | Șeful: (îi întinde permisul) Permisul dumneavoastră, doamna Munteanu. | Replică nouă. |
 | Text pe ecran (ea iese; packshot cu ColagenForte): „Pentru femeile care vor să arate cu 10 ani mai tinere” + „APASĂ MAI JOS!” | Text schimbat (în reclama cu crema: „din nou ca la 20 de ani”). |
 
