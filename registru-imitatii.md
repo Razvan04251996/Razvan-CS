@@ -99,6 +99,8 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | dcbf526e6430a32ea6844d0eccee72064135ff4c2855cc8a470339000ba6467c | True Nutra (cinci picături care vorbesc, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/ve2TdfT5 | 18.12.2026 |
 | negăsit | negăsit | 3b1c174ce8fc2383e76aefb20c59fe5133cb664a9542f6f082062fe6fbf96cc7 | True Nutra (femeia și cablurile din ureche, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/QncmxJn8 | 18.12.2026 |
 | negăsit | negăsit | 05012666b01d4260326b432e7377fb6e6359dc76e3edbdb6ec81b28536488e45 | Revella (omul din plastilină, săptămânile 1-4, țiuit) | AuzClar (mutat pe auzul slab) | https://trello.com/c/rX6Wzkm3 | 18.12.2026 |
+| negăsit | negăsit | d52d2ad4fdf3bbd068315502cef2f8976eb541eb5df8edaf3cb5fef61fe50c79 | Hippie Farms Orchard Tart Cherry (bunica cântată, desen animat anii '30) | VermiProtect | https://trello.com/c/hcfxzvjp | 18.12.2026 |
+| negăsit | negăsit | b5394d4864e6979bb9cfee6e4af8bc695f6bcb1e1675b8ce0479fc677bb3b94a | Cleansl8 (podcast, cure de paraziți incomplete, test paraziți) | VermiProtect | https://trello.com/c/o9Ek8RrI | 18.12.2026 |
 
 ## Scripturi care au mers
 
