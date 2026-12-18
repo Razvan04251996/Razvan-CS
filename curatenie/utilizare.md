@@ -14,8 +14,8 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | winner-mentality-razvan-test-repo | adus în repo 2026-12-17, nefolosit încă |
 | drama-ads-razvan-repo | 2026-12-18 |
 | produse-avenora-sanatateforte-repo | 2026-12-18 (Crema venin albine) |
-| produse-izvorul-sanatatii-repo | 2026-12-18 (AuzClar, avatar nou și market research; VermiProtect: avatar nou, fișă adăugată; market research complet; cele două research-uri unite în vermiprotect.md) |
-| imitatie-referinta-1la1-repo | 2026-12-18 (lot de 4 referințe pe Crema venin albine: piele creponată, ulei vs cremă, liniile de marionetă) |
+| produse-izvorul-sanatatii-repo | 2026-12-18 (AuzClar: imitații, datele luate din research-ul din repo; AuzClar, avatar nou și market research; VermiProtect: avatar nou, fișă adăugată; market research complet; cele două research-uri unite în vermiprotect.md) |
+| imitatie-referinta-1la1-repo | 2026-12-18 (AuzClar: 3 referințe True Nutra / Revella, mutate de pe țiuit pe auzul slab; 2 rămase pentru conversație nouă) |
 | ad-creative-machine-repo | adus în repo 2026-12-17, nefolosit încă |
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
 | hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
