@@ -28,6 +28,7 @@ Răzvan, creative strategist. Lucrez doar pe magazinele **Avenora** și **Izvoru
 ## Unde se pun lucrurile
 - `avenora/` și `izvorul-sanatatii/`: `produse/`, `scripturi/`, `brief-uri/`, `research/`.
 - `de-amintit.md`: ce trebuie să-mi amintești și ce lăsăm pe mai târziu.
+- `stil-de-scriere.md`: cum scriu și sugestiile de exprimare mai bună; mi le arăți doar când le cer.
 - `registru-imitatii.md`: referințele imitate deja și scripturile care au mers.
 - `curatenie/`: `utilizare.md` (ultima folosire, ultima verificare a landing page-urilor) și documentele lunare `AAAA-LL.md`.
 
