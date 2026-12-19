@@ -103,6 +103,12 @@ Soc si frica (caderea) -> miza emotionala (familia) -> amenintare concreta + rez
 - Personajul care explica poate avea halat, ca in referinta, cat timp nu spune ca e medic si nu recomanda produsul ca medic.
 - Respecti compliance-ul produsului din skill-ul de produs (ex. produse-avenora-sanatateforte-repo).
 
+Daca referinta e o melodie (Singing Ad) (Razvan, 19.12.2026): cand in referinta textul e cantat, reclama noastra ramane tot melodie. NU transformi versurile intr-un script vorbit normal.
+- Scrii versuri de cantat: acelasi numar de versuri, cam acelasi numar de silabe pe vers, ca sa intre pe aceeasi linie melodica, si rima acolo unde o are referinta. Refrenul ramane refren si se repeta unde se repeta in referinta.
+- Adaptarea pe produs, pe audienta si pe compliance se face tot in versuri, cu rima si ritm, nu in proza. Hook-urile sunt tot versuri cantate, pe aceeasi melodie.
+- La audio: vocea = cine canta (gen, varsta), stilul de cantat si starea; melodia = genul, tempo-ul si instrumentele, dupa referinta (nu instrumentala sub voce).
+- Pe card pui si label-ul „Singing Ad”.
+
 ## Pasul 5. Audio
 
 Aici scrii doar directia de audio pentru editor. Nu generezi voce sau muzica.
