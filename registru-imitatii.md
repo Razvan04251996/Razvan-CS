@@ -107,6 +107,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | d60abaf08d9e14dcfc3e876c7f14fb8b6ff8b87fbfece631419ed471dd0fba65 | Novaro Derma Restore (tabla cu cretă, purpura senilă) | ColagenForte | https://trello.com/c/Rhl32w8V | 19.12.2026 |
 | negăsit | negăsit | 1acaa980f37d2de5f91e1e9addc2fc94d1e33bba313b910ece34d6d7c5aefccc | SkinCu „dermis collapse”, femeia din plafar (a doua oară; prima pe Crema Venin Albine) | ColagenForte | https://trello.com/c/j1J0I2OE | 19.12.2026 |
 | negăsit | negăsit | 6d6737782b4db5540142bf899950b70105fb5366701632b6c4684bf9cdb4cfdb | SkinCu Anti-Aging Body Oil (clasament 100 din 10, prezentator la tablă) | ColagenForte | https://trello.com/c/KvKPMVxd | 19.12.2026 |
+| negăsit | negăsit | 3350768507bce7ff763fd20b011f69e0c5bc5cd81aafe238c741f7db9f1a20f8 | Myotide (eroi 3D în braț, brațe lăsate după slăbit) | ColagenForte | https://trello.com/c/0KXAg0Ir | 19.12.2026 |
+| negăsit | negăsit | 42fca5a7a5eb8a48c2c15e1d8af46c19765a85aa2103e80a2b435db3bfe8c9f0 | Myotide (desen alb-negru anii '30, raftul pe care stă pielea) | ColagenForte | https://trello.com/c/05IMLaXI | 19.12.2026 |
+| negăsit | negăsit | 5ca6ba2f30fce091075bf4014501fdf9ba49d53ac00d60c9ef204bcd9c08c09c | Myotide (tabla cu cretă, brațe lăsate) | ColagenForte | https://trello.com/c/HjJG1OyM | 19.12.2026 |
+| negăsit | negăsit | 07d2b0660f7091087b5eb4c7332d4edee74c4a37afd7ed3a0120058cc946ce87 | BoneFlex (UGC femeia de 52 de ani, artrită, măduvă osoasă) | ColagenForte | https://trello.com/c/3M3bROTo | 19.12.2026 |
 
 ## Scripturi care au mers
 
