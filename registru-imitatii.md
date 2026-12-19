@@ -111,6 +111,7 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | 42fca5a7a5eb8a48c2c15e1d8af46c19765a85aa2103e80a2b435db3bfe8c9f0 | Myotide (desen alb-negru anii '30, raftul pe care stă pielea) | ColagenForte | https://trello.com/c/05IMLaXI | 19.12.2026 |
 | negăsit | negăsit | 5ca6ba2f30fce091075bf4014501fdf9ba49d53ac00d60c9ef204bcd9c08c09c | Myotide (tabla cu cretă, brațe lăsate) | ColagenForte | https://trello.com/c/HjJG1OyM | 19.12.2026 |
 | negăsit | negăsit | 07d2b0660f7091087b5eb4c7332d4edee74c4a37afd7ed3a0120058cc946ce87 | BoneFlex (UGC femeia de 52 de ani, artrită, măduvă osoasă) | ColagenForte | https://trello.com/c/3M3bROTo | 19.12.2026 |
+| negăsit | negăsit | 71d6689048200b2f22c5f5115756ce1fccda01bac3cff2f69312222c1c757f34 | Fadewell Fragile Skin Formula (5 mituri despre purpura solară) | ColagenForte | https://trello.com/c/156sRCOy | 19.12.2026 |
 
 ## Scripturi care au mers
 
