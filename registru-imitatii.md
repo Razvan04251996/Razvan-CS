@@ -104,6 +104,9 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | 1691321548494270 | facebook_1691321548494270 | 0b40114e9635331563c64533edd3d1e64865b1e17b88ebf5500a4c33593103a2 | Herbies Oregano+ (soția în mașină, nu e gras, e infestat) | VermiProtect | https://trello.com/c/zOWk739O | 18.12.2026 |
 | negăsit | negăsit | d52d2ad4fdf3bbd068315502cef2f8976eb541eb5df8edaf3cb5fef61fe50c79 | Hippie Farms Orchard Tart Cherry (bunica cântată, desen animat anii '30) | VermiProtect | https://trello.com/c/hcfxzvjp | 18.12.2026 |
 | negăsit | negăsit | b5394d4864e6979bb9cfee6e4af8bc695f6bcb1e1675b8ce0479fc677bb3b94a | Cleansl8 (podcast, cure de paraziți incomplete, test paraziți) | VermiProtect | https://trello.com/c/o9Ek8RrI | 18.12.2026 |
+| negăsit | negăsit | d60abaf08d9e14dcfc3e876c7f14fb8b6ff8b87fbfece631419ed471dd0fba65 | Novaro Derma Restore (tabla cu cretă, purpura senilă) | ColagenForte | https://trello.com/c/Rhl32w8V | 19.12.2026 |
+| negăsit | negăsit | 1acaa980f37d2de5f91e1e9addc2fc94d1e33bba313b910ece34d6d7c5aefccc | SkinCu „dermis collapse”, femeia din plafar (a doua oară; prima pe Crema Venin Albine) | ColagenForte | https://trello.com/c/j1J0I2OE | 19.12.2026 |
+| negăsit | negăsit | 6d6737782b4db5540142bf899950b70105fb5366701632b6c4684bf9cdb4cfdb | SkinCu Anti-Aging Body Oil (clasament 100 din 10, prezentator la tablă) | ColagenForte | https://trello.com/c/KvKPMVxd | 19.12.2026 |
 
 ## Scripturi care au mers
 
