@@ -20,7 +20,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
 | hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
 | ugc-oameni-reali-repo | adus în repo 2026-12-17, nefolosit încă |
-| research-referinte-repo | 2026-12-19 (CardioForte, DigestivForte, StresoCalmin, D3K2Forte SUA: 8 unghiuri, 40 referințe, alese de Claude la cererea lui Răzvan; Berberină 7 în 1 SUA: 5 unghiuri, 25 referințe, 9 animate, 2 unghiuri noi; VedereForte, în lucru; ColagenForte SUA: 8 unghiuri, 40 referințe, 20 animate); 2026-12-18 (Crema venin albine: 7 unghiuri, 35 referințe; ColagenForte; AuzClar SUA: 36 referințe pe stiluri; VermiProtect SUA: 30 referințe pe 4 formate) |
+| research-referinte-repo | 2026-12-19 (CardioForte, DigestivForte, StresoCalmin, D3K2Forte SUA: 8 unghiuri, 40 referințe, alese de Claude la cererea lui Răzvan; Berberină 7 în 1 SUA: 5 unghiuri, 25 referințe, 9 animate, 2 unghiuri noi; VedereForte SUA: 20 de referințe pe 4 unghiuri, doar TrendTrack, Upspring fără credite; ColagenForte SUA: 8 unghiuri, 40 referințe, 20 animate); 2026-12-18 (Crema venin albine: 7 unghiuri, 35 referințe; ColagenForte; AuzClar SUA: 36 referințe pe stiluri; VermiProtect SUA: 30 referințe pe 4 formate) |
 
 ## Fișiere de reguli
 | Fișier | Ultima folosire |
