@@ -12,3 +12,5 @@ Status: netestat / în test / merge / nu merge.
 | Regimul care cade de Paște | Regimul ține 9-10 zile; am nevoie de o rutină simplă pe care o pot ține. | Regimul imposibil | Claude, 2026-12-18 | netestat |
 | Somnul pe canapea după prânz | Somnul de după masă nu e doar de la vârstă. | Moleșeala după masă | Claude, 2026-12-18 | netestat |
 | Raftul cu șapte borcane | Un singur flacon în loc de șapte borcane, șapte doze, șapte orare. | Prea multe produse separate | Claude, 2026-12-18 | netestat |
+| Capsula desfăcută cu acul | Nu te mai chinui să înghiți capsule; picăturile se iau ușor și nu-ți întorc stomacul. | Capsulele (greu de înghițit, rău la stomac de la berberina în capsule) | Claude, 2026-12-19 | netestat |
+| Patul de spital după analize bune | O cifră „bună” sau „la limită” nu te apără; necazul vine pe tăcute (ton îndulcit, fără amputări sau morgă). | Frica de insulină și complicații; glicemia la limită | Claude, 2026-12-19 | netestat |
