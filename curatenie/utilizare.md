@@ -13,20 +13,20 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 |---|---|
 | winner-mentality-razvan-test-repo | adus în repo 2026-12-17, nefolosit încă |
 | drama-ads-razvan-repo | 2026-12-18 |
-| produse-avenora-sanatateforte-repo | 2026-12-18 (Crema venin albine) |
+| produse-avenora-sanatateforte-repo | 2026-12-19 (ColagenForte) |
 | produse-izvorul-sanatatii-repo | 2026-12-19 (VedereForte: fișă de pornire de pe landing page); 2026-12-18 (VermiProtect: regula pe paraziți actualizată, imitații; AuzClar: imitații, datele luate din research-ul din repo; AuzClar, avatar nou și market research; VermiProtect: avatar nou, fișă adăugată; market research complet; cele două research-uri unite în vermiprotect.md; VermiProtect: imitație bunica cântată) |
 | imitatie-referinta-1la1-repo | 2026-12-18 (VermiProtect: 3 referințe pe paraziți, Jenner schelet, Cleanslo parazitul care vorbește, soția în mașină; VermiProtect: bunica cântată Hippie Farms și Cleansl8 ca test pe paraziți, cu carduri Trello; AuzClar: 3 referințe True Nutra / Revella, mutate de pe țiuit pe auzul slab, cu carduri Trello; AuzClar: 2 referințe, audiologul Astavin și drama ReHears cu căminul de bătrâni) |
 | ad-creative-machine-repo | adus în repo 2026-12-17, nefolosit încă |
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
 | hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
 | ugc-oameni-reali-repo | adus în repo 2026-12-17, nefolosit încă |
-| research-referinte-repo | 2026-12-19 (VedereForte, în lucru); 2026-12-18 (Crema venin albine: 7 unghiuri, 35 referințe; ColagenForte; AuzClar SUA: 36 referințe pe stiluri; VermiProtect SUA: 30 referințe pe 4 formate) |
+| research-referinte-repo | 2026-12-19 (VedereForte, în lucru; ColagenForte SUA: 8 unghiuri, 40 referințe, 20 animate); 2026-12-18 (Crema venin albine: 7 unghiuri, 35 referințe; ColagenForte; AuzClar SUA: 36 referințe pe stiluri; VermiProtect SUA: 30 referințe pe 4 formate) |
 
 ## Fișiere de reguli
 | Fișier | Ultima folosire |
 |---|---|
 | reguli/general.md | 2026-12-19 |
-| reguli/avenora.md | 2026-12-18 (prima regulă: compliance ColagenForte) |
+| reguli/avenora.md | 2026-12-19 (ColagenForte); 2026-12-18 (prima regulă: compliance ColagenForte) |
 | reguli/izvorul-sanatatii.md | 2026-12-19 |
 | reguli/hook-uri.md | 2026-12-18 |
 | reguli/scripturi.md | 2026-12-18 |
