@@ -28,3 +28,6 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
   - Colagen, problema ridurilor → „Riduri Piele” (`6b104f400140c9710bd7e3d1`).
 - 2026-12-18: În `de-amintit.md` trec ceva doar când îmi ceri explicit („amintește-mi”, „lasă pe mai târziu”). Când spui doar că aștepți ceva sau că amânăm, nu notez nimic acolo.
 - 2026-12-18: Când îți cer un market research, livrezi doar research-ul, cu toată informația centralizată într-un singur document. Fără scripturi, fără concepte de reclame și fără să propui la final să trecem la scripturi.
+- 2026-12-19: Research de referințe: piața e întotdeauna SUA. Nu mai întreb; Răzvan spune el când vrea altă piață.
+- 2026-12-19: Research de referințe: caut întâi reclame pe produse identice. Trec pe „aceeași problemă și soluție” doar dacă pe produsul identic chiar nu găsesc. Dacă vreodată vrea să pornim direct pe problemă și soluție, spune el. Nu mai întreb.
+- 2026-12-19: Research de referințe: problemele pe care caut le aleg eu, pe cele care mi se par cele mai bune pentru a găsi direcții (nu mai întreb la pasul cu problemele, doar i le spun pe care le-am ales).

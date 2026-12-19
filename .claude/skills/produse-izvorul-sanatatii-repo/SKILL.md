@@ -1,6 +1,6 @@
 ---
 name: "produse-izvorul-sanatatii-repo"
-description: "Baza de produs, avatare si compliance pentru magazinul Izvorul Sanatatii. Se incarca la ORICE creative (video sau static) pe GlucoControl, ProstatoForte, RenalProtect, FicatProtect, CoActiv Suport, SlimNatur, MagneZen Bisglicinat, HemoroCalmin, Parfum de gura si VermiProtect."
+description: "Baza de produs, avatare si compliance pentru magazinul Izvorul Sanatatii. Se incarca la ORICE creative (video sau static) pe GlucoControl, ProstatoForte, RenalProtect, FicatProtect, CoActiv Suport, SlimNatur, MagneZen Bisglicinat, HemoroCalmin, Parfum de gura, VermiProtect, DigestivForte si StresoCalmin."
 ---
 
 # Izvorul Sănătății, bază de produs pentru reclame
@@ -341,6 +341,22 @@ Aceleași 7 arhetipuri se repetă pe toate produsele. Fiecare fișă spune care 
 8. **Știri TV și emisiuni fictive.** Formatul e folosit masiv de fraude (canale clonate, deepfake-uri cu prezentatori cunoscuți). Pe toate produsele: canal vizibil inventat, fără logo sau sigle care seamănă cu unele reale, fără prezentatori sau medici care seamănă cu persoane reale.
 9. **Meta, atribute personale:** regula „fără «Ai X?» la persoana a II-a” se aplică și pe primary text, nu doar pe hook („Unul din trei români... Ai putea fi unul dintre ei” e la fel de interzis). Doar persoana I, a III-a sau prevalență generală.
 10. **Prețul și oferta în reclame (17.12.2026, decizia lui Răzvan):** fără preț și fără oferta de pe site (1+1, 3+1, -50%) în scripturi, hook-uri și brief-uri. Spunem doar „e la reducere” / „e ofertă”. Liniile „Ofertă:” de la produse rămân doar ca informație despre site.
+
+## DigestivForte, digestie grea după mesele bogate (produs nou, 19.12.2026)
+
+**Link:** https://izvorulsanatatii.ro/products/digestivforte-digestie-usoara-dupa-fiecare-masa
+**Din pagină (19.12.2026):** 69 lei (ancorat 138, -50%). O capsulă vegetală conține 250 mg pancreatină (amilază, protează, lipază), 70 mg mix de 9 enzime (celulază, glucoamilază, alfa-galactozidază, lactază, amilază, protează, lipază, invertază, bromelină), 50 mg extract de bilă bovină și 25 mg extract de ghimbir. 1 capsulă în timpul mesei sau după; 30 de capsule pe flacon. Copii peste 6 ani și adulți. Notificat CRSP Cluj AC 6641 / 22.09.2026, produs în România. Retur 30 de zile.
+**Promisiunea paginii:** „După mesele bogate, simți că digestia lucrează din greu?”; „ghimbirul susține sănătatea digestivă”. Comparație cu ceaiurile din plic, produsele cu o singură enzimă și suplimentele separate.
+**Încă lipsește:** avatar și market research. Pe pagină apar „Rodica Stanciu, specialist sănătatea stomacului” și „890+ recenzii / 96%”, nepreluate în reclame până nu sunt verificate.
+
+## StresoCalmin, grijile care te urmăresc și seara (produs nou, 19.12.2026)
+
+**Link:** https://izvorulsanatatii.ro/products/stresocalmin-relaxare-pentru-corp-si-minte
+**Din pagină (19.12.2026):** 69 lei (ancorat 138, -50%). În 2 comprimate: 80 mg floarea-pasiunii (4% flavonoide), 100 mg valeriană (0,8% acizi valerianici), 80 mg roiniță (3% acid rozmarinic), 80 mg magneziu (21% VNR), 160 mg calciu (20% VNR), 8 vitamine B la 200% VNR. 1-2 comprimate pe zi, 30 pe flacon (15-30 de zile). Conține lactoză (contraindicat la intoleranță). Notificat CRSP Cluj AC 6639 / 22.09.2026, produs în România. Retur 30 de zile.
+**Promisiunea paginii:** „Grijile zilei te urmăresc și seara, când vrei să te odihnești?”; „floarea-pasiunii crește rezistența organismului la stres”; „roinița și valeriana ajută la menținerea unui somn sănătos”.
+**Încă lipsește:** avatar și market research. Pe pagină apar „Sorin Olaru, specialist psihoterapie” și „890+ recenzii / 96%”, nepreluate în reclame până nu sunt verificate. Canibalizare posibilă cu MagneZen (nervi, somn).
+
+---
 
 ## Ce lipsește și trebuie cerut
 
