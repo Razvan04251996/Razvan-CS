@@ -15,7 +15,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | drama-ads-razvan-repo | 2026-12-19 (regula Singing Ad); 2026-12-18 |
 | produse-avenora-sanatateforte-repo | 2026-12-19 (ColagenForte; imitații lot 2) |
 | produse-izvorul-sanatatii-repo | 2026-12-19 (VedereForte: fișă de pornire de pe landing page); 2026-12-18 (VermiProtect: regula pe paraziți actualizată, imitații; AuzClar: imitații, datele luate din research-ul din repo; AuzClar, avatar nou și market research; VermiProtect: avatar nou, fișă adăugată; market research complet; cele două research-uri unite în vermiprotect.md; VermiProtect: imitație bunica cântată) |
-| imitatie-referinta-1la1-repo | 2026-12-19 (ColagenForte: 4 referințe, Relivix, Nova, BioRoots, Qure; ColagenForte: 3 referințe pe piele, tabla cu cretă Novaro, femeia din plafar SkinCu, clasamentul SkinCu; regula Singing Ad); 2026-12-18 (VermiProtect: 3 referințe pe paraziți, Jenner schelet, Cleanslo parazitul care vorbește, soția în mașină; VermiProtect: bunica cântată Hippie Farms și Cleansl8 ca test pe paraziți, cu carduri Trello; AuzClar: 3 referințe True Nutra / Revella, mutate de pe țiuit pe auzul slab, cu carduri Trello; AuzClar: 2 referințe, audiologul Astavin și drama ReHears cu căminul de bătrâni) |
+| imitatie-referinta-1la1-repo | 2026-12-19 (ColagenForte: 4 referințe, Relivix, Nova, BioRoots, Qure; ColagenForte: 3 referințe pe piele, tabla cu cretă Novaro, femeia din plafar SkinCu, clasamentul SkinCu; ColagenForte: 3 Myotide brațe lăsate pe unghiul piele + BoneFlex pe articulații; regula Singing Ad); 2026-12-18 (VermiProtect: 3 referințe pe paraziți, Jenner schelet, Cleanslo parazitul care vorbește, soția în mașină; VermiProtect: bunica cântată Hippie Farms și Cleansl8 ca test pe paraziți, cu carduri Trello; AuzClar: 3 referințe True Nutra / Revella, mutate de pe țiuit pe auzul slab, cu carduri Trello; AuzClar: 2 referințe, audiologul Astavin și drama ReHears cu căminul de bătrâni) |
 | ad-creative-machine-repo | adus în repo 2026-12-17, nefolosit încă |
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
 | hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
@@ -26,7 +26,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | Fișier | Ultima folosire |
 |---|---|
 | reguli/general.md | 2026-12-19 (3 reguli noi la research de referințe) |
-| reguli/avenora.md | 2026-12-19 (ColagenForte); 2026-12-18 (prima regulă: compliance ColagenForte) |
+| reguli/avenora.md | 2026-12-19 (ColagenForte; pielea lăsată de pe corp); 2026-12-18 (prima regulă: compliance ColagenForte) |
 | reguli/izvorul-sanatatii.md | 2026-12-19 |
 | reguli/hook-uri.md | 2026-12-18 |
 | reguli/scripturi.md | 2026-12-19 (imitații ColagenForte; regula Singing Ad); 2026-12-18 |
