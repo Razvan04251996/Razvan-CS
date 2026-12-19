@@ -71,6 +71,13 @@ Reguli de schimbare:
   - la produsele pentru bărbați și cuplu (TaurMax, Discreto), unde referința e vulgară despre erecție, citești `avenora/produse/taurmax-expresii.md` și iei de acolo metaforele tradiționale, de la țară („nu-i mai cântă cocoșul”, „și-a pus pușca-n cui”, „steagul stă în bernă”, „i s-a stins focul în sobă”) sau replicile de soție fără cuvinte vulgare. Metaforele tradiționale trec cel mai ușor la aprobarea Meta. Pe cele agresive le marchezi cu ⚠, ca el să decidă.
 - Ce nu poți verifica pe pagină marchezi cu ⚠ ca el să confirme.
 
+**Referința e o melodie (Singing Ad)** (Răzvan, 19.12.2026): dacă în referință textul e cântat, reclama noastră rămâne tot melodie. NU transformi versurile într-un script vorbit normal.
+- În coloana noastră scrii versuri de cântat: același număr de versuri, cam același număr de silabe pe vers, ca să intre pe aceeași linie melodică, și rimă acolo unde o are referința. Refrenul rămâne refren și se repetă unde se repetă în referință.
+- Schimbările de la regulile de mai sus (produs, ingrediente, audiență, compliance) se fac tot în versuri, cu rimă și ritm, nu în proză.
+- Hook-urile H1-H3 sunt tot versuri cântate, pe aceeași melodie.
+- La **Voce** scrii cine cântă (gen, vârstă), stilul de cântat și starea. La **Muzică** scrii genul melodiei, tempo-ul și instrumentele, după referință.
+- Pe card pui și label-ul „Singing Ad”.
+
 **Hook-uri:** H1 = hook-ul referinței adaptat (schimbare minimă + cuvântul-cheie al problemei, inclusiv zona corpului vizată). H2 și H3 = ACEEAȘI IDEE ca H1 (aceeași afirmație, aceeași negație, același unghi), spusă cu alte cuvinte și altă construcție a frazei, nu unghiuri noi. Toate trebuie să se lege fix de prima frază din body. Formulări naturale și complete, nu telegrafice (corecțiile lui: „de la kilograme în plus”, nu „de la kilograme”; „fac ca pielea de pe picioare să îți atârne”, cu verbul problemei spus explicit, nu „îți lasă pielea”).
 
 **Customer journey** — pașii prin care e trecut omul, în ordinea referinței (ex. hook → ce se întâmplă de fapt → ce s-a încercat → cauza ascunsă → soluția → transformarea → dovada reală → așteptări → dovadă socială → garanție/CTA; câți are referința, nu o listă fixă). La fiecare pas DOAR: „Pas N. Nume” + imaginea pasului (și MP4-ul, dacă are) + „Ce schimbăm:” (ce diferă față de referință, scurt; „nimic” dacă e identic). Fără explicații despre ce simte omul. FĂRĂ secunde.
