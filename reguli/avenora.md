@@ -10,3 +10,4 @@ Se completează doar din corecturile lui Răzvan, cu data. Fără reguli presupu
 - 2026-12-18: Ingredientele pe care produsul nostru nu le are (din reclamele de referință) nu apar niciodată.
 - 2026-12-18, ColagenForte: scenele cu fostul soț / femeia mai tânără din reclamele de riduri rămân (sunt ideea poveștii); scena se termină cu femeia care se simte bine, nu cu rușinea ei.
 - 2026-12-18, ColagenForte, riduri (completare): putem spune „am mai puține riduri”. În dialog, un personaj poate întreba „Ce ai folosit de arăți așa de tânără?” sau „Ce ai folosit de ai scăpat de riduri?”; exprimările de felul ăsta se acceptă.
+- 2026-12-19, ColagenForte, piele: colagenul ajută pielea lăsată de pe orice parte a corpului (brațe, gât, burtă, picioare), nu doar ridurile de pe față. Referințele despre pielea lăsată de pe corp (ex. brațele după slăbit) se mută pe ColagenForte, unghiul piele, cu cauza „colagenul din piele”.
