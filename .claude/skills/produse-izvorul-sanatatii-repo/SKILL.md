@@ -327,6 +327,16 @@ Aceleași 7 arhetipuri se repetă pe toate produsele. Fiecare fișă spune care 
 **Compliance pe scurt:** paraziții doar cu formularea de pe pagină („ajută la menținerea tractului digestiv liber de paraziți”); niciodată „omoară / elimină / scoate paraziții”; fără „ai paraziți?” la persoana a II-a; fără viermi arătați, fără toaletă, fără termene.
 **De decis de Răzvan:** market research-ul recomandă să NU punem în reclame claim-ul cu Terminalia „liber de paraziți” (claim de boală, doză mică de Triphala, risc Meta și ANPC; vezi secțiunile g și i din research). **Decizia lui Răzvan (18.12.2026, actualizată): paraziții pot fi tema reclamei, ca pe landing page, fără „omoară / elimină”, fără toaletă, viermi reali, termene sau slăbit; frazele cu paraziți se marchează ⚠** (regula e în `reguli/izvorul-sanatatii.md`). **Siguranță:** nu pentru copii, gravide, alăptare sau cei care încearcă să conceapă; Operculina e purgativ. **Capcană:** canibalizare cu FicatProtect (aceeași burtă după masă).
 
+## VedereForte, ziarul ținut la lungimea brațului (fișă de pornire, 19.12.2026)
+
+**Link:** https://izvorulsanatatii.ro/products/vedere-forte (reclame active din 18.11.2026, 88 active pe 19.12.2026 în TrendTrack).
+**Stadiu:** fără avatar și fără market research. Fișa e luată doar de pe landing page, pe 19.12.2026.
+**Produs:** supliment, 11 ingrediente, 30 de capsule vegetale (HPMC), 1 capsulă de 2 ori pe zi, un flacon ține 15 zile, pachetul de 3 = 45 de zile. Per capsulă: ginkgo biloba 102 mg; polen poliflor fermentat cu kombucha 100 mg; câte 51 mg afin, floare-de-ochi, morcov, viță-de-vie, dong quai, shilajit (25% Triphala, 5% acid fulvic), schizandra, rehmannia; extract de crăițe 15 mg. Notificat S.N.P.M.A.P.S. seria AA nr. 15668/18.09.2026.
+**Beneficii cum le spune pagina:** afinul „susține claritatea vederii și funcția retinei”; floarea-de-ochi „susține funcția vederii și a retinei”; ginkgo „susține circulația periferică, utilă pentru ochi și urechi”. Argumentul principal: 11 ingrediente într-o capsulă, în loc de mai multe flacoane.
+**Problemele de pe pagină:** ziarul ținut la lungimea brațului și încruntatul la rânduri; prospectul, eticheta, prețul de pe raft; ochii grei seara, înainte să se termine filmul; ochelarii căutați prin casă ca să vezi cine sună; cartea lăsată după două pagini; rugămintea către altcineva să-ți citească.
+**Nu se preiau de pe pagină:** „Anca Radu, specialist sănătatea ochilor”, „15 comenzi în ultima oră”, „96% recomandă”, „890+ recenzii” (tiparul din Capcanele comune). Fără „îmbunătățește / redă vederea”, fără „scapi de ochelari”, fără boli de ochi numite (cataractă, glaucom, degenerescență maculară).
+**Contraindicații:** alergie la produse apicole (polenul); gravide și alăptare, cu specialistul.
+
 ---
 
 ## Capcane comune magazinului
