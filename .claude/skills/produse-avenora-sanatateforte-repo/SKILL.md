@@ -117,6 +117,9 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 
 ### CARD - CardioForte - research (sursa: Market Research + Target Avatar, 21 august 2026)
 
+**Link (primit de la Razvan 19.12.2026):** https://avenora.ro/products/cardioforte-sprijin-natural-pentru-inima
+**Verificare pagina 19.12.2026 (de confirmat de Razvan, apoi se actualizeaza fisa):** pret 74,99 lei (ancorat 149,98), nu 89,99; retur 30 de zile in politica de pe pagina (FAQ si bulina); livrare prin Sameday. Formula (usturoi, paducel, vasc fermentate), doza (o capsula la mese, cure 3-6 luni) si "primele imbunatatiri in 2-4 saptamani" sunt neschimbate. Pe pagina raman "Dr. Andrei Petrescu, cardiolog", "890+ recenzii", 90/87/96% si "Disponibil doar online, nu in farmacii" (interzise in reclame).
+
 #### Fisa produs din research
 - "CardioForte - Sustine functia cardiovasculara", avenora.ro, SKU AVE0017, lansat 30.06.2026, o singura varianta.
 - Forma: CAPSULE. Doza (FAQ): "Adulti: cate o capsula la mese, cu un pahar de apa, in cure de 3–6 luni".

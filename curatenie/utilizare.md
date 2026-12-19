@@ -5,7 +5,7 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 ## Verificări periodice
 | Ce | Ultima dată | Următoarea |
 |---|---|---|
-| Comparare landing page-uri cu bazele (la 14 zile) | încă nefăcută pe toate (2026-12-17 Berberină 7 în 1: 79 lei la 1 flacon, față de 99,99 în research; 2026-12-18 Crema venin albine: baza actualizată după confirmare (preț 59,99, negii scoși de pe pagină, mod de utilizare, recenzii); 2026-12-18 ColagenForte, ambele pagini: formula și cifrele neschimbate, URL-ul de articulații redirecționează, bulinele noi pe riduri; baza se actualizează după confirmare; 2026-12-18 AuzClar: produs nou, pagina citită, nu are încă fișă în baza Izvorul; 2026-12-18 VermiProtect: produs nou, linkul salvat în bază; 2026-12-19 VedereForte: produs nou, pagina citită, fișă de pornire și link în bază) | la prima sesiune de lucru pe celelalte produse |
+| Comparare landing page-uri cu bazele (la 14 zile) | încă nefăcută pe toate (2026-12-17 Berberină 7 în 1: 79 lei la 1 flacon, față de 99,99 în research; 2026-12-18 Crema venin albine: baza actualizată după confirmare (preț 59,99, negii scoși de pe pagină, mod de utilizare, recenzii); 2026-12-18 ColagenForte, ambele pagini: formula și cifrele neschimbate, URL-ul de articulații redirecționează, bulinele noi pe riduri; baza se actualizează după confirmare; 2026-12-18 AuzClar: produs nou, pagina citită, nu are încă fișă în baza Izvorul; 2026-12-18 VermiProtect: produs nou, linkul salvat în bază; 2026-12-19 VedereForte: produs nou, pagina citită, fișă de pornire și link în bază; 2026-12-19 CardioForte: preț 74,99 (nu 89,99), retur 30 de zile, de confirmat; DigestivForte și StresoCalmin: produse noi, linkuri și datele din pagină salvate în bază) | la prima sesiune de lucru pe celelalte produse |
 | Curățenie lunară (`curatenie/AAAA-LL.md`) | nu e cazul pentru 2026-12 (repo creat pe 2026-12-17) | prima sesiune din 2027-01 |
 
 ## Skill-uri
@@ -20,12 +20,12 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
 | hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
 | ugc-oameni-reali-repo | adus în repo 2026-12-17, nefolosit încă |
-| research-referinte-repo | 2026-12-19 (Berberină 7 în 1 SUA: 5 unghiuri, 25 referințe, 9 animate, 2 unghiuri noi; VedereForte, în lucru; ColagenForte SUA: 8 unghiuri, 40 referințe, 20 animate); 2026-12-18 (Crema venin albine: 7 unghiuri, 35 referințe; ColagenForte; AuzClar SUA: 36 referințe pe stiluri; VermiProtect SUA: 30 referințe pe 4 formate) |
+| research-referinte-repo | 2026-12-19 (CardioForte, DigestivForte, StresoCalmin, D3K2Forte: winnere grupate pe unghiuri; Berberină 7 în 1 SUA: 5 unghiuri, 25 referințe, 9 animate, 2 unghiuri noi; VedereForte, în lucru; ColagenForte SUA: 8 unghiuri, 40 referințe, 20 animate); 2026-12-18 (Crema venin albine: 7 unghiuri, 35 referințe; ColagenForte; AuzClar SUA: 36 referințe pe stiluri; VermiProtect SUA: 30 referințe pe 4 formate) |
 
 ## Fișiere de reguli
 | Fișier | Ultima folosire |
 |---|---|
-| reguli/general.md | 2026-12-19 |
+| reguli/general.md | 2026-12-19 (3 reguli noi la research de referințe) |
 | reguli/avenora.md | 2026-12-19 (ColagenForte); 2026-12-18 (prima regulă: compliance ColagenForte) |
 | reguli/izvorul-sanatatii.md | 2026-12-19 |
 | reguli/hook-uri.md | 2026-12-18 |
