@@ -107,6 +107,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | d60abaf08d9e14dcfc3e876c7f14fb8b6ff8b87fbfece631419ed471dd0fba65 | Novaro Derma Restore (tabla cu cretă, purpura senilă) | ColagenForte | https://trello.com/c/Rhl32w8V | 19.12.2026 |
 | negăsit | negăsit | 1acaa980f37d2de5f91e1e9addc2fc94d1e33bba313b910ece34d6d7c5aefccc | SkinCu „dermis collapse”, femeia din plafar (a doua oară; prima pe Crema Venin Albine) | ColagenForte | https://trello.com/c/j1J0I2OE | 19.12.2026 |
 | negăsit | negăsit | 6d6737782b4db5540142bf899950b70105fb5366701632b6c4684bf9cdb4cfdb | SkinCu Anti-Aging Body Oil (clasament 100 din 10, prezentator la tablă) | ColagenForte | https://trello.com/c/KvKPMVxd | 19.12.2026 |
+| 1547346088453461 | facebook_1547346088453461 | 5063a577ded7884d5084871d12454eb6e9971631db63d8106264ecdde976e0f6 | Myotide - Modern Wellness Insights (poveste ilustrată, genunchii care nu mai împing) | ColagenForte | https://trello.com/c/oVVrRfqn | 19.12.2026 |
+| 1709955367403441 | facebook_1709955367403441 (și facebook_2105914710060716) | 6010128d697824cf570505667995a4c5781a1b0d483601d2e1fd34b0d4b4fcb5 | Granny Bea - Modern Wellness Insights (benzi desenate cu bunica, genunchii înțepeniți) | ColagenForte | https://trello.com/c/xFvzgLh9 | 19.12.2026 |
+| negăsit | negăsit | 2d58ec5e19403fc02d8d3a047c8c380e33cc67de0e56ca182fa94afa25572280 | Nova (bărbatul în halat, durerea de spate) | ColagenForte | https://trello.com/c/31DRxGzW | 19.12.2026 |
+| 1347492037364908 | facebook_1347492037364908 | b311b9fe18c387069b41efbe7225a97124b481f405510668a15f9cc4aa196f64 | Koprez (genunchiul de plastilină, os pe os) | ColagenForte | https://trello.com/c/j1lFY3gl | 19.12.2026 |
 
 ## Scripturi care au mers
 
