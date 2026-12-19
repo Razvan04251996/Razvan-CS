@@ -116,6 +116,9 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | 1065864036361661 | facebook_1065864036361661 | fafce824f10cfbf44d3bda3f976e9425bbc9ca033083d08c45a04880ec585e7a | Nova (asistenta UGC, os pe os) | ColagenForte | https://trello.com/c/3NtWqvME | 19.12.2026 |
 | 31475370218778122 | facebook_31475370218778122 | 1f4a7efaea37121c9b9d21ce3c6048285c8e2b18f0dea7fcaa894a8ba4901880 | BioRoots (talking-head, ibuprofen zilnic) | ColagenForte | https://trello.com/c/fxrn9wz2 | 19.12.2026 |
 | 1639828187692765 | facebook_1639828187692765 | 3a603aa156e5b8743becf076eff167b37917f2ce09fe3afba879b3b3e0e937bb | Qure Skincare (3 mituri despre pielea lăsată) | ColagenForte | https://trello.com/c/qRvUTV8a | 19.12.2026 |
+| negăsit | negăsit | 61571c56637b6849d0ae890fb020aa416f0bc6c43c3c45c843eacfb5b5b3bd06 | Smooche (Singing Ad, Botox față de fondul de ten) | ColagenForte | https://trello.com/c/c7pIJRWm | 19.12.2026 |
+| negăsit | negăsit | 718e14d0415488e106ca734ede354fa0fa0c439fa02e88e0e9d37e1c02d2cb2a | UGC HMB (pielea lăsată după slăbit cu GLP-1) | ColagenForte | https://trello.com/c/mXseXEor | 19.12.2026 |
+| negăsit | negăsit | c57dba0afab314f2d7d8d25c0311a51773c5aebf7fa526b5fb5b941164f2737d | Quasi (pielea care vorbește, mască PDRN) | ColagenForte | https://trello.com/c/63ZMLM9f | 19.12.2026 |
 
 ## Scripturi care au mers
 
