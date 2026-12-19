@@ -104,6 +104,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | 1691321548494270 | facebook_1691321548494270 | 0b40114e9635331563c64533edd3d1e64865b1e17b88ebf5500a4c33593103a2 | Herbies Oregano+ (soția în mașină, nu e gras, e infestat) | VermiProtect | https://trello.com/c/zOWk739O | 18.12.2026 |
 | negăsit | negăsit | d52d2ad4fdf3bbd068315502cef2f8976eb541eb5df8edaf3cb5fef61fe50c79 | Hippie Farms Orchard Tart Cherry (bunica cântată, desen animat anii '30) | VermiProtect | https://trello.com/c/hcfxzvjp | 18.12.2026 |
 | negăsit | negăsit | b5394d4864e6979bb9cfee6e4af8bc695f6bcb1e1675b8ce0479fc677bb3b94a | Cleansl8 (podcast, cure de paraziți incomplete, test paraziți) | VermiProtect | https://trello.com/c/o9Ek8RrI | 18.12.2026 |
+| negăsit | negăsit | d09063da69cbba6bebe12948862bdd56caf4a3780532032b8632597678ce1846 | ReliveX (genunchiul care vorbește, desen animat) | ColagenForte | https://trello.com/c/I12tmVqL | 19.12.2026 |
+| 1065864036361661 | facebook_1065864036361661 | fafce824f10cfbf44d3bda3f976e9425bbc9ca033083d08c45a04880ec585e7a | Nova (asistenta UGC, os pe os) | ColagenForte | https://trello.com/c/3NtWqvME | 19.12.2026 |
+| 31475370218778122 | facebook_31475370218778122 | 1f4a7efaea37121c9b9d21ce3c6048285c8e2b18f0dea7fcaa894a8ba4901880 | BioRoots (talking-head, ibuprofen zilnic) | ColagenForte | https://trello.com/c/fxrn9wz2 | 19.12.2026 |
+| 1639828187692765 | facebook_1639828187692765 | 3a603aa156e5b8743becf076eff167b37917f2ce09fe3afba879b3b3e0e937bb | Qure Skincare (3 mituri despre pielea lăsată) | ColagenForte | https://trello.com/c/qRvUTV8a | 19.12.2026 |
 
 ## Scripturi care au mers
 
