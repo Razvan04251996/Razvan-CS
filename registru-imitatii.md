@@ -112,6 +112,10 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | 5ca6ba2f30fce091075bf4014501fdf9ba49d53ac00d60c9ef204bcd9c08c09c | Myotide (tabla cu cretă, brațe lăsate) | ColagenForte | https://trello.com/c/HjJG1OyM | 19.12.2026 |
 | negăsit | negăsit | 07d2b0660f7091087b5eb4c7332d4edee74c4a37afd7ed3a0120058cc946ce87 | BoneFlex (UGC femeia de 52 de ani, artrită, măduvă osoasă) | ColagenForte | https://trello.com/c/3M3bROTo | 19.12.2026 |
 | negăsit | negăsit | 71d6689048200b2f22c5f5115756ce1fccda01bac3cff2f69312222c1c757f34 | Fadewell Fragile Skin Formula (5 mituri despre purpura solară) | ColagenForte | https://trello.com/c/156sRCOy | 19.12.2026 |
+| negăsit | negăsit | d09063da69cbba6bebe12948862bdd56caf4a3780532032b8632597678ce1846 | ReliveX (genunchiul care vorbește, desen animat) | ColagenForte | https://trello.com/c/I12tmVqL | 19.12.2026 |
+| 1065864036361661 | facebook_1065864036361661 | fafce824f10cfbf44d3bda3f976e9425bbc9ca033083d08c45a04880ec585e7a | Nova (asistenta UGC, os pe os) | ColagenForte | https://trello.com/c/3NtWqvME | 19.12.2026 |
+| 31475370218778122 | facebook_31475370218778122 | 1f4a7efaea37121c9b9d21ce3c6048285c8e2b18f0dea7fcaa894a8ba4901880 | BioRoots (talking-head, ibuprofen zilnic) | ColagenForte | https://trello.com/c/fxrn9wz2 | 19.12.2026 |
+| 1639828187692765 | facebook_1639828187692765 | 3a603aa156e5b8743becf076eff167b37917f2ce09fe3afba879b3b3e0e937bb | Qure Skincare (3 mituri despre pielea lăsată) | ColagenForte | https://trello.com/c/qRvUTV8a | 19.12.2026 |
 
 ## Scripturi care au mers
 
