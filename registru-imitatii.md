@@ -107,6 +107,7 @@ Folosit de `imitatie-referinta-1la1-repo`. Înainte de o imitație se caută aic
 | negăsit | negăsit | d60abaf08d9e14dcfc3e876c7f14fb8b6ff8b87fbfece631419ed471dd0fba65 | Novaro Derma Restore (tabla cu cretă, purpura senilă) | ColagenForte | https://trello.com/c/Rhl32w8V | 19.12.2026 |
 | negăsit | negăsit | 1acaa980f37d2de5f91e1e9addc2fc94d1e33bba313b910ece34d6d7c5aefccc | SkinCu „dermis collapse”, femeia din plafar (a doua oară; prima pe Crema Venin Albine) | ColagenForte | https://trello.com/c/j1J0I2OE | 19.12.2026 |
 | negăsit | negăsit | 6d6737782b4db5540142bf899950b70105fb5366701632b6c4684bf9cdb4cfdb | SkinCu Anti-Aging Body Oil (clasament 100 din 10, prezentator la tablă) | ColagenForte | https://trello.com/c/KvKPMVxd | 19.12.2026 |
+| negăsit | negăsit | 71d6689048200b2f22c5f5115756ce1fccda01bac3cff2f69312222c1c757f34 | Fadewell Fragile Skin Formula (5 mituri despre purpura solară) | ColagenForte | https://trello.com/c/156sRCOy | 19.12.2026 |
 
 ## Scripturi care au mers
 
