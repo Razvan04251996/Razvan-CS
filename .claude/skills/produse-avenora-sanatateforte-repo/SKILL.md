@@ -110,7 +110,7 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 
 - **COL (rezolvat pe 19.10.2026, vezi "COL - ACTUALIZARE 19.10.2026"):** colagenul e **bovin**, tip I si II, 300 mg + gheara-diavolului 75 mg, **fara Boswellia**; doza 1-2 capsule pe zi; cifrele de pe pagina sunt 90% / 87%, nu -43% / +39%. Raman valabile: "Tratament complet 2 luni" nu se promite (1+1 = 60 capsule = 30-60 zile, dupa doza). "Nu se gaseste in farmacii" e fals. "Dr. Alexandra Ionescu" - interzis/neverificat. Vitamina C, par/unghii, "hidrateaza intens", "fara zahar" apar in reclame, dar NU pe pagina - nu le folosi. Unghiul RIDURI foloseste aceeasi formula de articulatii (flaconul scrie "PENTRU ARTICULATII PUTERNICE").
 - **VEN:** pret 59,99 lei (ancorat 129,99), nu 60 fix. Eticheta: "Fabricat in China", importator GROWTH SRL, Sibiu - fara poveste de origine romaneasca. Petele se atribuie acidului salicilic 5%, NU veninului. Alunitele - interzise complet; negii doar in hook, cu verbe cosmetice. Textul aprobat vechi "Rezultate vizibile in 2-4 saptamani" e prea optimist pentru pete (research: 2 sapt - 3 luni, median 6-8 saptamani) - foloseste-l doar pentru calmare/hidratare.
-- **CARD:** doza 1 capsula/zi (pagina) vs 2 (spot video); garantie 30 zile (marketing) vs 14 (politica); "87% in prima saptamana" vs FAQ 2-4 saptamani; "nu se gaseste in farmacii" fals; "fermentat = absorbtie mai buna" gresit stiintific; mg si nr. capsule nepublicate.
+- **CARD:** doza 1 capsula/zi (pagina) vs 2 (spot video); garantie: pagina spune acum retur 30 de zile (confirmat 19.12.2026); "87% in prima saptamana" vs FAQ 2-4 saptamani; "nu se gaseste in farmacii" fals; "fermentat = absorbtie mai buna" gresit stiintific; mg si nr. capsule nepublicate.
 - **TAUR:** Guarana in reclame, dar nu pe pagina; pret 79,99 afisat vs 140 lei in Shopify; garantie 30 vs 14 zile; "efect in cateva minute" vs "cu 30 de minute inainte"; "fabricat in Romania" (VO) neconfirmat; fara ml/mg/doze; ambalaj si culori nedescrise.
 
 ## Research per produs
@@ -118,14 +118,14 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 ### CARD - CardioForte - research (sursa: Market Research + Target Avatar, 21 august 2026)
 
 **Link (primit de la Razvan 19.12.2026):** https://avenora.ro/products/cardioforte-sprijin-natural-pentru-inima
-**Verificare pagina 19.12.2026 (de confirmat de Razvan, apoi se actualizeaza fisa):** pret 74,99 lei (ancorat 149,98), nu 89,99; retur 30 de zile in politica de pe pagina (FAQ si bulina); livrare prin Sameday. Formula (usturoi, paducel, vasc fermentate), doza (o capsula la mese, cure 3-6 luni) si "primele imbunatatiri in 2-4 saptamani" sunt neschimbate. Pe pagina raman "Dr. Andrei Petrescu, cardiolog", "890+ recenzii", 90/87/96% si "Disponibil doar online, nu in farmacii" (interzise in reclame).
+**Verificare pagina 19.12.2026 (confirmata de Razvan, fisa actualizata):** pret 74,99 lei (ancorat 149,98), nu 89,99; retur 30 de zile in politica de pe pagina (FAQ si bulina); livrare prin Sameday. Formula (usturoi, paducel, vasc fermentate), doza (o capsula la mese, cure 3-6 luni) si "primele imbunatatiri in 2-4 saptamani" sunt neschimbate. Pe pagina raman "Dr. Andrei Petrescu, cardiolog", "890+ recenzii", 90/87/96% si "Disponibil doar online, nu in farmacii" (interzise in reclame).
 
 #### Fisa produs din research
 - "CardioForte - Sustine functia cardiovasculara", avenora.ro, SKU AVE0017, lansat 30.06.2026, o singura varianta.
 - Forma: CAPSULE. Doza (FAQ): "Adulti: cate o capsula la mese, cu un pahar de apa, in cure de 3–6 luni".
 - Ingrediente: usturoi fermentat, paducel fermentat, vasc fermentat. Cantitati (mg) si nr. capsule/flacon: NEPUBLICATE. Ambalajul/culoarea capsulei nu sunt descrise.
-- Pret 89,99 lei (ancorat 179,99, -50%), oferta 1+1 GRATIS (~45 lei/cutie). Plata la primire, Cargus/Sameday 24-48h, WhatsApp, tel. 0371 231 665.
-- Garantie: marketing "Ai 30 de zile garantie: banii inapoi daca nu simti nicio diferenta"; politica legala: 14 zile, retur ~20 RON pe client.
+- Pret 74,99 lei (ancorat 149,98, -50%), oferta 1+1 GRATIS (pagina, 19.12.2026; in research era 89,99 ancorat 179,99). Plata la primire, Sameday 24-48h, WhatsApp, tel. 0371 231 665.
+- Garantie: pagina (19.12.2026) "Retur 30 de zile, banii inapoi" si FAQ "30 de zile garantie: banii inapoi daca nu simti nicio diferenta". (In research, politica legala era de 14 zile.)
 - Canal: doar Meta (pagina Avenora + persona "Ioana Petrescu") -> pagina de produs -> formular COD. 0 Google Ads, TikTok absent.
 - Mecanism declarat: "in forma fermentata, pentru absorbtie mai buna" - research: GRESIT (usturoiul negru fermentat = 5% bioechivalenta de alicina vs. crud). Mecanism corect: fermentarea transforma compusii instabili, mirositori, in S-alil-cisteina (SAC) - stabila, fara miros, molecula din trialul Ried 2013 (-11,8 mmHg la 2 capsule/zi, 12 saptamani; la 1 capsula/zi fara efect). Valabil doar daca produsul chiar contine SAC.
 - FAQ: "primele imbunatatiri (mai putine ameteli, somn mai bun) in 2–4 saptamani"; efect de durata la 3-6 luni.
@@ -228,7 +228,7 @@ Sursa: documentele "Market Research" + "Target Avatar" facute pe CardioForte, Co
 #### Lacune / de verificat
 - mg per ingredient, nr. capsule, nr. de notificare, producator, CUI - negasite.
 - Daca produsul contine SAC masurabil.
-- Doza: 1 sau 2 capsule; garantia: 30 sau 14 zile; pretul 89,99 vs. 79,99 (nerezolvat fara backend).
+- Doza: 1 sau 2 capsule; garantia si pretul rezolvate dupa pagina (19.12.2026: 30 de zile, 74,99 lei).
 - Daca Dr. Andrei Petrescu, pagina "Doctor Victor Damian" si cifrele 890+/96% au oameni reali in spate.
 - Lipsesc: recenzii romanesti, Amazon, Reddit, comentarii sub reclame, Google Trends RO.
 
