@@ -13,9 +13,9 @@ Se actualizează la fiecare salvare. Format dată: AAAA-LL-ZZ.
 |---|---|
 | winner-mentality-razvan-test-repo | adus în repo 2026-12-17, nefolosit încă |
 | drama-ads-razvan-repo | 2026-12-19 (regula Singing Ad); 2026-12-18 |
-| produse-avenora-sanatateforte-repo | 2026-12-19 (ColagenForte) |
+| produse-avenora-sanatateforte-repo | 2026-12-19 (ColagenForte; imitații lot 2) |
 | produse-izvorul-sanatatii-repo | 2026-12-19 (VedereForte: fișă de pornire de pe landing page); 2026-12-18 (VermiProtect: regula pe paraziți actualizată, imitații; AuzClar: imitații, datele luate din research-ul din repo; AuzClar, avatar nou și market research; VermiProtect: avatar nou, fișă adăugată; market research complet; cele două research-uri unite în vermiprotect.md; VermiProtect: imitație bunica cântată) |
-| imitatie-referinta-1la1-repo | 2026-12-19 (regula Singing Ad); 2026-12-18 (VermiProtect: 3 referințe pe paraziți, Jenner schelet, Cleanslo parazitul care vorbește, soția în mașină; VermiProtect: bunica cântată Hippie Farms și Cleansl8 ca test pe paraziți, cu carduri Trello; AuzClar: 3 referințe True Nutra / Revella, mutate de pe țiuit pe auzul slab, cu carduri Trello; AuzClar: 2 referințe, audiologul Astavin și drama ReHears cu căminul de bătrâni) |
+| imitatie-referinta-1la1-repo | 2026-12-19 (ColagenForte: 4 referințe, Relivix, Nova, BioRoots, Qure; regula Singing Ad); 2026-12-18 (VermiProtect: 3 referințe pe paraziți, Jenner schelet, Cleanslo parazitul care vorbește, soția în mașină; VermiProtect: bunica cântată Hippie Farms și Cleansl8 ca test pe paraziți, cu carduri Trello; AuzClar: 3 referințe True Nutra / Revella, mutate de pe țiuit pe auzul slab, cu carduri Trello; AuzClar: 2 referințe, audiologul Astavin și drama ReHears cu căminul de bătrâni) |
 | ad-creative-machine-repo | adus în repo 2026-12-17, nefolosit încă |
 | winner-mentality-repo | adus în repo 2026-12-17, nefolosit încă |
 | hook-andromeda-repo | adus în repo 2026-12-17, nefolosit încă |
